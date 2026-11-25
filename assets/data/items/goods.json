@@ -162,6 +162,15 @@
     "description": "Herbe aromatique aux petites feuilles vertes, au goût poivré, légèrement amer et résineux."
   },
   {
+    "id": "5734245c-3f77-4293-a5e2-dcf47a24a768",
+    "category": "Metal",
+    "slug": "ambre",
+    "name": "Ambre",
+    "price": 100,
+    "weight": 1,
+    "description": "Résine fossilisée aux teintes dorées, orangées ou brunâtres, parfois renfermant de petits organismes anciens. Recherchée pour l’ornementation, la fabrication d’amulettes et certaines pratiques magiques."
+  },
+  {
     "id": "382cbfa2-2d77-4cd5-ba0d-5c0f8763c2f8",
     "category": "Metal",
     "slug": "argent",
