@@ -6,8 +6,12 @@
     <p>Chaque cible doit se trouver dans une distance inférieure ou égale à la portée indiquée par le pouvoir.</p>
     <p>Il existe certaines portées spéciales :</p>
     <ul>
-      <li><strong>Soi.</strong> Le pouvoir n’affecte que la créature qui le canalise.</li>
-      <li><strong>Toucher.</strong> La cible doit être touchée afin d’être affectée par le pouvoir.</li>
+      <li>
+        <strong><font-awesome-icon icon="fas fa-hat-wizard" />&nbsp;Soi.</strong> Le pouvoir n’affecte que la créature qui le canalise.
+      </li>
+      <li>
+        <strong><font-awesome-icon icon="fas fa-hand-point-right" />&nbsp;Toucher.</strong> La cible doit être touchée afin d’être affectée par le pouvoir.
+      </li>
     </ul>
   </main>
 </template>

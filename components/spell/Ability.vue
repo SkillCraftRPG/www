@@ -1,33 +1,59 @@
 <template>
   <div>
     <h3 v-if="title" class="h5">{{ title }}</h3>
-    <table class="table table-striped">
-      <tbody>
-        <tr>
-          <th class="w-sixth" scope="row">Incantation</th>
-          <td class="w-third">{{ castingTime }}</td>
-          <th class="w-sixth" scope="row">Composantes</th>
-          <td class="w-third">
-            <template v-if="components">{{ components }}</template>
-            <span v-else class="text-muted">—</span>
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Durée</th>
-          <td>{{ duration }}</td>
-          <th scope="row">Portée</th>
-          <td>{{ range }}</td>
-        </tr>
-        <tr v-if="ability.components.focus">
-          <th scope="row">Focus</th>
-          <td colspan="3">{{ ability.components.focus }}</td>
-        </tr>
-        <tr v-if="ability.components.material">
-          <th scope="row">Matériel</th>
-          <td colspan="3">{{ ability.components.material }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="row text-center">
+      <div class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold">Incantation</div>
+          <div>
+            <IconAction v-if="castingTime.value === '1'" />
+            <template v-else-if="castingTime.value === '2'">
+              <IconAction />
+              <IconAction />
+            </template>
+            <IconReaction v-else-if="castingTime.value === 'R'" />
+            <font-awesome-icon v-else icon="fas fa-hourglass-half" />
+            {{ castingTime.text }}
+          </div>
+          <div v-if="ability.casting.ritual"><IconRitual />&nbsp;Rituel</div>
+        </TarCard>
+      </div>
+      <div v-if="ability.components.somatic || ability.components.verbal" class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold">Composantes</div>
+          <div v-if="ability.components.somatic"><IconSomatic />&nbsp;Somatique</div>
+          <div v-if="ability.components.verbal"><IconVerbal />&nbsp;Verbal</div>
+        </TarCard>
+      </div>
+      <div class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold">Portée</div>
+          <div><font-awesome-icon :icon="range.icon" />&nbsp;{{ range.text }}</div>
+          <div v-if="range.meters"><font-awesome-icon icon="fas fa-ruler" />&nbsp;{{ range.meters }}</div>
+        </TarCard>
+      </div>
+      <div class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold">Durée</div>
+          <div><font-awesome-icon :icon="duration.icon" />&nbsp;{{ duration.text }}</div>
+          <div v-if="duration.concentration"><IconConcentration />&nbsp;Concentration</div>
+        </TarCard>
+      </div>
+    </div>
+    <div v-if="ability.components.focus || ability.components.material" class="row text-center">
+      <div v-if="ability.components.focus" class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold"><IconFocus />&nbsp;Focus</div>
+          <div>{{ ability.components.focus }}</div>
+        </TarCard>
+      </div>
+      <div v-if="ability.components.material" class="col mb-4">
+        <TarCard class="h-100">
+          <div class="fw-bold"><IconMaterial />&nbsp;Matériel</div>
+          <div>{{ ability.components.material }}</div>
+        </TarCard>
+      </div>
+    </div>
     <MarkdownContent v-if="ability.htmlContent" :text="ability.htmlContent" />
   </div>
 </template>
@@ -40,83 +66,89 @@ const props = defineProps<{
   title?: string | undefined;
 }>();
 
-const castingTime = computed<string>(() => {
-  let formatted: string = "";
-  const trimmed: string = props.ability.casting.time.trim();
-  switch (trimmed) {
+type CastingTime = {
+  text: string;
+  value: string;
+};
+const castingTime = computed<CastingTime>(() => {
+  const value: string = props.ability.casting.time.trim();
+  let text: string;
+  switch (value) {
     case "1":
     case "2":
-      const actions: number = Number(trimmed);
-      formatted = [actions, $t("unit.Action", actions)].join(" ");
+      const actions: number = Number(value);
+      text = [$n(actions, "integer"), $t("unit.Action", actions)].join(" ");
       break;
     case "R":
-      formatted = "Réaction";
+      text = "Réaction";
       break;
     case "1m":
-      formatted = "1 minute";
+      text = "1 minute";
       break;
     case "10m":
-      formatted = "10 minutes";
+      text = "10 minutes";
       break;
     case "1h":
-      formatted = "1 heure";
+      text = "1 heure";
       break;
     case "8h":
-      formatted = "8 heures";
+      text = "8 heures";
       break;
     case "12h":
-      formatted = "12 heures";
+      text = "12 heures";
       break;
     case "24h":
-      formatted = "24 heures";
+      text = "24 heures";
       break;
     default:
       throw new Error(`Invalid spell casting time: ${props.ability.casting.time}`);
   }
-  return props.ability.casting.ritual ? `${formatted} (rituel)` : formatted;
+  return { text, value };
 });
-const components = computed<string>(() => {
-  const components: string[] = [];
-  if (props.ability.components.focus) {
-    components.push("Focus");
-  }
-  if (props.ability.components.material) {
-    components.push("Matériel");
-  }
-  if (props.ability.components.somatic) {
-    components.push("Somatique");
-  }
-  if (props.ability.components.verbal) {
-    components.push("Verbal");
-  }
-  return components.join(", ");
-});
-const duration = computed<string>(() => {
+
+type Duration = {
+  icon: string;
+  text: string;
+  concentration: boolean;
+};
+const duration = computed<Duration>(() => {
   if (!props.ability.duration) {
-    return "Jusqu’à dissipation";
+    return { icon: "fas fa-infinity", text: "Jusqu’à dissipation", concentration: false };
   } else if (props.ability.duration.value === 0) {
-    return "Instantanée";
+    return { icon: "fas fa-burst", text: "Instantanée", concentration: false };
   } else if (props.ability.duration.value < 0) {
     throw new Error(`Invalid spell duration: ${JSON.stringify(props.ability.duration)}`);
   }
-  const concentration: string = props.ability.duration.concentration ? "Concentration, jusqu’à " : "";
-  const duration: string = [props.ability.duration.value, $t(`unit.${props.ability.duration.unit}`, props.ability.duration.value)].join(" ");
-  return concentration + duration;
+  return {
+    icon: "fas fa-hourglass-half",
+    text: [$n(props.ability.duration.value, "integer"), $t(`unit.${props.ability.duration.unit}`, props.ability.duration.value)].join(" "),
+    concentration: props.ability.duration.concentration,
+  };
 });
-const range = computed<string>(() => {
+
+type Range = {
+  icon: string;
+  text: string;
+  meters?: string;
+};
+const range = computed<Range>(() => {
   switch (props.ability.range) {
     case undefined:
     case null:
-      return "Illimitée";
+      return { icon: "fas fa-infinity", text: "Illimitée" };
     case 0:
-      return "Soi";
+      return { icon: "fas fa-hat-wizard", text: "Soi" };
     case 1:
-      return "Toucher";
+      return { icon: "fas fa-hand-point-right", text: "Toucher" };
   }
   if (props.ability.range < 0) {
     throw new Error(`Invalid spell range: ${props.ability.range}`);
   }
   const meters: number = props.ability.range * 1.5;
-  return `${props.ability.range} (${[meters, $t("unit.Meter", Math.floor(meters))].join(" ")})`;
+  return {
+    icon: "far fa-square",
+    text: $n(props.ability.range, "integer"),
+    meters: [$n(meters, "integer"), $t("unit.Meter", Math.floor(meters))].join(" "),
+  };
 });
 </script>

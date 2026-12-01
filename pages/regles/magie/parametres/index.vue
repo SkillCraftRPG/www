@@ -34,19 +34,19 @@ const items: MenuItem[] = [
     description: "Les composantes d’un pouvoir : Focus, Matériel, Somatique et Verbal.",
   },
   {
-    path: "/regles/magie/parametres/duree",
-    title: "Durée",
-    description: "Durée et concentration définissent la persistance des effets d’un pouvoir.",
-  },
-  {
     path: "/regles/magie/parametres/portee",
     title: "Portée",
     description: "La portée définit quelles cibles un pouvoir peut affecter, selon sa distance.",
+  },
+  {
+    path: "/regles/magie/parametres/duree",
+    title: "Durée",
+    description: "Durée et concentration définissent la persistance des effets d’un pouvoir.",
   },
 ];
 
 useSeo({
   title,
-  description: "Découvrez les paramètres de magie : incantation, durée, composantes et portée, définissant la canalisation et les effets d’un pouvoir.",
+  description: "Découvrez les paramètres de magie : incantation, composantes, portée et durée, définissant la canalisation et les effets d’un pouvoir.",
 });
 </script>
