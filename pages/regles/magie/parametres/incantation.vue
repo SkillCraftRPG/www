@@ -53,7 +53,7 @@
         </tr>
       </tbody>
     </table>
-    <h2 class="h3">Rituel</h2>
+    <h2 class="h3"><IconRitual />&nbsp;Rituel</h2>
     <p>
       Certains pouvoir peuvent être <NuxtLink to="/regles/magie/pouvoirs/canalisation">canalisés</NuxtLink> en rituel, en plus de pouvoir être canalisés
       normalement. Le rituel doit être d’une durée minimale de <NuxtLink to="/regles/aventure/temps">10 minutes</NuxtLink> additionnées à la durée de

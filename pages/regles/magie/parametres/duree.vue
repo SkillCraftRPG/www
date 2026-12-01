@@ -11,7 +11,7 @@
       de ce pouvoir lorsqu’ils ont été appliqués.
     </p>
     <p>Certains pouvoirs sont permanents ; leurs effets agissent jusqu’à ce que le pouvoir soit dissipé d’une quelconque manière.</p>
-    <h2 class="h3">Concentration</h2>
+    <h2 class="h3"><IconConcentration />&nbsp;Concentration</h2>
     <p>Les pouvoirs portant la mention <strong>Concentration</strong> nécessitent l’attention continue afin d’être maintenus.</p>
     <p>
       À chaque tour, la créature doit maintenir le pouvoir en effectuant l’<NuxtLink to="/regles/combat/deroulement/tour">action libre</NuxtLink>{{ " "
