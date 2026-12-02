@@ -1,57 +1,43 @@
 <template>
   <div>
     <h3 v-if="title" class="h5">{{ title }}</h3>
-    <div class="row text-center">
-      <div class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold">Incantation</div>
-          <div>
-            <IconAction v-if="castingTime.value === '1'" />
-            <template v-else-if="castingTime.value === '2'">
-              <IconAction />
-              <IconAction />
-            </template>
-            <IconReaction v-else-if="castingTime.value === 'R'" />
-            <font-awesome-icon v-else icon="fas fa-hourglass-half" />
-            {{ castingTime.text }}
-          </div>
-          <div v-if="ability.casting.ritual"><IconRitual />&nbsp;Rituel</div>
-        </TarCard>
+    <div class="row mb-3">
+      <div class="col-md-6 d-flex gap-2">
+        <span class="fw-bold">Incantation.</span>
+        <span>
+          <IconAction v-if="castingTime.value === '1'" />
+          <template v-else-if="castingTime.value === '2'">
+            <IconAction />
+            <IconAction />
+          </template>
+          <IconReaction v-else-if="castingTime.value === 'R'" />
+          <font-awesome-icon v-else icon="fas fa-hourglass-half" />
+          {{ castingTime.text }}
+        </span>
+        <span v-if="ability.casting.ritual"><IconRitual />&nbsp;Rituel</span>
       </div>
-      <div v-if="ability.components.somatic || ability.components.verbal" class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold">Composantes</div>
-          <div v-if="ability.components.somatic"><IconSomatic />&nbsp;Somatique</div>
-          <div v-if="ability.components.verbal"><IconVerbal />&nbsp;Verbal</div>
-        </TarCard>
+      <div class="col-md-6 d-flex gap-2">
+        <span class="fw-bold">Composantes.</span>
+        <span v-if="ability.components.somatic"><IconSomatic />&nbsp;Somatique</span>
+        <span v-if="ability.components.verbal"><IconVerbal />&nbsp;Verbal</span>
       </div>
-      <div class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold">Portée</div>
-          <div><font-awesome-icon :icon="range.icon" />&nbsp;{{ range.text }}</div>
-          <div v-if="range.meters"><font-awesome-icon icon="fas fa-ruler" />&nbsp;{{ range.meters }}</div>
-        </TarCard>
+      <div class="col-md-6 d-flex gap-2">
+        <span class="fw-bold">Portée.</span>
+        <span><font-awesome-icon :icon="range.icon" />&nbsp;{{ range.text }}</span>
+        <span v-if="range.meters"><font-awesome-icon icon="fas fa-ruler" />&nbsp;{{ range.meters }}</span>
       </div>
-      <div class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold">Durée</div>
-          <div><font-awesome-icon :icon="duration.icon" />&nbsp;{{ duration.text }}</div>
-          <div v-if="duration.concentration"><IconConcentration />&nbsp;Concentration</div>
-        </TarCard>
+      <div class="col-md-6 d-flex gap-2">
+        <span class="fw-bold">Durée.</span>
+        <span><font-awesome-icon :icon="duration.icon" />&nbsp;{{ duration.text }}</span>
+        <span v-if="duration.concentration"><IconConcentration />&nbsp;Concentration</span>
       </div>
-    </div>
-    <div v-if="ability.components.focus || ability.components.material" class="row text-center">
-      <div v-if="ability.components.focus" class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold"><IconFocus />&nbsp;Focus</div>
-          <div>{{ ability.components.focus }}</div>
-        </TarCard>
+      <div v-if="ability.components.focus" class="d-flex gap-2" :class="{ 'col-md-6': showTwoColumns }">
+        <span class="fw-bold">Focus.</span>
+        <span><IconFocus />&nbsp;{{ ability.components.focus }}</span>
       </div>
-      <div v-if="ability.components.material" class="col mb-4">
-        <TarCard class="h-100">
-          <div class="fw-bold"><IconMaterial />&nbsp;Matériel</div>
-          <div>{{ ability.components.material }}</div>
-        </TarCard>
+      <div v-if="ability.components.material" class="d-flex gap-2" :class="{ 'col-md-6': showTwoColumns }">
+        <span class="fw-bold">Matériel.</span>
+        <span><IconMaterial />&nbsp;{{ ability.components.material }}</span>
       </div>
     </div>
     <MarkdownContent v-if="ability.htmlContent" :text="ability.htmlContent" />
@@ -151,4 +137,13 @@ const range = computed<Range>(() => {
     meters: [$n(meters, "integer"), $t("unit.Meter", Math.floor(meters))].join(" "),
   };
 });
+
+const showTwoColumns = computed<boolean>(() =>
+  Boolean(
+    props.ability.components.focus &&
+    props.ability.components.focus.length <= 30 &&
+    props.ability.components.material &&
+    props.ability.components.material.length <= 30,
+  ),
+);
 </script>
