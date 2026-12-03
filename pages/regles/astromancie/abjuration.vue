@@ -1,6 +1,6 @@
 <template>
   <main class="container">
-    <div class="d-flex flex-column flex-md-row align-items-md-start gap-4">
+    <div class="d-flex flex-column flex-md-row align-items-md-start column-gap-4">
       <div class="flex-grow-1">
         <h1>{{ title }}</h1>
         <RulesBreadcrumb active="Abjuration" :parent="parent" />
@@ -9,7 +9,7 @@
           peuvent quand même blesser involontairement une créature qui ne respecte pas les interdits.
         </p>
       </div>
-      <div class="circle-glyph align-self-center">
+      <div class="circle-glyph align-self-center mb-4">
         <IconCircle circle="Abjuration" />
       </div>
     </div>
@@ -88,6 +88,8 @@ useSeo({
   title,
   description: "Découvrez le cercle d’Abjuration : des pouvoirs d’Astromancie voués à protéger, défendre et résister aux forces magiques.",
 });
+
+// TODO(fpion): fix all List interfaces with 3 columns, when displaying only two columns, grid/list mode should be right aligned (on mobile).
 </script>
 
 <style scoped>

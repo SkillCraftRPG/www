@@ -2,21 +2,20 @@
   <ClientOnly>
     <h2 class="h3">Liste des pouvoirs</h2>
     <div class="row">
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="mb-4" :class="classes">
         <SearchInput :model-value="search" @update:model-value="setQuery('search', $event)" />
       </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div v-if="categories.length" class="mb-4" :class="classes">
         <SpellCategorySelect
-          v-if="categories.length"
           :categories="categories"
+          :label="isAstromancy ? 'Cercle de magie' : undefined"
           :model-value="category?.key ?? ''"
-          placeholder="Toutes"
+          :placeholder="isAstromancy ? 'Tous' : 'Toutes'"
           @update:model-value="selectCategory"
         />
       </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div v-if="subCategories.length" class="mb-4" :class="classes">
         <SpellCategorySelect
-          v-if="subCategories.length"
           :categories="subCategories"
           id="sub-category"
           label="Sous-catégorie"
@@ -25,7 +24,10 @@
           @update:model-value="setQuery('subcategory', $event)"
         />
       </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div v-if="isAstromancy" class="mb-4" :class="classes">
+        <SpellAstrologicalSignSelect :model-value="astrologicalSign" placeholder="Tous" @update:model-value="setQuery('sign', $event)" />
+      </div>
+      <div class="mb-4" :class="classes">
         <ListMode :model-value="mode" @update:model-value="setMode" />
       </div>
     </div>
@@ -33,7 +35,7 @@
       <h3 class="h5">Pouvoirs de tiers {{ group.tier }}</h3>
       <div v-if="mode === 'grid'" class="row">
         <div v-for="spell in group.spells" :key="spell.id" class="col-xs-12 col-sm-6 col-md-4 mb-4">
-          <SpellCard :category="spell.category" :spell="spell" class="d-flex flex-column h-100" />
+          <SpellCard :category="spell.category" :signs="isAstromancy" :spell="spell" class="d-flex flex-column h-100" />
         </div>
       </div>
       <table v-else-if="mode === 'list'" class="table table-striped text-center">
@@ -67,7 +69,8 @@
 <script setup lang="ts">
 import { arrayUtils } from "logitar-js";
 
-import type { Spell, SpellCategory } from "~/types/magic";
+import type { AstrologicalSign, Spell, SpellCategory } from "~/types/magic";
+import { SpellCategories } from "~/types/constants";
 
 type CategorizedSpell = Spell & {
   category?: SpellCategory;
@@ -85,9 +88,23 @@ const props = defineProps<{
   scope?: string;
 }>();
 
+const isAstromancy = computed<boolean>(() => {
+  switch (props.scope) {
+    case SpellCategories.Abjuration:
+    case SpellCategories.Astromancy:
+    case SpellCategories.Divination:
+    case SpellCategories.Enchantment:
+    case SpellCategories.Invocation:
+    case SpellCategories.Transmutation:
+      return true;
+  }
+  return false;
+});
+
 const search = computed<string>(() => getQuery("search").trim().toLocaleLowerCase());
 const categoryKey = computed<string>(() => getQuery("category").toLocaleLowerCase());
 const subCategoryKey = computed<string>(() => getQuery("subcategory").toLocaleLowerCase());
+const astrologicalSign = computed<string>(() => getQuery("sign"));
 
 const categories = computed<SpellCategory[]>(() => {
   const map = new Map<string, SpellCategory>();
@@ -118,6 +135,17 @@ const category = computed<SpellCategory | undefined>(() => categories.value.find
 const subCategories = computed<SpellCategory[]>(() => orderBy(category.value?.children ?? [], "key"));
 const subCategory = computed<SpellCategory | undefined>(() => subCategories.value.find((item) => item.key.toLocaleLowerCase() === subCategoryKey.value));
 
+const classes = computed<string[]>(() => {
+  const classes: string[] = ["col-xs-12", "col-sm-6"];
+  if (isAstromancy.value || categories.value.length) {
+    classes.push("col-md-4");
+  }
+  if ((isAstromancy.value && categories.value.length) || (categories.value.length && subCategories.value.length)) {
+    classes.push("col-lg-3");
+  }
+  return classes;
+});
+
 const groups = computed<SpellGroup[]>(() => {
   const map = new Map<number, Spell[]>();
   props.items.forEach((spell) => {
@@ -131,6 +159,9 @@ const groups = computed<SpellGroup[]>(() => {
       !spell.categories.some((cat) => cat.id === category.value?.id) &&
       !spell.categories.some((cat) => cat.parent?.id === category.value?.id)
     ) {
+      return;
+    }
+    if (astrologicalSign.value && !spell.astrologicalSigns.includes(astrologicalSign.value as AstrologicalSign)) {
       return;
     }
 

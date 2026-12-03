@@ -3,11 +3,13 @@
 </template>
 
 <script setup lang="ts">
+import type { MagicCircle } from "~/types/magic";
+
 const props = defineProps<{
-  circle: string;
+  circle: MagicCircle;
 }>();
 
-const glyphs = indexGlyphs(import.meta.glob("~/assets/img/astromancie/cercles/*.svg", { eager: true, import: "default", query: "?raw" }));
+const glyphs = indexGlyphs(import.meta.glob("~/assets/img/astromancy/circles/*.svg", { eager: true, import: "default", query: "?raw" }));
 
 function indexGlyphs(modules: Record<string, string>): Map<string, string> {
   const index = new Map<string, string>();
@@ -23,7 +25,7 @@ function indexGlyphs(modules: Record<string, string>): Map<string, string> {
   return index;
 }
 
-const icon = computed<string>(() => glyphs.get(unaccent(props.circle.trim()).toLocaleLowerCase("fr")) ?? "");
+const icon = computed<string>(() => glyphs.get(unaccent(props.circle.trim()).toLowerCase()) ?? "");
 </script>
 
 <style scoped>

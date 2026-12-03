@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="title">
+  <title id="title">Divination — eye and Crystal symbol</title>
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Perfect mirror eyelids: top y=28 and bottom y=68 -->
+    <path d="M10 48 Q50 8 90 48 Q50 88 10 48 Z"/>
+    <!-- Exactly 270 degrees, opening in the upper-right quadrant -->
+    <path d="M50 28 A20 20 0 1 0 70 48"/>
+    <!-- Stem penetrates 20 units into the 40-unit-tall eye: 50% -->
+    <path d="M50 48 V86"/>
+  </g>
+</svg>

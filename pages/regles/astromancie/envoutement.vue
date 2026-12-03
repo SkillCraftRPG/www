@@ -1,6 +1,6 @@
 <template>
   <main class="container">
-    <div class="d-flex flex-column flex-md-row align-items-md-start gap-4">
+    <div class="d-flex flex-column flex-md-row align-items-md-start column-gap-4">
       <div class="flex-grow-1">
         <h1>{{ title }}</h1>
         <RulesBreadcrumb active="Envoûtement" :parent="parent" />
@@ -9,8 +9,8 @@
           dévastateur, mais il peut également éviter des désastres.
         </p>
       </div>
-      <div class="circle-glyph align-self-center">
-        <IconCircle circle="Envoûtement" />
+      <div class="circle-glyph align-self-center mb-4">
+        <IconCircle circle="Enchantment" />
       </div>
     </div>
     <!-- Charme instinctif (Allégeance) -->

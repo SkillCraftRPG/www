@@ -27,30 +27,33 @@
       </li>
     </ul>
     <div class="row">
-      <div v-for="item in pentacle" :key="item.circle" class="col-xs-12 col-sm-6 col-md-4 col-lg-3 col-fifth mb-4">
+      <div v-for="circle in circles" :key="circle.name" class="col-xs-12 col-sm-6 col-md-4 col-lg-3 col-fifth mb-4">
         <TarCard>
           <template #title-override>
-            <h5 class="card-title text-center mb-3"><IconCircle :circle="item.circle" />&nbsp;{{ item.circle }}</h5>
+            <h5 class="card-title text-center mb-3"><IconCircle :circle="circle.name" />&nbsp;{{ $t(`magic.circle.options.${circle.name}`) }}</h5>
           </template>
           <template #subtitle-override>
             <h6 class="card-subtitle text-center mb-3 text-body-secondary">
-              <span v-for="element in item.elements" :key="element" class="mx-3"><IconElement :element="element" />&nbsp;{{ element }}</span>
+              <span v-for="element in circle.elements" :key="element" class="mx-3"><IconElement :element="element" />&nbsp;{{ element }}</span>
             </h6>
           </template>
           <div class="d-table mx-auto text-start">
-            <div v-for="sign in item.signs" :key="sign"><IconSign :sign="sign" />&nbsp;{{ sign }}</div>
+            <div v-for="sign in circle.signs" :key="sign.value"><IconSign :sign="sign.value" />&nbsp;{{ sign.text }}</div>
           </div>
         </TarCard>
       </div>
     </div>
     <div class="text-center">
-      <img :alt="title" src="@/assets/img/astromancie/pentacle.png" />
+      <img :alt="title" src="@/assets/img/astromancy/pentacle.png" />
     </div>
   </main>
 </template>
 
 <script setup lang="ts">
+import { arrayUtils } from "logitar-js";
+
 import pentacle from "~/assets/data/pentacle.json";
+import type { AstrologicalSign, MagicCircle } from "~/types/magic";
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 
 const parent: Breadcrumb[] = [
@@ -58,6 +61,31 @@ const parent: Breadcrumb[] = [
   { text: "Astromancie", to: "/regles/astromancie" },
 ];
 const title: string = "Pentacle";
+const { orderBy } = arrayUtils;
+
+type Sign = {
+  sort: string;
+  text: string;
+  value: AstrologicalSign;
+};
+type Circle = {
+  name: MagicCircle;
+  elements: string[];
+  signs: Sign[];
+};
+const circles = computed<Circle[]>(() =>
+  pentacle.map(({ circle, elements, signs }) => ({
+    name: circle as MagicCircle,
+    elements,
+    signs: orderBy(
+      signs.map((value) => {
+        const text: string = $t(`astrologicalSign.options.${value}`);
+        return { sort: unaccent(text), text, value } as Sign;
+      }),
+      "sort",
+    ),
+  })),
+);
 
 useSeo({
   title,

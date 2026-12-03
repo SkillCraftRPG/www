@@ -1,6 +1,37 @@
 import type { Aggregate } from "./game";
 
+export type AstrologicalSign =
+  | "Amphora"
+  | "Archer"
+  | "Caduceus"
+  | "Capricorn"
+  | "Chariot"
+  | "Clock"
+  | "Crab"
+  | "Cradle"
+  | "Eagle"
+  | "Fish"
+  | "Hourglass"
+  | "Ladder"
+  | "Lion"
+  | "Lotus"
+  | "Lyre"
+  | "Moon"
+  | "Octopus"
+  | "Rooster"
+  | "Saber"
+  | "Scales"
+  | "Scorpion"
+  | "Seashell"
+  | "Sickle"
+  | "Tree"
+  | "Turtle"
+  | "Viper"
+  | "Warhorse";
+
 export type DurationUnit = "Day" | "Hour" | "Minute" | "Month " | "Round" | "Second" | "Week " | "Year";
+
+export type MagicCircle = "Abjuration" | "Conjuration" | "Divination" | "Enchantment" | "Transmutation";
 
 export type Spell = Aggregate & {
   slug: string;
@@ -9,6 +40,7 @@ export type Spell = Aggregate & {
   metaDescription?: string | null;
   summary?: string | null;
   htmlContent?: string | null;
+  astrologicalSigns: AstrologicalSign[];
   abilities: SpellAbility[];
   categories: SpellCategory[];
 };
@@ -48,3 +80,35 @@ export type SpellDuration = {
   unit: DurationUnit;
   concentration: boolean;
 };
+
+export const ASTROLOGICAL_SIGNS: AstrologicalSign[] = [
+  "Amphora",
+  "Archer",
+  "Caduceus",
+  "Capricorn",
+  "Chariot",
+  "Clock",
+  "Crab",
+  "Cradle",
+  "Eagle",
+  "Fish",
+  "Hourglass",
+  "Ladder",
+  "Lion",
+  "Lotus",
+  "Lyre",
+  "Moon",
+  "Octopus",
+  "Rooster",
+  "Saber",
+  "Scales",
+  "Scorpion",
+  "Seashell",
+  "Sickle",
+  "Tree",
+  "Turtle",
+  "Viper",
+  "Warhorse",
+];
+
+export const MAGIC_CIRCLES: MagicCircle[] = ["Abjuration", "Conjuration", "Divination", "Enchantment", "Transmutation"];
