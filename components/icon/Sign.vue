@@ -9,7 +9,7 @@ const props = defineProps<{
   sign: AstrologicalSign;
 }>();
 
-const glyphs = indexGlyphs(import.meta.glob("~/assets/img/astromancie/signes/*.svg", { eager: true, import: "default", query: "?raw" }));
+const glyphs = indexGlyphs(import.meta.glob("~/assets/img/astromancy/signs/*.svg", { eager: true, import: "default", query: "?raw" }));
 
 function indexGlyphs(modules: Record<string, string>): Map<string, string> {
   const index = new Map<string, string>();
