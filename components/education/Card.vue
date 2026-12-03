@@ -6,7 +6,7 @@
   </LinkCard>
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import type { Education } from "~/types/game";
 
 defineProps<{

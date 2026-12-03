@@ -2,7 +2,7 @@
   <LinkCard :text="species.summary" :title="species.name" :to="`/regles/especes/${species.slug}`" />
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import type { Species } from "~/types/lineages";
 
 defineProps<{

@@ -7,7 +7,7 @@
   </LinkCard>
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import type { Specialization } from "~/types/specializations";
 
 defineProps<{

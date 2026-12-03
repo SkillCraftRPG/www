@@ -28,7 +28,7 @@
   </div>
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import { arrayUtils } from "logitar-js";
 
 import type { Attribute, Skill, Statistic } from "~/types/game";
