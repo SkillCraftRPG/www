@@ -38,9 +38,8 @@
     </p>
     <ul>
       <li>
-        Il se voit conférer un nombre de points de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink>{{ " "
-        }}<NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> égal à son
-        <NuxtLink to="/regles/personnages/progression/niveau">niveau</NuxtLink>.
+        Il se voit conférer un nombre de points <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de
+        <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> égal à son <NuxtLink to="/regles/personnages/progression/niveau">niveau</NuxtLink>.
       </li>
       <li>
         Ses <NuxtLink to="/regles/combat/attaque/melee">attaques de mêlée</NuxtLink> infligent
