@@ -17,7 +17,7 @@
     <h3 id="vigueur-diabolique" class="h5">Vigueur diabolique</h3>
     <p>
       Le personnage peut canaliser à volonté le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/toucher-vampirique">Toucher vampirique</NuxtLink> en
+      <NuxtLink to="/regles/magie/pouvoirs/toucher-vampirique">Toucher vampirique</NuxtLink> (<i>Simulacre de vie</i>) en
       <NuxtLink to="/regles/magie/parametres/portee">se désignant comme cible</NuxtLink>.
     </p>
     <h3 id="vision-fantomatique" class="h5">Vision fantomatique</h3>

@@ -2,8 +2,8 @@
   <div>
     <h3 id="bourbier-mental" class="h5">Bourbier mental</h3>
     <p>
-      Une fois par jour, le personnage peut canaliser le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 4</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/migraine">Migraine</NuxtLink> en prononçant des syllabes ne faisant aucun sens.
+      Une fois par jour, le personnage peut canaliser le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 5</NuxtLink> du pouvoir
+      <NuxtLink to="/regles/magie/pouvoirs/temporalite">Temporalité</NuxtLink> en prononçant des syllabes ne faisant aucun sens.
     </p>
     <h3 id="contemplation" class="h5">Contemplation</h3>
     <p>
@@ -15,8 +15,8 @@
     <h3 id="cristallisation" class="h5">Cristallisation</h3>
     <p>
       Lorsque le personnage reçoit des <NuxtLink to="/regles/combat/degats">points de dégâts</NuxtLink>, il peut utiliser sa
-      <NuxtLink to="/regles/combat/deroulement/tour">réaction</NuxtLink> afin de devenir un cristal de glace. Il se voit conférer un nombre de
-      <NuxtLink to="/regles/combat/degats/temporaire">points de Vitalité temporaires</NuxtLink> égal à son
+      <NuxtLink to="/regles/combat/deroulement/tour">réaction</NuxtLink> afin de devenir un cristal de glace. Il se voit conférer un nombre de points
+      <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> égal à son
       <NuxtLink to="/regles/personnages/progression/niveau">niveau</NuxtLink> immédiatement avant de recevoir les dégâts. Il devient
       <NuxtLink to="/regles/combat/conditions/incapable">incapable</NuxtLink> et <NuxtLink to="/regles/combat/degats/efficacite">vulnérable</NuxtLink> aux
       dégâts de <NuxtLink to="/regles/combat/degats/types">feu</NuxtLink>. À la fin de son prochain

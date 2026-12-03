@@ -3,9 +3,9 @@
     <h3 id="sculpteur-chair" class="h5">Sculpteur de la chair</h3>
     <p>
       Le personnage peut canaliser à volonté le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/polymorphisme">Polymorphisme</NuxtLink> en
+      <NuxtLink to="/regles/magie/pouvoirs/metamorphose">Métamorphose</NuxtLink> (<i>Métamorphose</i>) en
       <NuxtLink to="/regles/magie/parametres/portee">se désignant comme cible</NuxtLink>. Une fois par jour, il peut également canaliser le niveau 4 du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/polymorphisme">Polymorphisme</NuxtLink> afin de transformer une créature en bête.
+      <NuxtLink to="/regles/magie/pouvoirs/metamorphose">Métamorphose</NuxtLink> afin de transformer une créature en bête.
     </p>
     <h3 id="seduction" class="h5">Séduction</h3>
     <p>
@@ -17,8 +17,9 @@
     <p>
       Lorsque le personnage inflige une malédiction à une créature, par exemple par les
       <NuxtLink to="/regles/magie/pouvoirs/niveau">niveaux 2 et 3</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/benediction">Bénédiction</NuxtLink> (<i>Malédiction</i>), il crée un lien entre lui et cette créature. Ce lien est
-      brisé lorsque la malédiction prend fin. Une fois par <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink>, par une
+      <NuxtLink to="/regles/magie/pouvoirs/benediction">Bénédiction</NuxtLink> (<i>Malédiction</i>) ou par le niveau 3 du pouvoir
+      <NuxtLink to="/regles/magie/pouvoirs/calamite">Calamité</NuxtLink>, il crée un lien entre lui et cette créature. Ce lien est brisé lorsque la malédiction
+      prend fin. Une fois par <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink>, par une
       <NuxtLink to="/regles/combat/deroulement/tour">action</NuxtLink>, il peut se téléporter à 1,5 mètres de la position de cette créature. Afin d’utiliser
       cette capacité, le personnage doit <NuxtLink to="/regles/aventure/environnement/vision">voir</NuxtLink> la créature, et celle-ci doit se trouver à 9
       mètres ou moins de la position du personnage.
