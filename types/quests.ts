@@ -1,4 +1,4 @@
-import type { Aggregate } from "./game";
+import type { Aggregate } from "./api";
 
 export type Quest = {
   id: string;

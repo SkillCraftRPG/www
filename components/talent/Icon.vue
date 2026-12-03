@@ -1,7 +1,7 @@
 <template>
-  <font-awesome-icon :icon="Icons.talent" />
+  <font-awesome-icon :icon="ICONS.talent" />
 </template>
 
 <script setup lang="ts">
-import { Icons } from "~/types/constants";
+import { ICONS } from "~/types/components";
 </script>

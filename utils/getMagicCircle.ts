@@ -1,23 +1,23 @@
-import { SpellCategories } from "~/types/constants";
 import type { MagicCircle, Spell } from "~/types/magic";
+import { SPELL_CATEGORIES } from "~/types/magic";
 
 export default function (spell: Spell): MagicCircle | undefined {
   const circles: Set<MagicCircle> = new Set();
   spell.categories.forEach((category) => {
     switch (category.id) {
-      case SpellCategories.Abjuration:
+      case SPELL_CATEGORIES.Abjuration:
         circles.add("Abjuration");
         break;
-      case SpellCategories.Conjuration:
+      case SPELL_CATEGORIES.Conjuration:
         circles.add("Conjuration");
         break;
-      case SpellCategories.Divination:
+      case SPELL_CATEGORIES.Divination:
         circles.add("Divination");
         break;
-      case SpellCategories.Enchantment:
+      case SPELL_CATEGORIES.Enchantment:
         circles.add("Enchantment");
         break;
-      case SpellCategories.Transmutation:
+      case SPELL_CATEGORIES.Transmutation:
         circles.add("Transmutation");
         break;
     }

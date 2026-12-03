@@ -1,4 +1,5 @@
-import type { Aggregate, Feature, Language, SizeCategory } from "./game";
+import type { Aggregate } from "./api";
+import type { Feature, Language, SizeCategory } from "./game";
 
 export type Age = {
   teenager: number;

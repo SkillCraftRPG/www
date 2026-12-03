@@ -20,7 +20,7 @@
 <script setup lang="ts">
 import type { RouteLocationAsPathGeneric, RouteLocationAsRelativeGeneric } from "vue-router";
 
-import { Icons } from "~/types/constants";
+import { ICONS } from "~/types/components";
 
 type Tile = {
   icon?: string;
@@ -47,7 +47,7 @@ const tiles = computed<Tile[]>(() => [
     to: "/regles/statistiques",
   },
   {
-    icon: Icons.skill,
+    icon: ICONS.skill,
     text: "Compétences",
     to: "/regles/competences",
   },
@@ -72,7 +72,7 @@ const tiles = computed<Tile[]>(() => [
     to: "/regles/educations",
   },
   {
-    icon: Icons.talent,
+    icon: ICONS.talent,
     text: "Talents",
     to: "/regles/talents",
   },

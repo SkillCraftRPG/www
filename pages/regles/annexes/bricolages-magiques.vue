@@ -46,13 +46,13 @@
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 import type { SearchResults } from "~/types/game";
 import type { Spell } from "~/types/magic";
-import { SpellCategories } from "~/types/constants";
+import { SPELL_CATEGORIES } from "~/types/magic";
 
 const config = useRuntimeConfig();
 const parent: Breadcrumb[] = [{ text: "Annexes", to: "/regles/annexes" }];
 const title: string = "Bricolages magiques";
 
-const category: string = SpellCategories.MagicalTinkering;
+const category: string = SPELL_CATEGORIES.MagicalTinkering;
 const { data } = await useLazyAsyncData<SearchResults<Spell>>(
   `spells:${category}`,
   () =>

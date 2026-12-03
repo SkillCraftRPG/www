@@ -1,4 +1,5 @@
-import type { Aggregate, Skill } from "./game";
+import type { Aggregate } from "./api";
+import type { Skill } from "./game";
 
 export type Talent = Aggregate & {
   slug: string;

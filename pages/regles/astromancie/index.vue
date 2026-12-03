@@ -34,7 +34,7 @@
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 import type { SearchResults } from "~/types/game";
 import type { MagicCircle, Spell } from "~/types/magic";
-import { SpellCategories } from "~/types/constants";
+import { SPELL_CATEGORIES } from "~/types/magic";
 
 const config = useRuntimeConfig();
 const parent: Breadcrumb[] = [{ text: "Annexes", to: "/regles/annexes" }];
@@ -100,7 +100,7 @@ const circles: CircleItem[] = [
   },
 ];
 
-const category: string = SpellCategories.Astromancy;
+const category: string = SPELL_CATEGORIES.Astromancy;
 const { data } = await useLazyAsyncData<SearchResults<Spell>>(
   `spells:${category}`,
   () =>

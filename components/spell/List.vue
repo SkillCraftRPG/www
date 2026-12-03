@@ -70,7 +70,7 @@
 import { arrayUtils } from "logitar-js";
 
 import type { AstrologicalSign, Spell, SpellCategory } from "~/types/magic";
-import { SpellCategories } from "~/types/constants";
+import { SPELL_CATEGORIES } from "~/types/magic";
 
 type CategorizedSpell = Spell & {
   category?: SpellCategory;
@@ -90,12 +90,12 @@ const props = defineProps<{
 
 const isAstromancy = computed<boolean>(() => {
   switch (props.scope) {
-    case SpellCategories.Abjuration:
-    case SpellCategories.Astromancy:
-    case SpellCategories.Conjuration:
-    case SpellCategories.Divination:
-    case SpellCategories.Enchantment:
-    case SpellCategories.Transmutation:
+    case SPELL_CATEGORIES.Abjuration:
+    case SPELL_CATEGORIES.Astromancy:
+    case SPELL_CATEGORIES.Conjuration:
+    case SPELL_CATEGORIES.Divination:
+    case SPELL_CATEGORIES.Enchantment:
+    case SPELL_CATEGORIES.Transmutation:
       return true;
   }
   return false;
