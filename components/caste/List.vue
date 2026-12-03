@@ -4,7 +4,7 @@
       <div class="col-xs-12 col-sm-6 mb-4">
         <SearchInput :model-value="search" @update:model-value="setQuery('search', $event)" />
       </div>
-      <div class="col-xs-12 col-sm-6 mb-4">
+      <div class="col-xs-12 col-sm-6 mb-4 ms-auto">
         <ListMode :model-value="mode" @update:model-value="setMode" />
       </div>
     </div>
