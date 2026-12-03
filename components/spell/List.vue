@@ -25,12 +25,12 @@
           placeholder="Toutes"
           @update:model-value="setQuery('subcategory', $event)"
         />
-        <SpellAstrologicalSignSelect
+        <!-- <SpellAstrologicalSignSelect
           v-else-if="isAstromancy"
           :model-value="astrologicalSign"
           placeholder="Tous"
           @update:model-value="setQuery('sign', $event)"
-        />
+        /> -->
       </div>
       <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
         <ListMode :model-value="mode" @update:model-value="setMode" />
@@ -93,7 +93,18 @@ const props = defineProps<{
   scope?: string;
 }>();
 
-const isAstromancy = computed<boolean>(() => props.scope === SpellCategories.Astromancy);
+const isAstromancy = computed<boolean>(() => {
+  switch (props.scope) {
+    case SpellCategories.Abjuration:
+    case SpellCategories.Astromancy:
+    case SpellCategories.Divination:
+    case SpellCategories.Enchantment:
+    case SpellCategories.Invocation:
+    case SpellCategories.Transmutation:
+      return true;
+  }
+  return false;
+});
 
 const search = computed<string>(() => getQuery("search").trim().toLocaleLowerCase());
 const categoryKey = computed<string>(() => getQuery("category").toLocaleLowerCase());

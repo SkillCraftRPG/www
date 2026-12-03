@@ -10,7 +10,7 @@
         </p>
       </div>
       <div class="circle-glyph align-self-center">
-        <IconCircle circle="Invocation" />
+        <IconCircle circle="Conjuration" />
       </div>
     </div>
     <!-- Invocation contrôlée (Allégeance) -->

@@ -10,7 +10,7 @@
         </p>
       </div>
       <div class="circle-glyph align-self-center">
-        <IconCircle circle="Envoûtement" />
+        <IconCircle circle="Enchantment" />
       </div>
     </div>
     <!-- Charme instinctif (Allégeance) -->

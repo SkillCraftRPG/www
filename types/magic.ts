@@ -31,6 +31,8 @@ export type AstrologicalSign =
 
 export type DurationUnit = "Day" | "Hour" | "Minute" | "Month " | "Round" | "Second" | "Week " | "Year";
 
+export type MagicCircle = "Abjuration" | "Conjuration" | "Divination" | "Enchantment" | "Transmutation";
+
 export type Spell = Aggregate & {
   slug: string;
   name: string;
@@ -108,3 +110,5 @@ export const ASTROLOGICAL_SIGNS: AstrologicalSign[] = [
   "Viper",
   "Warhorse",
 ];
+
+export const MAGIC_CIRCLES: MagicCircle[] = ["Abjuration", "Conjuration", "Divination", "Enchantment", "Transmutation"];

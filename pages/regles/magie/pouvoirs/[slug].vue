@@ -5,6 +5,7 @@
       <RulesBreadcrumb :active="title" :parent="parent" />
       <SpellInfo :spell="spell" />
       <MarkdownContent v-if="spell.htmlContent" :text="spell.htmlContent" />
+      <SpellAstromancy v-if="isAstromancy" :spell="spell" />
       <template v-for="group in abilities" :key="group.level">
         <div class="d-flex align-items-center gap-3">
           <h2 class="h3">Niveau {{ group.level }}</h2>
@@ -50,6 +51,7 @@ const { data } = await useAsyncData<Spell>(
 const spell = computed<Spell | undefined>(() => data.value ?? undefined);
 const title = computed<string>(() => spell.value?.name ?? "");
 const description = computed<string>(() => spell.value?.metaDescription ?? "");
+const isAstromancy = computed<boolean>(() => Boolean(spell.value && getMagicCircle(spell.value) && spell.value.astrologicalSigns.length));
 
 type GroupedAbilities = {
   level: number;

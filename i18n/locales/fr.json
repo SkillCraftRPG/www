@@ -15,6 +15,7 @@
     }
   },
   "astrologicalSign": {
+    "label": "Signe astrologique | Signe astrologique | Signes astrologiques",
     "options": {
       "Amphora": "Amphore",
       "Archer": "Archer",

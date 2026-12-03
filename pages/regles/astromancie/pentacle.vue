@@ -30,7 +30,7 @@
       <div v-for="circle in circles" :key="circle.name" class="col-xs-12 col-sm-6 col-md-4 col-lg-3 col-fifth mb-4">
         <TarCard>
           <template #title-override>
-            <h5 class="card-title text-center mb-3"><IconCircle :circle="circle.name" />&nbsp;{{ circle.name }}</h5>
+            <h5 class="card-title text-center mb-3"><IconCircle :circle="circle.name" />&nbsp;{{ $t(`magic.circle.options.${circle.name}`) }}</h5>
           </template>
           <template #subtitle-override>
             <h6 class="card-subtitle text-center mb-3 text-body-secondary">
@@ -44,7 +44,7 @@
       </div>
     </div>
     <div class="text-center">
-      <img :alt="title" src="@/assets/img/astromancie/pentacle.png" />
+      <img :alt="title" src="@/assets/img/astromancy/pentacle.png" />
     </div>
   </main>
 </template>
@@ -53,7 +53,7 @@
 import { arrayUtils } from "logitar-js";
 
 import pentacle from "~/assets/data/pentacle.json";
-import type { AstrologicalSign } from "~/types/magic";
+import type { AstrologicalSign, MagicCircle } from "~/types/magic";
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 
 const parent: Breadcrumb[] = [
@@ -69,13 +69,13 @@ type Sign = {
   value: AstrologicalSign;
 };
 type Circle = {
-  name: string;
+  name: MagicCircle;
   elements: string[];
   signs: Sign[];
 };
 const circles = computed<Circle[]>(() =>
   pentacle.map(({ circle, elements, signs }) => ({
-    name: circle,
+    name: circle as MagicCircle,
     elements,
     signs: orderBy(
       signs.map((value) => {

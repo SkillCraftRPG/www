@@ -21,7 +21,7 @@
       <div v-for="(circle, index) in circles" :key="index" class="col-xs-12 col-sm-6 col-md-4 col-lg-3 col-fifth mb-4">
         <LinkCard class="d-flex flex-column h-100" :text="circle.description" :to="circle.path">
           <template #title-override>
-            <h2 class="card-title h5"><IconCircle :circle="circle.title" />&nbsp;{{ circle.title }}</h2>
+            <h2 class="card-title h5"><IconCircle :circle="circle.name" />&nbsp;{{ $t(`magic.circle.options.${circle.name}`) }}</h2>
           </template>
         </LinkCard>
       </div>
@@ -33,7 +33,7 @@
 <script setup lang="ts">
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 import type { SearchResults } from "~/types/game";
-import type { Spell } from "~/types/magic";
+import type { MagicCircle, Spell } from "~/types/magic";
 import { SpellCategories } from "~/types/constants";
 
 const config = useRuntimeConfig();
@@ -43,6 +43,11 @@ const title: string = "Astromancie";
 type MenuItem = {
   path: string;
   title: string;
+  description: string;
+};
+type CircleItem = {
+  path: string;
+  name: MagicCircle;
   description: string;
 };
 const items: MenuItem[] = [
@@ -67,30 +72,30 @@ const items: MenuItem[] = [
     description: "Rites, serments et rangs guidant la progression des mages.",
   },
 ];
-const circles: MenuItem[] = [
+const circles: CircleItem[] = [
   {
     path: "/regles/astromancie/abjuration",
-    title: "Abjuration",
+    name: "Abjuration",
     description: "Pouvoirs protecteurs et de défense contre la magie.",
   },
   {
     path: "/regles/astromancie/divination",
-    title: "Divination",
+    name: "Divination",
     description: "Pouvoirs pour voir le passé, le présent et l’avenir.",
   },
   {
     path: "/regles/astromancie/envoutement",
-    title: "Envoûtement",
+    name: "Enchantment",
     description: "Pouvoirs pour charmer, tromper et contrôler l’esprit.",
   },
   {
     path: "/regles/astromancie/invocation",
-    title: "Invocation",
+    name: "Conjuration",
     description: "Pouvoirs pour manipuler l’énergie et la matière.",
   },
   {
     path: "/regles/astromancie/transmutation",
-    title: "Transmutation",
+    name: "Transmutation",
     description: "Pouvoirs pour transformer la réalité et la matière.",
   },
 ];
