@@ -1,0 +1,119 @@
+<<<SOURCE castes.csv:amuseur:Name>>>
+Amuseur
+
+<<<SOURCE castes.csv:amuseur:MetaDescription>>>
+Découvrez la caste Amuseur, artiste itinérant dont les spectacles apportent joie, notoriété et influence auprès du peuple comme des nobles.
+
+<<<SOURCE castes.csv:amuseur:Summary>>>
+Artiste itinérant gagnant prestige et faveurs par ses spectacles.
+
+<<<SOURCE castes.csv:amuseur:HtmlContent>>>
+Adepte d’art, de poésie, de cirque ou de théâtre, l’amuseur ère de villages en cités afin d’offrir ses performances. Bien plus qu’un simple gagne-pain, cela lui permet de former un réseau de contacts et de recueillir toutes sortes d’informations.
+
+<<<SOURCE castes.csv:artisan:Name>>>
+Artisan
+
+<<<SOURCE castes.csv:artisan:MetaDescription>>>
+Découvrez la caste Artisan, experte en transformation des matières brutes, membre d’une organisation professionnelle et maître des outils et matériaux.
+
+<<<SOURCE castes.csv:artisan:Summary>>>
+Expert des métiers manuels, membre d’une organisation d’artisans.
+
+<<<SOURCE castes.csv:artisan:HtmlContent>>>
+L’artisan est un expert d’un procédé de transformation des matières brutes. Il peut être un boulanger, un forgeron, un orfèvre, un tisserand ou pratiquer tout genre de profession œuvrant dans la transformation des matières brutes.
+
+<<<SOURCE castes.csv:boheme:Name>>>
+Bohème
+
+<<<SOURCE castes.csv:boheme:MetaDescription>>>
+Découvrez la caste Bohème, marginale et rusée, vivant d’expédients, de marchés noirs et d’alliances avec les hors-la-loi pour survivre aux marges du monde.
+
+<<<SOURCE castes.csv:boheme:Summary>>>
+Vagabond rusé, vivant d’expédients et de réseaux clandestins.
+
+<<<SOURCE castes.csv:boheme:HtmlContent>>>
+Le bohème ne possède aucun domicile fixe ni occupation permanente. Il doit sa survie à la bonté des autres lorsqu’il mendie ou aux crimes qu’il perpètre dans les centres urbains. Il est incapable de s’intégrer à la société dont laquelle il dépend afin de survivre, il est donc fréquemment rejeté par celle-ci.
+
+<<<SOURCE castes.csv:exile:Name>>>
+Exilé
+
+<<<SOURCE castes.csv:exile:MetaDescription>>>
+Découvrez la caste des Exilés, survivants endurcis bannis de leur peuple, maîtres de la survie, du pistage et de la vengeance dans les terres sauvages.
+
+<<<SOURCE castes.csv:exile:Summary>>>
+Banni de son peuple, il survit seul grâce à ses sens affûtés.
+
+<<<SOURCE castes.csv:exile:HtmlContent>>>
+Banni par son peuple ou par choix personnel, l’exilé a recours à son instinct de survie et à sa connaissance des milieux sauvages afin de survivre à son environnement. Il garde de souvenirs amers de son ancienne vie et prépare aigrement sa vengeance.
+
+<<<SOURCE castes.csv:guerisseur:Name>>>
+Guérisseur
+
+<<<SOURCE castes.csv:guerisseur:MetaDescription>>>
+Découvrez la caste du Guérisseur, maître de la médecine et du soin, dont la notoriété médicale inspire confiance et ouvre les portes de toutes classes.
+
+<<<SOURCE castes.csv:guerisseur:Summary>>>
+Soigneur respecté, reconnu pour ses conseils et son expertise médicale.
+
+<<<SOURCE castes.csv:guerisseur:HtmlContent>>>
+Le guérisseur est responsable du maintien et de l’amélioration de la santé de la communauté ou de la société pour laquelle il œuvre. Sa clientèle est vaste : il doit soigner les citadins bourgeois, la haute noblesse, mais aussi les pauvres paysans, et parfois même les chasseurs en territoire sauvage et les soldats blessés sur un champ de bataille.
+
+<<<SOURCE castes.csv:marchand:Name>>>
+Marchand
+
+<<<SOURCE castes.csv:marchand:MetaDescription>>>
+Découvrez la caste du Marchand, expert en communication et en analyse, capable de négocier, commercer et tisser des liens dans tous les milieux.
+
+<<<SOURCE castes.csv:marchand:Summary>>>
+Négociateur habile, il échange, analyse et tisse des relations utiles.
+
+<<<SOURCE castes.csv:marchand:HtmlContent>>>
+Propriétaire d’une boutique ou vendeur ambulant, le marchand est un des derniers maillons de la chaîne de production de sa société. Sa profession requiert de sa part une excellente communication ainsi qu’un bon sens d’analyse afin de s’assurer de la qualité des produits vendus.
+
+<<<SOURCE castes.csv:milicien:Name>>>
+Milicien
+
+<<<SOURCE castes.csv:milicien:MetaDescription>>>
+Découvrez la caste du Milicien, défenseur des citoyens et bras armé de la loi, formé au combat rapproché et habitué à un sommeil militaire rigoureux.
+
+<<<SOURCE castes.csv:milicien:Summary>>>
+Protecteur du peuple, formé au combat et à la discipline militaire.
+
+<<<SOURCE castes.csv:milicien:HtmlContent>>>
+Le milicien est responsable de protéger les citoyens sur les terres de son seigneur. Il possède les droits mais également la responsabilité de faire appliquer les lois. Il doit également parfois jouer le rôle d’éclaireur et de soldat au sein de l’armée de sa patrie.
+
+<<<SOURCE castes.csv:noble:Name>>>
+Noble
+
+<<<SOURCE castes.csv:noble:MetaDescription>>>
+Découvrez la caste des Nobles, gardiens des lois et du prestige familial, maîtres de la diplomatie et du pouvoir au sein de l’aristocratie.
+
+<<<SOURCE castes.csv:noble:Summary>>>
+Dirige, arbitre et rayonne grâce au prestige de la noblesse.
+
+<<<SOURCE castes.csv:noble:HtmlContent>>>
+Riche propriétaire terrien ou lié par son sang à un seigneur, le noble est responsable de l’administration et de la gouvernance de terres. Il codifie les lois et tranche en cas de différents. L’ensemble de ses tâches est lourd de responsabilités et pousse parfois les héritiers nobles à quitter leur famille avant d’hériter de ces fonctions.
+
+<<<SOURCE castes.csv:paysan:Name>>>
+Paysan
+
+<<<SOURCE castes.csv:paysan:MetaDescription>>>
+Découvrez la caste des Paysans, piliers laborieux de la société, dotés d’une endurance hors pair et d’un savoir rustique ancré dans la simplicité.
+
+<<<SOURCE castes.csv:paysan:Summary>>>
+Travailleurs endurants, humbles et solidaires, maîtres du labeur.
+
+<<<SOURCE castes.csv:paysan:HtmlContent>>>
+Les paysans représentent la base de la pyramide hiérarchique de leur société, bien que les plus nombreux. Ils sont affectés aux tâches les moins louables mais les plus importantes au sein de la chaîne de production. Mineurs, bûcherons, agriculteurs ou autres professionnels, leur mode de vie requiert une bonne forme physique et une tolérance exceptionnelle à l’effort.
+
+<<<SOURCE castes.csv:religieux:Name>>>
+Religieux
+
+<<<SOURCE castes.csv:religieux:MetaDescription>>>
+Découvrez la caste Religieux, gardienne du culte et des traditions, œuvrant dans les temples pour apaiser les fidèles et interpréter les phénomènes surnaturels.
+
+<<<SOURCE castes.csv:religieux:Summary>>>
+Servant du culte, guide spirituel et interprète du surnaturel.
+
+<<<SOURCE castes.csv:religieux:HtmlContent>>>
+Les religieux sont responsables du culte et des traditions de leur société. Ils ont également le mandat de traiter les événements surnaturels et de rassurer la population quant à ceux-ci. Les religieux œuvrent dans un temple, un sanctuaire, une église ou tout autre lieu de culte. Ils peuvent compter sur l’aide d’autres fidèles, mais doivent également s’impliquer auprès de leur culte.

@@ -1,0 +1,290 @@
+<<<SOURCE doctrines.csv:Combattant_Adrenaline:Name>>>
+Adrénaline
+
+<<<SOURCE doctrines.csv:Elemancien_AmeElementaire:Name>>>
+Âme élémentaire
+
+<<<SOURCE doctrines.csv:Elemancien_AmeElementaire:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à sa spécialité élémentaire et acquiert gratuitement un de ces pouvoirs. Il peut utiliser de puissantes capacités élémentaires de tiers 2.
+
+<<<SOURCE doctrines.csv:Animiste_Animisme:Name>>>
+Animisme
+
+<<<SOURCE doctrines.csv:Animiste_Animisme:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 1 associés à son domaine d’animisme et acquiert gratuitement un de ces pouvoirs. Il acquiert une capacité de tiers 1 spécifique à son domaine d’animisme.
+
+<<<SOURCE doctrines.csv:Archer_Archerie:Name>>>
+Archerie
+
+<<<SOURCE doctrines.csv:Artificier_Armurier:Name>>>
+Armurier
+
+<<<SOURCE doctrines.csv:Astromancien_Astromancie:Name>>>
+Astromancie
+
+<<<SOURCE doctrines.csv:Astromancien_Astromancie:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 1 d’astromancie et acquiert gratuitement un de ces pouvoirs. Lorsqu’il acquiert un des talents suivants, il acquiert gratuitement l’autre : Initiation magique, Méditation.
+
+<<<SOURCE doctrines.csv:Eclaireur_AvantGarde:Name>>>
+Avant-garde
+
+<<<SOURCE doctrines.csv:Traqueur_Battue:Name>>>
+Battue
+
+<<<SOURCE doctrines.csv:Traqueur_Battue:HtmlContent>>>
+Lorsque le personnage porte un camouflage naturel, alors il se voit conférer un bonus (+10) supplémentaire à ses tests de Furtivité.
+
+<<<SOURCE doctrines.csv:Chaman_Chamanisme:Name>>>
+Chamanisme
+
+<<<SOURCE doctrines.csv:Chaman_Chamanisme:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à son domaine d’animisme et acquiert gratuitement un de ces pouvoirs. Il acquiert une capacité de tiers 2 spécifique à son domaine d’animisme.
+
+<<<SOURCE doctrines.csv:Medecin_Chirurgie:Name>>>
+Chirurgie
+
+<<<SOURCE doctrines.csv:Medecin_Chirurgie:HtmlContent>>>
+Il peut acquérir les talents suivants au coût de 3 points plutôt que 5 : Réanimation et Rigueur mentale.
+
+<<<SOURCE doctrines.csv:Cambrioleur_Clandestin:Name>>>
+Clandestin
+
+<<<SOURCE doctrines.csv:Clerc_Clerge:Name>>>
+Clergé
+
+<<<SOURCE doctrines.csv:Clerc_Clerge:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 1 associés à son domaine divin et acquiert gratuitement un de ces pouvoirs. Il acquiert une capacité de tiers 1 spécifique à son domaine divin.
+
+<<<SOURCE doctrines.csv:Flibustier_Corsaire:Name>>>
+Corsaire
+
+<<<SOURCE doctrines.csv:Gladiateur_DeterminationVictorieuse:Name>>>
+Détermination victorieuse
+
+<<<SOURCE doctrines.csv:Gladiateur_DeterminationVictorieuse:HtmlContent>>>
+Le personnage peut acquérir le talent Frénésie au coût de 2 points de talent seulement.
+
+<<<SOURCE doctrines.csv:Druide_Druidisme:Name>>>
+Druidisme
+
+<<<SOURCE doctrines.csv:Druide_Druidisme:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à son domaine d’animisme et acquiert gratuitement un de ces pouvoirs. Il acquiert une capacité de tiers 2 spécifique à son domaine d’animisme. Il peut désormais assumer sa forme sauvage deux fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations. Également, il peut prendre la forme d’une bête de niveau inférieur ou égal à 1, et celle-ci peut être dotée d’une vitesse de nage et de vol.
+
+<<<SOURCE doctrines.csv:Assassin_Egorgement:Name>>>
+Égorgement
+
+<<<SOURCE doctrines.csv:Elementariste_Elementarisme:Name>>>
+Élémentarisme
+
+<<<SOURCE doctrines.csv:Elementariste_Elementarisme:HtmlContent>>>
+Il peut convertir des points d’Énergie en points d’essence élémentaire afin d’utiliser de puissantes capacités élémentaires de tiers 1.
+
+<<<SOURCE doctrines.csv:Alchimiste_ElixirPhilosophal:Name>>>
+Élixir philosophal
+
+<<<SOURCE doctrines.csv:Alchimiste_ElixirPhilosophal:HtmlContent>>>
+S’il peut acquérir les pouvoirs de tiers 2 d’astromancie appartenant au cercle de Transmutation, alors il peut acquérir les pouvoirs de tiers 3 d’astromancie appartenant à ce cercle. Il est résistant aux dégâts d’acide et de poison, et immunisé à l’empoisonnement.
+
+<<<SOURCE doctrines.csv:GrandPretre_EluDivin:Name>>>
+Élu divin
+
+<<<SOURCE doctrines.csv:GrandPretre_EluDivin:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à son domaine divin et acquiert gratuitement un de ces pouvoirs. Il peut maintenant invoquer un pouvoir divin trois fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE doctrines.csv:Soldat_EntrainementMilitaire:Name>>>
+Entraînement militaire
+
+<<<SOURCE doctrines.csv:Duelliste_Escrime:Name>>>
+Escrime
+
+<<<SOURCE doctrines.csv:Duelliste_Escrime:HtmlContent>>>
+Il peut acquérir le talent Provocation au coût de 2 points de talent plutôt que 4.
+
+<<<SOURCE doctrines.csv:Barde_Exaltation:Name>>>
+Exaltation
+
+<<<SOURCE doctrines.csv:Barde_Exaltation:HtmlContent>>>
+Il peut acquérir le talent Savoir légendaire au coût de 3 points de talent seulement. Lorsqu’il dépense 15 points d’Énergie afin d’améliorer sa Berceuse apaisante, alors il ajoute la totalité de son Stratagème aux points de Vitalité récupérés plutôt que la moitié. Lorsqu’une créature inspirée par le Boléro héroïque ajoute le d10 à un test et échoue le test, alors elle conserve le dé. Lorsqu’il effectue un test de Diplomatie et que la somme des dés est inférieure à 10, alors il peut remplacer le résultat par son test passif. Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE doctrines.csv:Troubadour_Fascination:Name>>>
+Fascination
+
+<<<SOURCE doctrines.csv:Troubadour_Fascination:HtmlContent>>>
+Il peut acquérir à rabais trois talents parmi la liste suivante : Érudition, Hostilité perturbatrice, Mythologie et Provocation. Lorsqu’il joue une Berceuse apaisante, il peut dépenser 15 points d’Énergie supplémentaires afin d’ajouter la moitié de son Stratagème aux points de Vitalité récupérés. Lorsqu’il joue un Boléro héroïque, la cible peut utiliser le d10 autrement. Elle peut l’ajouter aux points de dégâts infligés par une attaque ou un pouvoir à une seule créature. Elle peut également utiliser sa réaction afin de l’ajouter à son Esquive lorsqu’elle est ciblée par une attaque avant de savoir si l’attaque réussit ou échoue.
+
+<<<SOURCE doctrines.csv:Necromant_Faucheur:Name>>>
+Faucheur
+
+<<<SOURCE doctrines.csv:Necromant_Faucheur:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à l’élément Esprit (Nécromancie) et acquiert gratuitement un de ces pouvoirs. Il est résistant aux dégâts nécrotiques. Sa Vitalité maximale ne peut être réduite d’une quelconque manière.
+
+<<<SOURCE doctrines.csv:GuerrierFauve_FurieAncestrale:Name>>>
+Furie ancestrale
+
+<<<SOURCE doctrines.csv:GuerrierFauve_FurieAncestrale:HtmlContent>>>
+Lorsqu’il est surpris, il peut jouer normalement s’il débute son tour en entrant en Rage ancestrale .
+
+<<<SOURCE doctrines.csv:Catalyste_FusionElementaire:Name>>>
+Fusion élémentaire
+
+<<<SOURCE doctrines.csv:Catalyste_FusionElementaire:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à sa spécialité élémentaire et acquiert à rabais un de ces pouvoirs. Il peut acquérir les pouvoirs de tiers 1 associés à un élément pour lequel il a acquis le talent Élémentarisme (sauf Esprit). Il peut utiliser de puissantes capacités élémentaires de tiers 1 associées à un élément pour lequel il a acquis le talent Élémentarisme (sauf Esprit).
+
+<<<SOURCE doctrines.csv:Gardien_GardeForestiere:Name>>>
+Garde forestière
+
+<<<SOURCE doctrines.csv:Gardien_GardeForestiere:HtmlContent>>>
+Il peut acquérir le talent Désarçonnement au coût de 3 points plutôt que 5.
+
+<<<SOURCE doctrines.csv:HautMage_HauteMagie:Name>>>
+Haute magie
+
+<<<SOURCE doctrines.csv:HautMage_HauteMagie:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 d’astromancie et acquiert gratuitement un de ces pouvoirs. Il acquiert les deux capacités de tiers 3 spécifiques au cercle de magie sélectionné lorsqu’il a acquis la spécialisation Mage.
+
+<<<SOURCE doctrines.csv:Haruspice_Hieroscopie:Name>>>
+Hiéroscopie
+
+<<<SOURCE doctrines.csv:Haruspice_Hieroscopie:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à l'élément Esprit (Nécromancie) et acquiert gratuitement un de ces pouvoirs. Il peut désormais utiliser de puissantes capacités élémentaires de tiers 2.
+
+<<<SOURCE doctrines.csv:Illusionniste_Illusionnisme:Name>>>
+Illusionnisme
+
+<<<SOURCE doctrines.csv:Illusionniste_Illusionnisme:HtmlContent>>>
+Il peut acquérir les illusions de tiers 2 et acquiert gratuitement un de ces pouvoirs.
+
+<<<SOURCE doctrines.csv:Brute_Impetuosite:Name>>>
+Impétuosité
+
+<<<SOURCE doctrines.csv:Archidruide_IncantationSauvage:Name>>>
+Incantation sauvage
+
+<<<SOURCE doctrines.csv:Archidruide_IncantationSauvage:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à son domaine d’animisme et acquiert gratuitement un de ces pouvoirs. Il acquiert deux capacités de tiers 3 spécifiques à son domaine d’animisme. Il peut désormais assumer sa forme sauvage trois fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations. Il peut désormais canaliser des pouvoirs lorsqu’il assume sa forme sauvage. S’il est en mesure d’émettre des sons et qu’il n’est pas immobilisé, alors il peut ignorer les composantes Focus, Somatique et Verbal.
+
+<<<SOURCE doctrines.csv:Bricoleur_IngeniositeMagique:Name>>>
+Ingéniosité magique
+
+<<<SOURCE doctrines.csv:Bricoleur_IngeniositeMagique:HtmlContent>>>
+Il peut acquérir les bricolages magiques de tiers 2 et acquiert gratuitement un de ces pouvoirs. Afin de canaliser ces bricolages magiques à un niveau supérieur, il doit avoir acquis le talent Magie puissante ainsi qu’une des spécialisations suivantes : Alchimiste ou Artificier.
+
+<<<SOURCE doctrines.csv:Inquisiteur_Inquisition:Name>>>
+Inquisition
+
+<<<SOURCE doctrines.csv:Menestrel_InspirationArtistique:Name>>>
+Inspiration artistique
+
+<<<SOURCE doctrines.csv:Menestrel_InspirationArtistique:HtmlContent>>>
+La prochaine fois qu’il acquiert le talent Expertise, alors il acquiert gratuitement ce talent pour une autre compétence de son choix.
+
+<<<SOURCE doctrines.csv:Magelame_MagieDeCombat:Name>>>
+Magie de combat
+
+<<<SOURCE doctrines.csv:Magelame_MagieDeCombat:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 d’astromancie appartenant au cercle d’Abjuration. Lorsqu’il acquiert le talent Magie guerrière, alors il acquiert gratuitement le talent Attaque magique.
+
+<<<SOURCE doctrines.csv:Mage_MagieRaffinee:Name>>>
+Magie raffinée
+
+<<<SOURCE doctrines.csv:Mage_MagieRaffinee:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 d’astromancie et acquiert gratuitement un de ces pouvoirs. Il sélectionne un des cercles de magie pour lequel il a acquis le talent Initiation magique et il acquiert la capacité de tiers 2 spécifique à ce cercle.
+
+<<<SOURCE doctrines.csv:MaitreElementaire_MaitriseElementaire:Name>>>
+Maîtrise élémentaire
+
+<<<SOURCE doctrines.csv:MaitreElementaire_MaitriseElementaire:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à sa spécialité élémentaire et acquiert gratuitement un de ces pouvoirs. Il peut utiliser de puissantes capacités élémentaires de tiers 3.
+
+<<<SOURCE doctrines.csv:MaitreDArmes_MaitriseMartiale:Name>>>
+Maîtrise martiale
+
+<<<SOURCE doctrines.csv:Conspirateur_Marionnettiste:Name>>>
+Marionnettiste
+
+<<<SOURCE doctrines.csv:Conspirateur_Marionnettiste:HtmlContent>>>
+Il peut aider un allié à attaquer une autre créature qui le voit, l’entend, et qui est située à 9 mètres ou moins de sa position. Lorsqu’il effectue un test de Tromperie et que la somme des dés est inférieure à 10, alors il peut remplacer le résultat par son test passif. Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE doctrines.csv:Chantelame_MelodieAceree:Name>>>
+Mélodie acérée
+
+<<<SOURCE doctrines.csv:Chantelame_MelodieAceree:HtmlContent>>>
+Pour chaque talent à rabais acquis parmi la liste ci-dessous, le coût d’acquisition du talent Perception extrasensorielle est réduit d’un point.
+
+<<<SOURCE doctrines.csv:Ensorceleur_Merveilles:Name>>>
+Merveilles
+
+<<<SOURCE doctrines.csv:Ensorceleur_Merveilles:HtmlContent>>>
+Il peut acquérir les illusions de tiers 3 et acquiert gratuitement un de ces pouvoirs.
+
+<<<SOURCE doctrines.csv:Chasseur_Pistage:Name>>>
+Pistage
+
+<<<SOURCE doctrines.csv:Augure_Presages:Name>>>
+Présages
+
+<<<SOURCE doctrines.csv:Augure_Presages:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à l'élément Esprit (Théurgie) et acquiert gratuitement un de ces pouvoirs. Il peut désormais utiliser de puissantes capacités élémentaires de tiers 2.
+
+<<<SOURCE doctrines.csv:Oracle_Prescience:Name>>>
+Prescience
+
+<<<SOURCE doctrines.csv:Oracle_Prescience:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à l’élément Esprit (Théurgie) et acquiert gratuitement un de ces pouvoirs. Il est résistant aux dégâts radiants. Il se voit conférer l’avantage à ses jets de sauvegarde contre les charmes et effets de peur.
+
+<<<SOURCE doctrines.csv:Pretre_Pretrise:Name>>>
+Prêtrise
+
+<<<SOURCE doctrines.csv:Pretre_Pretrise:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 2 associés à son domaine divin et acquiert gratuitement un de ces pouvoirs. Il acquiert une capacité de tiers 2 spécifique à son domaine divin. Il peut maintenant invoquer un pouvoir divin deux fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE doctrines.csv:Champion_QualiteDivine:Name>>>
+Qualité divine
+
+<<<SOURCE doctrines.csv:Ethermancien_Quintessence:Name>>>
+Quintessence
+
+<<<SOURCE doctrines.csv:Ethermancien_Quintessence:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à sa spécialité élémentaire. Il peut acquérir les pouvoirs de tiers 2 associés à un des quatre éléments (Air, Eau, Feu et Terre). Il peut acquérir à rabais le talent Fermeté élémentaire pour les quatre éléments (Air, Eau, Feu et Terre). Il peut utiliser de puissantes capacités élémentaires de tiers 2 associées à un des quatre éléments (Air, Eau, Feu et Terre).
+
+<<<SOURCE doctrines.csv:Conjurateur_SecretsReveles:Name>>>
+Secrets révélés
+
+<<<SOURCE doctrines.csv:Sorcier_Sorcellerie:Name>>>
+Sorcellerie
+
+<<<SOURCE doctrines.csv:Sorcier_Sorcellerie:HtmlContent>>>
+S’il a acquis la spécialisation Astromancien, ou dès qu’il l’acquiert, il peut acquérir les pouvoirs de tiers 2 d’astromancie. S’il a acquis la spécialisation Élémentariste, ou dès qu’il l’acquiert, s’il s’est spécialisé dans l’élément Esprit, il peut acquérir les pouvoirs de tiers 2 associés à cet élément (Théurgie ou Nécromancie). Il peut utiliser une capacité de Méta-magie en dépensant des points d’essence élémentaire associés à l’Esprit plutôt que des points d’Énergie. Lorsqu’il en fait ainsi, il peut remplacer une ou plusieurs tranches de 10 points d’Énergie par un point d’essence élémentaire par tranche.
+
+<<<SOURCE doctrines.csv:Brigand_Sournoiseries:Name>>>
+Sournoiseries
+
+<<<SOURCE doctrines.csv:Totem_Spiritisme:Name>>>
+Spiritisme
+
+<<<SOURCE doctrines.csv:Totem_Spiritisme:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 associés à son domaine d’animisme et acquiert gratuitement un de ces pouvoirs. Il acquiert deux capacités de tiers 3 spécifiques à son domaine d’animisme. Il peut désormais assumer sa forme sauvage trois fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations. Lorsqu’il canalise un pouvoir en assumant sa forme éthérée, les cibles du pouvoir ne se voient plus conférer l’avantage à leurs jets de sauvegarde. Lorsqu’il effectue une Attaque magique en assumant sa forme éthérée, son test d’attaque n’est pas affligé du désavantage.
+
+<<<SOURCE doctrines.csv:Commandant_StrategeMilitaire:Name>>>
+Stratège militaire
+
+<<<SOURCE doctrines.csv:Roublard_Subterfuge:Name>>>
+Subterfuge
+
+<<<SOURCE doctrines.csv:Roublard_Subterfuge:HtmlContent>>>
+La prochaine fois qu’il acquiert le talent Expertise, alors il acquiert gratuitement ce talent pour une autre compétence de son choix.
+
+<<<SOURCE doctrines.csv:Archimage_Universalisme:Name>>>
+Universalisme
+
+<<<SOURCE doctrines.csv:Archimage_Universalisme:HtmlContent>>>
+Il peut acquérir les pouvoirs de tiers 3 d’astromancie. Il acquiert gratuitement le talent Initiation magique pour chaque cercle de magie pour lequel il n’a pas encore acquis ce talent. Il acquiert les capacités de tiers 2 spécifiques aux cinq cercles de magie.
+
+<<<SOURCE doctrines.csv:Paladin_VertuDivine:Name>>>
+Vertu divine
+
+<<<SOURCE doctrines.csv:TireurDElite_ViseeParfaite:Name>>>
+Visée parfaite
+
+<<<SOURCE doctrines.csv:TireurDElite_ViseeParfaite:HtmlContent>>>
+Il acquiert gratuitement le talent Expertise pour la compétence Orientation.

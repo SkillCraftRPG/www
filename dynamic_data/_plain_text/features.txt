@@ -1,0 +1,1655 @@
+<<<SOURCE features.csv:Bricoleur_AdepteDArtefacts:Name>>>
+Adepte d’artefacts
+
+<<<SOURCE features.csv:Bricoleur_AdepteDArtefacts:HtmlContent>>>
+Le personnage peut s’harmoniser à un artefact magique supplémentaire. S’il acquiert la spécialisation Alchimiste ou Artificier, ce nombre augmente à deux artefacts supplémentaires, et il ignore les prérequis (par exemple d’espèce ou de spécialisation) lorsqu’il s’harmonise à un artefact magique. Également, lorsqu’il fabrique un artefact magique de rareté commune ou peu fréquente, il réduit de moitié le temps et les matériaux nécessaires à la fabrication.
+
+<<<SOURCE features.csv:Sylphe_Aeroporte:Name>>>
+Aéroporté
+
+<<<SOURCE features.csv:Sylphe_Aeroporte:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Acrobaties. S’il revêt une armure moyenne ou lourde, il perd sa vitesse de vol. De par sa petite taille et ses mouvements virevoltants, le personnage est difficile à atteindre. Lorsqu’il vole, il ajoute à son Esquive un bonus égal à son tiers (minimum 1).
+
+<<<SOURCE features.csv:Elfe_Mers_AffiniteMarine:Name>>>
+Affinité marine
+
+<<<SOURCE features.csv:Elfe_Mers_AffiniteMarine:HtmlContent>>>
+Le personnage est une créature aquatique et il peut respirer sous l’eau. Il peut également communiquer des idées simples aux bêtes marines, mais il ne peut les comprendre en retour. Enfin, il est résistant aux dégâts de froid.
+
+<<<SOURCE features.csv:Elfe_Cramoisi_AffiniteOcculte:Name>>>
+Affinité occulte
+
+<<<SOURCE features.csv:Elfe_Cramoisi_AffiniteOcculte:HtmlContent>>>
+Le personnage acquiert les capacités suivantes. Il peut utiliser ces capacités un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. - Lorsqu’il réussit un jet de sauvegarde contre une capacité surnaturelle telle un pouvoir, il peut absorber l’énergie magique en réaction. - Lorsqu’il en fait ainsi, la capacité n’a aucune effet contre lui. - De plus, si la capacité a encouru une dépense d’Énergie, alors il peut se conférer un nombre de points temporaires de Vitalité ou récupérer un nombre de points d’Énergie égal à la moitié des points dépensés, au choix. - Lorsqu’il échoue un test d’Occultisme, il peut choisir d’ignorer l’échec et de Faire 20 au test. - Lorsqu’il échoue un jet de sauvegarde contre un capacité surnaturelle telle un pouvoir, il peut choisir d’ignorer l’échec et de Faire 20 au test en réaction.
+
+<<<SOURCE features.csv:PetitGens_Agile:Name>>>
+Agile
+
+<<<SOURCE features.csv:PetitGens_Agile:HtmlContent>>>
+Le personnage peut traverser un espace occupé par une créature hostile si la différence entre leur taille est d’au moins une catégorie. Également, lorsqu’il traverse un espace occupé par une créature hostile, cet espace n’est pas considéré comme du terrain difficile. Il peut acquérir à rabais le talent Acrobaties, et sa première acquisition du talent Accélération ne lui coûte que 2 points de talent.
+
+<<<SOURCE features.csv:Gladiateur_Alacrite:Name>>>
+Alacrité
+
+<<<SOURCE features.csv:Gladiateur_Alacrite:HtmlContent>>>
+Le personnage émane une aura qui remplit lui et ses compagnons d’une vitesse surnaturelle, leur permettant de traverser un champ de bataille en formation. Sa vitesse de marche augmente de 3 mètres (2 points de mouvement). Également, s’il n’est pas incapable, la vitesse de marche de toute créature amicale envers lui qui commence son tour à 1,5 mètres ou moins de sa position augmente de 3 mètres (2 points de mouvement) jusqu’à la fin de ce tour.
+
+<<<SOURCE features.csv:Satyre_Allegresse:Name>>>
+Allégresse
+
+<<<SOURCE features.csv:Satyre_Allegresse:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Athlétisme et Représentation. Lorsqu’il effectue un saut, il peut utiliser un point de mouvement supplémentaire afin d’ajouter 1d8 multiplié par 30 centimètres à la distance du saut.
+
+<<<SOURCE features.csv:Harseme_Alpiniste:Name>>>
+Alpiniste
+
+<<<SOURCE features.csv:Harseme_Alpiniste:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Athlétisme. Il peut également communiquer des idées simples aux ours, et il peut comprendre les idées simples des ours en retour.
+
+<<<SOURCE features.csv:Classique_Alumni:Name>>>
+Alumni
+
+<<<SOURCE features.csv:Classique_Alumni:HtmlContent>>>
+Grâce à son parcours académique, le personnage entretient un réseau de contacts issus de divers milieux. Il peut mobiliser ces relations pour obtenir des informations, un service, une recommandation ou un appui ponctuel, selon la nature de sa formation et les circonstances. Ces connaissances peuvent lui apporter un avantage social, une ressource rare ou un contact utile à la mission.
+
+<<<SOURCE features.csv:Commandant_Ambassadeur:Name>>>
+Ambassadeur
+
+<<<SOURCE features.csv:Commandant_Ambassadeur:HtmlContent>>>
+Le personnage peut acquérir le talent Commandement au coût de 2 points de talent seulement. Il peut également acquérir à rabais le talent Expertise pour la compétence Diplomatie. Il peut acquérir à rabais les talents suivants : - Diplomatie - Emboîter le pas - Mener par l’exemple - Langue d’argent S’il a déjà acquis un ou plusieurs de ces talents, alors le rabais est transféré aux talents Commandement et Expertise pour la compétence Diplomatie.
+
+<<<SOURCE features.csv:FirBolg_AmiDesBetes:Name>>>
+Ami des bêtes
+
+<<<SOURCE features.csv:FirBolg_AmiDesBetes:HtmlContent>>>
+Le personnage peut communiquer des idées simples aux bêtes, mais il ne peut les comprendre en retour. Toutefois, lorsqu’il tente d’influencer une bête de taille Petite ou inférieure, il se voit conférer l’avantage à son test.
+
+<<<SOURCE features.csv:Ogrillon_AmiDesBetes:Name>>>
+Ami des bêtes
+
+<<<SOURCE features.csv:Ogrillon_AmiDesBetes:HtmlContent>>>
+Lorsque le personnage acquiert le talent Survie, alors il acquiert également gratuitement le talent Dressage. Il peut également communiquer des idées simples aux bêtes, mais il ne peut les comprendre en retour. Toutefois, il se voit conférer un bonus égal à son tiers à ses tests de Survie effectués afin d’apprivoiser, de calmer, de dresser, d’influencer (taille Grande ou inférieure), de soigner ou de stabiliser une bête. Enfin, lorsqu’il attaque une créature alors qu’une bête qu’il a dressé se trouve à 1,5 mètres ou moins de la position de cette créature et que cette bête n’est pas incapable, il se voit conférer l’avantage à son test, et inflige un nombre de points de dégâts supplémentaires égal à son tiers. Une bête qu’il a dressé bénéficie également de ces capacités si elle attaque une créature alors que le personnage se trouve à 1,5 mètres ou moins de la position de cette créature et qu’il n’est pas incapable.
+
+<<<SOURCE features.csv:Arboryn_AmiDesPlantes:Name>>>
+Ami des plantes
+
+<<<SOURCE features.csv:Arboryn_AmiDesPlantes:HtmlContent>>>
+Le personnage peut communiquer des idées simples aux plantes, mais il ne peut les comprendre en retour. Toutefois, lorsqu’il tente d’influencer une créature appartenant à la catégorie Plante , il se voit conférer l’avantage à son test. Il peut acquérir à rabais le talent Médecine.
+
+<<<SOURCE features.csv:Shurglock_AmphibienUltime:Name>>>
+Amphibien ultime
+
+<<<SOURCE features.csv:Shurglock_AmphibienUltime:HtmlContent>>>
+Le personnage est une créature aquatique et il peut respirer sous l’eau. Il peut également communiquer des idées simples aux amphibiens, mais il ne peut les comprendre en retour. Toutefois, lorsqu’il tente d’influencer un amphibien de taille Petite ou inférieure, il se voit conférer l’avantage à son test. Résultat de millénaires d’évolution, il est doté des caractéristiques suivantes : - Il est doté de dents acérées. Il peut effectuer une morsure (attaque de mêlée) par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux perforants. - La distance maximale de ses sauts en hauteur et en longueur est doublée, et la distance de son élan est réduite à 1,5 mètres. S’il acquiert le talent Athlétisme, alors il n’a plus besoin de prendre d’élan avant de sauter afin de maximiser la distance de ses sauts. - Sa peau visqueuse et caoutchouteuse lui confère la résistance contre les dégâts d’acide et de foudre.
+
+<<<SOURCE features.csv:DemiElfe_ApprentissageAccelere:Name>>>
+Apprentissage accéléré
+
+<<<SOURCE features.csv:DemiElfe_ApprentissageAccelere:HtmlContent>>>
+Le personnage débute avec 4 points d’Apprentissage supplémentaires. Il acquiert également 1 point d’Apprentissage supplémentaire chaque fois que son tiers augmente.
+
+<<<SOURCE features.csv:DemiOrque_ApprentissageAccelere:Name>>>
+Apprentissage accéléré
+
+<<<SOURCE features.csv:DemiOrque_ApprentissageAccelere:HtmlContent>>>
+Le personnage débute avec 4 points d’Apprentissage supplémentaires. Il acquiert également 1 point d’Apprentissage supplémentaire chaque fois que son tiers augmente.
+
+<<<SOURCE features.csv:Humain_ApprentissageAccelere:Name>>>
+Apprentissage accéléré
+
+<<<SOURCE features.csv:Humain_ApprentissageAccelere:HtmlContent>>>
+Le personnage débute avec 4 points d’Apprentissage supplémentaires. Il acquiert également 1 point d’Apprentissage supplémentaire chaque fois que son tiers augmente.
+
+<<<SOURCE features.csv:SangDragon_ApprentissageAccelere:Name>>>
+Apprentissage accéléré
+
+<<<SOURCE features.csv:SangDragon_ApprentissageAccelere:HtmlContent>>>
+Le personnage débute avec 4 points d’Apprentissage supplémentaires. Il acquiert également 1 point d’Apprentissage supplémentaire chaque fois que son tiers augmente.
+
+<<<SOURCE features.csv:Kobold_AptitudesDraconiques:Name>>>
+Aptitudes draconiques
+
+<<<SOURCE features.csv:Kobold_AptitudesDraconiques:HtmlContent>>>
+Le personnage peut acquérir à rabais deux talents parmi la liste suivante : Artisanat, Connaissance, Linguistique, Roublardise et Tromperie. Également, lorsqu’il acquiert le talent Occultisme, alors il acquiert également gratuitement le talent Bricolage magique.
+
+<<<SOURCE features.csv:Conjurateur_ArcanesMystiques:Name>>>
+Arcanes mystiques
+
+<<<SOURCE features.csv:Conjurateur_ArcanesMystiques:HtmlContent>>>
+Si le personnage a acquis la spécialisation Astromancien, ou dès qu’il l’acquiert, il acquiert gratuitement un pouvoir de tiers 3 d’astromancie. S’il a acquis la spécialisation Élémentariste, ou dès qu’il l’acquiert, s’il s’est spécialisé dans l’élément Esprit, il acquiert gratuitement un pouvoir de tiers 3 associé à cet élément (Théurgie ou Nécromancie). Une fois par jour, lorsqu’il canalise un de ces pouvoirs, il peut Faire 20 à son test d’Occultisme. Lorsqu’il en fait ainsi, il ne dépense aucun point d’Énergie. Il peut utiliser cette capacité une fois pour chaque pouvoir, et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Soldat_ArdeurAuCombat:Name>>>
+Ardeur au combat
+
+<<<SOURCE features.csv:Soldat_ArdeurAuCombat:HtmlContent>>>
+En situation de combat, permet au personnage de dépenser 15, 30 ou 45 points d’Énergie à la fin de son tour. Pour chaque tranche de 15 points d’Énergie dépensés, il peut effectuer une action supplémentaire pendant ce tour. Il peut effectuer un total de 3 actions supplémentaires, et doit compléter une nuit de sommeil afin de récupérer cette capacité.
+
+<<<SOURCE features.csv:MaitreDArmes_ArmesDePredilection:Name>>>
+Armes de prédilection
+
+<<<SOURCE features.csv:MaitreDArmes_ArmesDePredilection:HtmlContent>>>
+Le personnage possède un entraînement avancé avec trois armes simples ou martiales qu’il considère comme ses armes de prédilection. Au moins une de ces armes doit être une arme de mêlée, au moins une de ces armes doit être une arme à distance (Jet ou Munition), et aucune de ces armes ne doit être dotée de la propriété Chargement ni Spéciale. Il est formé avec ces armes et ne peut être désarmé de celles-ci. Il peut utiliser les capacités suivantes avec ses armes de prédilection. - Fer croisé. Lorsque le personnage termine un tour en tenant une arme de prédilection dans une main, qu’il n’a pas attaqué avec cette arme pendant le tour et qu’il ne bénéficie d’aucun bouclier, alors il se voit conférer un bonus à sa Défense égal au bonus d’Attaque (minimum 1, maximum 3) de cette arme jusqu’au début de son prochain tour. Il perd le bonus s’il effectue une attaque avec l’arme, par exemple une attaque d’opportunité. - Technique. Lorsque le personnage réussit une attaque en maniant une arme de prédilection, il peut ajouter la moitié de sa Force ou de sa Précision aux points de dégâts infligés. Il ajoute la moitié de sa Force si les dégâts ont été calculés avec sa Précision, et inversement. Il dépense un nombre de points d’Énergie égal au nombre ajouté. S’il dépense les points d’Énergie avant d’effectuer l’attaque, alors il ajoute également un bonus au test de cette attaque égal à la moitié du nombre de points dépensés. - Tir calculé. Lorsque le personnage réussit une attaque à distance en maniant une arme de prédilection par deux actions ou plus, alors il inflige un dé de dégâts supplémentaires. Cette capacité peut se combiner avec le Tir précis.
+
+<<<SOURCE features.csv:Artificier_ArmureEnchantee:Name>>>
+Armure enchantée
+
+<<<SOURCE features.csv:Artificier_ArmureEnchantee:HtmlContent>>>
+Le personnage peut enchanter l’armure qu’il porte en la touchant par une action. Il doit avoir des outils de forgeron en sa possession afin d’utiliser cette capacité. L’armure s’attache à son corps et ne peut être retirée contre son gré. Elle s’étend également pour couvrir tout son corps, bien qu’il puisse rétracter ou déployer le casque par une action. L’armure remplace tout membre manquant, fonctionnant de manière identique à la partie du corps qu’elle remplace. Il peut enfiler ou retirer l’armure enchantée par une action. L’enchantement prend fin si le personnage enfile une autre armure ou s’il meurt. Il choisit un des deux modèles suivants et l’armure acquiert les capacités indiquées. Il peut changer de modèle après avoir complété une halte ou une nuit de sommeil, à condition qu’il possède des outils de forgeron. Chaque modèle est doté d’une arme spéciale. Lorsqu’il utilise cette arme ou une capacité de l’armure nécessitant un test, alors il effectue un test d’Occultisme, et peut remplacer ses Sens par son Intellect pour ce test. Lorsqu’il en fait ainsi, il remplace sa Puissance par son Stratagème. - Gardien. Le personnage conçoit son armure pour la première ligne. Elle est dotée des caractéristiques suivantes. - Gantelets de tonnerre. Chaque gantelet de l’armure est une arme de mêlée si le personnage ne tient rien avec. Si l’attaque réussit, le gantelet inflige 1d8 + moitié de sa Puissance points de dégâts de tonnerre. Également, le test des attaques de la cible dirigées contre une créature autre que le personnage se voit affligé du désavantage jusqu’au début du prochain tour du personnage, l’armure émettant une pulsation distrayante lorsque la créature tente d’attaquer une autre cible. - Champ défensif. Par une action, le personnage se confère un nombre de points temporaires de Vitalité égal à son Stratagème et dépense un nombre égal de points d’Énergie. Il perd ces points temporaires s’il retire l’armure. - Attraction implacable. Lorsqu’une créature de taille énorme ou inférieure qu’il peut voir termine son tour à 9 mètres ou moins de sa position, en réaction, le personnage peut tenter de l’attirer en sa direction d’au plus 7,5 mètres directement vers un espace inoccupé. Il effectue un test, et la cible doit réussir un jet de sauvegarde d’Athlétisme de difficulté égale au résultat du test afin de ne pas être attirée. En cas d’échec du jet de sauvegarde, il peut également effectuer une attaque d’opportunité contre la cible au cours de la même réaction. Il peut utiliser ces capacités un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. - Infiltrateur. Le personnage adapte son armure aux opérations discrètes. Elle est dotée des caractéristiques suivantes. - Lance-foudre. Un nœud semblable à une gemme apparaît sur l’un de ses poings blindés ou sur le plastron (au choix du personnage). Il compte comme une arme à distance et sa portée est de 18/60. Il inflige 1d6 + moitié de la Puissance points de dégâts de foudre en cas de réussite. Une fois par tour, le personnage peut infliger 1d6 points de dégâts supplémentaires de foudre lorsqu’il réussit cette attaque. En cas de réussite, la cible scintille d’une lumière magique jusqu’au début du prochain tour du personnage. Elle émet de la pénombre dans un rayon de 1,5 mètres et le test de ses attaques dirigées contre le personnage se voit affligé du désavantage. Le test de la prochaine attaque dirigée contre la cible se voit conférer l’avantage. Si l’attaque réussit, la cible reçoit 1d6 points de dégâts supplémentaires de foudre. Le scintillement cesse ensuite, peu importe si l’attaque a réussi ou échoué. - Pas énergétiques. Sa vitesse de marche augmente de 1,5 mètres (un point de mouvement). - Champ d’amortissement. Il se voit conférer l’avantage à ses tests de Furtivité. Si l’armure est bruyante, alors l’avantage et le désavantage s’annulent mutuellement.
+
+<<<SOURCE features.csv:Centaure_ArpenteurDesPlaines:Name>>>
+Arpenteur des plaines
+
+<<<SOURCE features.csv:Centaure_ArpenteurDesPlaines:HtmlContent>>>
+Les Centaures sont de dangereux archers, tirant des flèches en se déplaçant à vitesse fulgurante. Ils sont également acclimatés aux champs de bataille. Le personnage peut acquérir à rabais les talents Médecine et Orientation. Sa conception équine le dote d’une vitesse avantageuse et d’une capacité de portage augmentée. Il peut également servir de monture pour une créature de taille Moyenne ou moindre. Néanmoins, cette conception l’empêche de passer là où une créature de taille Moyenne aurait de la difficulté à s’y faufiler, et ralentit considérablement son escalade. Enfin, il peut communiquer des idées simples aux chevaux, et il peut comprendre les idées simples des chevaux en retour.
+
+<<<SOURCE features.csv:Artificier_ArtillerieLourde:Name>>>
+Artillerie lourde
+
+<<<SOURCE features.csv:Artificier_ArtillerieLourde:HtmlContent>>>
+Le personnage peut désormais avoir deux canons à la fois. Chaque canon doit être activé séparément. Ses canons bénéficient également des améliorations suivantes. - Les dés de dégâts de la baliste de force augmentent à 2d8, et ceux du lance-flammes augmentent à 3d8. Les dés du protecteur augmentent à 2d8. - Lorsqu’il détruit le canon par une action, il peut le faire détoner. Il effectue un test d’Occultisme et toute créature située à 6 mètres ou moins de l’explosion doit effectuer un jet de sauvegarde d’Acrobaties. En cas d’échec, une créature reçoit 3d10 points de dégâts de force. Elle ne reçoit que la moitié des points de dégâts en cas de réussite. - Un canon confère un demi-abri au personnage et à toute créature amicale envers celui-ci dans un rayon de 3 mètres centré sur sa position. Une créature ne peut bénéficier de cet abri que d’un seul canon à la fois.
+
+<<<SOURCE features.csv:Astromancien_Ascendant:Name>>>
+Ascendant
+
+<<<SOURCE features.csv:Astromancien_Ascendant:HtmlContent>>>
+Le nombre maximal de signes astrologiques qu’il peut apprendre augmente de 21 à 35, suivant la formule 2 + Intellect + (2 × rang d’Occultisme). Également, le temps et les matériaux nécessaires à la transcription d’un signe astrologique dans son grimoire sont réduits de moitié.
+
+<<<SOURCE features.csv:Dhampir_Ascension:Name>>>
+Ascension
+
+<<<SOURCE features.csv:Dhampir_Ascension:HtmlContent>>>
+Lorsque le tiers du personnage augmente, sa vitesse de marche augmente également d’un point de mouvement. Également, dès qu’il atteint le tiers 1, il peut canaliser le niveau 3 du pouvoir Aranéide sur lui-même. Cette canalisation réussit automatiquement et ne nécessite aucune composante Focus.
+
+<<<SOURCE features.csv:Humain_Aspect:Name>>>
+Aspect
+
+<<<SOURCE features.csv:Humain_Aspect:HtmlContent>>>
+Le personnage acquiert gratuitement le talent Entraînement I.
+
+<<<SOURCE features.csv:Gladiateur_AthleteHorsPair:Name>>>
+Athlète hors pair
+
+<<<SOURCE features.csv:Gladiateur_AthleteHorsPair:HtmlContent>>>
+Par une action, le personnage renforce ses capacités physiques. Pendant les prochaines 10 minutes, le personnage acquiert ces capacités : - Il se voit conférer l’avantage à ses tests d’Athlétisme et d’Acrobaties. - Sa taille est considérée d’une catégorie supérieure lorsqu’il porte, pousse, traîne ou soulève un poids. - La distance de ses sauts en longueur et la hauteur de ses sauts en hauteur augmente de 3 mètres.
+
+<<<SOURCE features.csv:Soldat_AthleteRemarquable:Name>>>
+Athlète remarquable
+
+<<<SOURCE features.csv:Soldat_AthleteRemarquable:HtmlContent>>>
+Lorsque le personnage effectue un test d’une des compétences suivantes, si son tiers est supérieur à son rang, alors il remplace son rang par son tiers. - Acrobaties - Artisanat - Athlétisme - Furtivité - Mêlée - Orientation - Résistance - Roublardise
+
+<<<SOURCE features.csv:Pretre_AttaqueDivine:Name>>>
+Attaque divine
+
+<<<SOURCE features.csv:Pretre_AttaqueDivine:HtmlContent>>>
+Lorsque le personnage effectue une Attaque magique, alors il peut substituer les dégâts magiques par des dégâts du type associé à son domaine divin.
+
+<<<SOURCE features.csv:Augure_AttaqueElementaire:Name>>>
+Attaque élémentaire
+
+<<<SOURCE features.csv:Augure_AttaqueElementaire:HtmlContent>>>
+Lorsque le personnage effectue une Attaque magique, alors il peut substituer les dégâts magiques par des dégâts radiants.
+
+<<<SOURCE features.csv:Catalyste_AttaqueElementaire:Name>>>
+Attaque élémentaire
+
+<<<SOURCE features.csv:Catalyste_AttaqueElementaire:HtmlContent>>>
+Lorsque le personnage effectue une Attaque magique, alors il peut substituer les dégâts magiques par des dégâts d’un type associé à un élément pour lequel il a acquis le talent Élémentarisme (sauf Esprit).
+
+<<<SOURCE features.csv:Elemancien_AttaqueElementaire:Name>>>
+Attaque élémentaire
+
+<<<SOURCE features.csv:Elemancien_AttaqueElementaire:HtmlContent>>>
+Lorsque le personnage effectue une Attaque magique, alors il peut substituer les dégâts magiques par des dégâts du type associé à sa spécialité élémentaire.
+
+<<<SOURCE features.csv:Haruspice_AttaqueElementaire:Name>>>
+Attaque élémentaire
+
+<<<SOURCE features.csv:Haruspice_AttaqueElementaire:HtmlContent>>>
+Lorsque le personnage effectue une Attaque magique, alors il peut substituer les dégâts magiques par des dégâts nécrotiques.
+
+<<<SOURCE features.csv:Duelliste_Audace:Name>>>
+Audace
+
+<<<SOURCE features.csv:Duelliste_Audace:HtmlContent>>>
+Si l’Intellect du personnage est supérieur à ses Sens, alors il ajoute à son Initiative un bonus égal à la différence. Également, il peut effectuer une Attaque sournoise lorsqu’il se trouve à 1,5 mètres ou moins de sa cible, qu’aucune autre créature n’étant pas incapable se trouve à 1,5 mètres ou moins de sa position, et que son test d’attaque n’est pas affligé du désavantage.
+
+<<<SOURCE features.csv:Brute_Bagarreur:Name>>>
+Bagarreur
+
+<<<SOURCE features.csv:Brute_Bagarreur:HtmlContent>>>
+Lorsque le personnage effectue un test d’Initiative, il peut jeter 2d10 et conserver le dé de son choix.
+
+<<<SOURCE features.csv:Menestrel_BerceuseApaisante:Name>>>
+Berceuse apaisante
+
+<<<SOURCE features.csv:Menestrel_BerceuseApaisante:HtmlContent>>>
+Le personnage peut jouer une douce berceuse aux propriétés régénératrices pendant une halte. Il doit jouer de manière continue, et la halte ne doit pas être interrompue. Il dépense 15 points d’Énergie et sélectionne un nombre de créatures inférieur ou égal à son Intellect (minimum 1). Il doit voir ces créatures, celles-ci doivent l’entendre, et elles doivent être situées à 4,5 mètres ou moins de sa position. Il peut se désigner lui-même comme cible. À la fin de la halte, chaque cible récupère 1d10 points de Vitalité. Une créature doit compléter une nuit de sommeil afin de pouvoir bénéficier à nouveau de cette capacité. Lorsqu’il atteint le tiers 2, le personnage peut dépenser 30 points d’Énergie afin d’augmenter à 2d10 les points de Vitalité récupérés. Lorsqu’il atteint le tiers 3, il peut dépenser 45 points d’Énergie afin d’augmenter à 3d10 les points de Vitalité récupérés.
+
+<<<SOURCE features.csv:Menestrel_BoleroHeroique:Name>>>
+Boléro héroïque
+
+<<<SOURCE features.csv:Menestrel_BoleroHeroique:HtmlContent>>>
+Par une action, le personnage dépense 5 points d’Énergie afin de jouer un boléro inspirant la gloire à une créature qu’il peut voir, qui peut l’entendre, et qui est située à 18 mètres ou moins de sa position. Celle-ci peut ajouter 1d10 à n’importe quel test de compétence pendant la prochaine heure, avant de savoir si le résultat est une réussite ou un échec. Une créature ne peut bénéficier que d’une seule inspiration à la fois. L’inspiration est perdue si elle n’est pas utilisée à la fin de l’heure. Le personnage peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:PetitGens_Bravoure:Name>>>
+Bravoure
+
+<<<SOURCE features.csv:PetitGens_Bravoure:HtmlContent>>>
+Le personnage se voit conférer un bonus égal à son tiers (minimum 1) à ses jets de sauvegarde contre les effets et pouvoirs induisant la peur.
+
+<<<SOURCE features.csv:Oracle_BrinsDeDestin:Name>>>
+Brins de destin
+
+<<<SOURCE features.csv:Oracle_BrinsDeDestin:HtmlContent>>>
+Le personnage peut sentir et manipuler les brins de destin associés à toutes les créatures. Par une action et en dépensant 2 points d’essence élémentaire, il peut utiliser une des capacités suivantes. - Interprétation. Il lit le brin de destin d’une créature située à 18 mètres ou moins de sa position. Jusqu’à la fin de son prochain tour, le personnage bénéficie d’un des effets suivants, au choix. - Il ajoute 1d10 au test de sa prochaine attaque dirige contre la cible. - Il inflige une pénalité de 1d10 à un jet de sauvegarde effectué par la cible contre un pouvoir canalisé par le personnage. - Nœud. Il touche un objet ou une créature et tente de nouer un brin de destin entre la cible et lui. Il effectue un test d’Occultisme, et la cible effectue un jet de sauvegarde de Discipline de difficulté égale au résultat du test. La cible peut échouer volontairement le jet de sauvegarde. - En cas d’échec, le brin de destin est noué. Pendant une heure, ou jusqu’à ce qu’il réutilise cette capacité, si le personnage et la cible se trouvent dans la même dimension, alors il sent la direction de la cible, incluant lorsqu’elle se déplace. - Également, lorsqu’il canalise un pouvoir prodiguant des soins ou infligeant des points de dégâts à la cible, alors il peut ajouter 1d10 aux soins prodigués ou aux points de dégâts infligés. - Tension. Il entre dans un état de conscience lui permettant de tendre les brins de destin. - Cet état dure une minute, et il doit maintenir sa concentration sur celui-ci. - Lorsqu’une autre créature située à 18 mètres ou moins de sa position effectue un test (excluant les jets de sauvegarde), il peut utiliser sa réaction afin de conférer l’avantage ou d’infliger le désavantage au test.
+
+<<<SOURCE features.csv:Inquisiteur_BriseSorts:Name>>>
+Brise-sorts
+
+<<<SOURCE features.csv:Inquisiteur_BriseSorts:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents suivants : - Discipline - Barrière mentale - Résilience - Âme de diamant S’il a déjà acquis un ou plusieurs de ces talents, alors le rabais est transféré aux talents Chasse-mage et Expertise pour la compétence Discipline.
+
+<<<SOURCE features.csv:MaitreElementaire_BrulureElementaire:Name>>>
+Brûlure élémentaire
+
+<<<SOURCE features.csv:MaitreElementaire_BrulureElementaire:HtmlContent>>>
+Lorsqu’il canalise un pouvoir associé à sa spécialité élémentaire, il peut dépenser des points d’essence élémentaire en action libre. Pour chaque point d’essence élémentaire dépensé : - La dépense d’Énergie est réduite de 10 points. - Le test d’Occultisme se voit conférer un avantage. - Si le pouvoir inflige des points de dégâts, alors il inflige 1d4 points de dégâts supplémentaires.
+
+<<<SOURCE features.csv:Orque_BrutalEtImplacable:Name>>>
+Brutal et implacable
+
+<<<SOURCE features.csv:Orque_BrutalEtImplacable:HtmlContent>>>
+Une fois par tour, lorsqu’il réussit une attaque, il peut dépenser 5 points d’Énergie afin d’infliger 1d4 points de dégâts supplémentaires. Ces dégâts supplémentaires augmentent à 1d6 lorsqu’il atteint le tiers 1, 1d8 lorsqu’il atteint le tiers 2, et 1d10 lorsqu’il atteint le tiers 3. Également, lorsqu’il obtient une réussite critique au test d’une attaque, il peut ajouter ces dégâts supplémentaires sans dépenser d’Énergie. Il n’est pas limité dans l’utilisation de cette capacité, et peut l’utiliser pendant le tour d’une autre créature. Enfin, lorsque ses points de Vitalité chutent à 0 et qu’il ne meurt pas instantanément, il peut dépenser en réaction un nombre de points d’Énergie égal au nombre de points de dégâts reçus (minimum 1). Lorsqu’il en fait ainsi, il entre dans un état de survie extrême plutôt que de tomber agonisant. Cet état prend fin s’il est blessé, s’il est soigné, ou s’il termine un tour sans avoir attaqué une autre créature. Il tombe agonisant lorsque l’état prend fin s’il n’a pas été soigné. Il doit compléter 1+1d6 nuits de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Elfe_Sylvain_CamouflageNaturel:Name>>>
+Camouflage naturel
+
+<<<SOURCE features.csv:Elfe_Sylvain_CamouflageNaturel:HtmlContent>>>
+Le personnage peut tenter de se cacher d’une créature qui le voit lorsqu’il est légèrement obscurci par un phénomène naturel tel du feuillage, de la pluie battante, une tempête de neige ou du brouillard.
+
+<<<SOURCE features.csv:Minotaure_CarrureImposante:Name>>>
+Carrure imposante
+
+<<<SOURCE features.csv:Minotaure_CarrureImposante:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Mêlée et Résistance. Lorsqu’il tente d’intimider une créature, il peut également ajouter à son test de Représentation un bonus égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage.
+
+<<<SOURCE features.csv:PetitGens_Chanceux:Name>>>
+Chanceux
+
+<<<SOURCE features.csv:PetitGens_Chanceux:HtmlContent>>>
+Le personnage possède 2 points de chance. Leur fonctionnement est identique à ceux du don Chance extraordinaire, et ces points sont cumulables avec les points conférés par ce don.
+
+<<<SOURCE features.csv:Chantelame_ChansonDeLaCroisade:Name>>>
+Chanson de la Croisade
+
+<<<SOURCE features.csv:Chantelame_ChansonDeLaCroisade:HtmlContent>>>
+Par une action et en dépensant 5 points d’Énergie, le personnage peut commencer à chanter une chanson glorieuse. Il n’a pas besoin de se concentrer sur la chanson, mais il doit chanter en action libre et dépenser 5 points d’Énergie pendant les tours subséquents afin de maintenir la chanson. Il peut arrêter de chanter à tout moment en action libre. Il cesse également de chanter s’il tombe incapable ou inconscient, ou s’il effectue une attaque en utilisant ses deux mains. Pendant qu’il chante, il bénéficie des effets suivants, s’il ne porte pas d’armure moyenne ni lourde et qu’il ne tient pas de bouclier moyen ni lourd. - Bonus de 2 points de mouvement. - Il se voit conférer l’avantage à ses jets de sauvegarde d’Acrobaties. - Il ajoute un bonus égal à son Intellect (minimum 1) à son Esquive, à son Initiative, ainsi qu’à ses jets de sauvegarde. - Il ajoute la moitié de son Stratagème aux points de dégâts infligés par ses attaques effectuées en maniant une arme. - Lorsqu’il effectue une attaque en maniant une arme pendant son tour, il peut canaliser un pouvoir de tiers 0 par une action en moins (minimum 1) pendant le même tour. - Lorsqu’il canalise un pouvoir, il peut remplacer le test d’Occultisme par un test de Représentation (Intellect). Lorsqu’il en fait ainsi, il remplace sa Puissance par son Stratagème. - Lorsqu’il reçoit des points de dégâts, il peut utiliser sa réaction afin de réduire les points de dégâts reçus d’un nombre égal à la moitié de son Stratagème. - Il peut également dépenser des points d’Énergie afin de réduire les points de dégâts reçus d’un par point d’Énergie dépensé. - La réduction totale de dégâts ne peut dépasser son Stratagème, et il ne peut réduire les points de dégâts reçus en-deçà de 0. - S’il dépense au moins un point d’Énergie, alors il peut faire jaillir de la magie de lui-même en direction de 3 créatures ou moins situées à au plus 18 mètres de sa position. Chaque créature reçoit un nombre de points de dégâts de force égal au nombre de points d’Énergie dépensés, pour un maximum égal au Stratagème du personnage. - S’il performe une Ovation, alors le jet de sauvegarde des cibles contre la performance reçoit une pénalité égale à l’Intellect (minimum 1) du personnage. Cette pénalité s’applique également aux tests de Perception des cibles ayant échoué le jet de sauvegarde.
+
+<<<SOURCE features.csv:Centaure_ChargeEquine:Name>>>
+Charge équine
+
+<<<SOURCE features.csv:Centaure_ChargeEquine:HtmlContent>>>
+Le personnage peut effectuer une attaque de mêlée avec ses sabots en action libre lorsqu’il court en ligne droite sur une distance d’au moins 4,5 mètres immédiatement avant d’effectuer cette attaque. Si l’attaque réussit, il inflige 1d6 points de dégâts supplémentaires. Tous les dégâts infligés sont létaux et contondants. Si la taille de la cible est inférieure ou égale à celle du personnage, la cible doit effectuer un jet de sauvegarde d’Acrobaties ou d’Athlétisme. La difficulté correspond au résultat du test de l’attaque effectuée par le personnage. En cas d’échec, la cible est repoussée de 1,5 mètres. Cette capacité peut être combinée au talent Charge.
+
+<<<SOURCE features.csv:Minotaure_ChargeSanglante:Name>>>
+Charge sanglante
+
+<<<SOURCE features.csv:Minotaure_ChargeSanglante:HtmlContent>>>
+Le personnage peut effectuer une attaque de mêlée avec ses cornes en action libre lorsqu’il court en ligne droite sur une distance d’au moins 6 mètres immédiatement avant d’effectuer cette attaque. Cette capacité peut être combinée au talent Charge. La cible doit effectuer un jet de sauvegarde de Résistance. La difficulté correspond au résultat du test de Mêlée de l’attaque effectuée par le personnage. En cas d’échec, si la cible se déplace ou effectue plus d’une action pendant son prochain tour, alors elle reçoit 1d4 + moitié de la Force points de dégâts létaux perforants à la fin de ce tour.
+
+<<<SOURCE features.csv:Ondin_CharmeDesVagues:Name>>>
+Charme des vagues
+
+<<<SOURCE features.csv:Ondin_CharmeDesVagues:HtmlContent>>>
+Le personnage peut acquérir à rabais un des talents parmi la liste suivante : Diplomatie, Représentation ou Tromperie.
+
+<<<SOURCE features.csv:Amuseur_CharmeDuSpectacle:Name>>>
+Charme du spectacle
+
+<<<SOURCE features.csv:Amuseur_CharmeDuSpectacle:HtmlContent>>>
+Le personnage trouve toujours un endroit pour se présenter en spectacle, habituellement dans une taverne ou une auberge, mais possiblement auprès d’une troupe de cirque, d’un groupe de comédiens, ou à la cour de nobles. Il peut demander le gite ou le couvert en échange de divertissement. Également, lorsqu’il se donne en spectacle, sa notoriété augmente localement, ce qui peut lui permettre d’obtenir certaines faveurs, comme une audience auprès d’un noble ou des privilèges réservés aux personnalités populaires.
+
+<<<SOURCE features.csv:Ashtavrin_CharmeMental:Name>>>
+Charme mental
+
+<<<SOURCE features.csv:Ashtavrin_CharmeMental:HtmlContent>>>
+Le personnage peut acquérir à rabais un des talents parmi la liste suivante : Diplomatie, Représentation ou Tromperie.
+
+<<<SOURCE features.csv:Champion_ChatimentDivin:Name>>>
+Châtiment divin
+
+<<<SOURCE features.csv:Champion_ChatimentDivin:HtmlContent>>>
+Lorsque le personnage réussit une attaque de mêlée, il peut infliger 2d8 + Santé points de dégâts supplémentaires s’il le désire. Le type des dégâts supplémentaires varie en fonction de son domaine divin. Il dépense un nombre de points d’Énergie égal au nombre de points de dégâts supplémentaires infligés. Cette capacité ne peut être combinée avec l’Attaque magique.
+
+<<<SOURCE features.csv:Eclaireur_CiblePrivilegiee:Name>>>
+Cible privilégiée
+
+<<<SOURCE features.csv:Eclaireur_CiblePrivilegiee:HtmlContent>>>
+Lorsqu’il réussit une attaque contre une créature, il peut diriger toute son attention sur cette créature pendant la prochaine minute. Afin de maintenir son attention, il doit se concentrer sur cette créature, comme s’il maintenait un pouvoir. Lorsqu’il utilise cette capacité, ainsi qu’une fois par tour pendant les rounds subséquents lorsqu’il réussit une attaque contre la créature sur laquelle il dirige son attention, il peut ajouter 1d4 points de dégâts supplémentaires. Il peut utiliser cette capacité (diriger son attention sur une créature) un nombre de fois égal à ses Sens (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Nain_Blanc_ClimatRigide:Name>>>
+Climat rigide
+
+<<<SOURCE features.csv:Nain_Blanc_ClimatRigide:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Survie. Il est également résistant aux dégâts de froid, et est immunisé aux effets du climat nordique extrême.
+
+<<<SOURCE features.csv:Alchimiste_ConcoctionsAlchimiques:Name>>>
+Concoctions alchimiques
+
+<<<SOURCE features.csv:Alchimiste_ConcoctionsAlchimiques:HtmlContent>>>
+Le personnage peut concocter des élixirs produisant les effets d’un remède ou d’un poison en fonction des talents acquis. Les remèdes concoctés par cette capacité peuvent mettre fin à une maladie ou condition permanente ou surnaturelle. - Herboristerie. Il peut concocter un remède de base ou un poison de base. Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. - Apothicairerie. En doublant la dépense en points d’Énergie, il peut concocter un remède avancé. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité. Alternativement, l’élixir met fin à un charme, une malédiction, ou un effet de pétrification. Cet élixir n’a pas besoin d’être bu, il peut simplement être aspergé sur une cible afin de faire effet. - Toxicologie. En doublant la dépense en points d’Énergie, il peut concocter un poison avancé. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Judicieux_ConseillerAvise:Name>>>
+Conseiller avisé
+
+<<<SOURCE features.csv:Judicieux_ConseillerAvise:HtmlContent>>>
+La nature calme et analytique du personnage lui permet d’être reconnu rapidement pour son jugement sûr. Il peut ajouter un bonus égal à son tiers (minimum 1) à ses tests d’Intuition ou d’Investigation effectués afin de comprendre un plan, évaluer un risque ou choisir la meilleure approche de manière objective. Également, il ajoute également ce bonus à ses tests de Diplomatie effectués afin de convaincre un individue rationnel.
+
+<<<SOURCE features.csv:MentorVenerable_Contemplation:Name>>>
+Contemplation
+
+<<<SOURCE features.csv:MentorVenerable_Contemplation:HtmlContent>>>
+En situation critique, le personnage peut recentrer son focus sur les enseignements et mémoires de son mentor. Il prend une action afin de conférer l’avantage à son prochain test. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1), et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Barde_ContreCharme:Name>>>
+Contre-charme
+
+<<<SOURCE features.csv:Barde_ContreCharme:HtmlContent>>>
+Par une action, le personnage dépense 5 points d’Énergie afin de jouer une mélodie protectrice. Jusqu’au début de son prochain tour, le personnage ainsi que toute créature de son choix qui peut l’entendre et située à 9 mètres ou moins de sa position se voit conférer l’avantage à ses jets de sauvegarde contre les effets de peur et contre les charmes. La performance cesse si le personnage devient incapable, inconscient, ou est réduit au silence. Il peut arrêter la performance à tout moment en action libre.
+
+<<<SOURCE features.csv:Necromant_ControleDesMortsVivants:Name>>>
+Contrôle des morts-vivants
+
+<<<SOURCE features.csv:Necromant_ControleDesMortsVivants:HtmlContent>>>
+Par une action, en dépensant un point d’essence élémentaire, le personnage tente de prendre contrôle d’un mort-vivant qu’il peut voir et situé à 18 mètres ou moins de sa position. Il effectue un test d’Occultisme, et la cible effectue un jet de sauvegarde de Discipline ou d’Intuition de difficulté égale au résultat du test. En cas de réussite, la cible est immunisée à cette capacité. En cas d’échec, la cible devient amicale envers le personnage et obéit à ses commandes jusqu’à ce que celui-ci réutilise cette capacité. - Si l’Intellect de la cible est supérieur à –2, son jet de sauvegarde se voit conférer l’avantage. - Si l’Intellect de la cible est supérieur à 0, elle peut répéter le jet de sauvegarde à la fin de chaque heure jusqu’à ce qu’elle le réussisse.
+
+<<<SOURCE features.csv:Gobelin_Coordination:Name>>>
+Coordination
+
+<<<SOURCE features.csv:Gobelin_Coordination:HtmlContent>>>
+Le personnage peut acquérir à rabais un des talents parmi la liste suivante : Artisanat, Orientation ou Roublardise.
+
+<<<SOURCE features.csv:Minotaure_Cornes:Name>>>
+Cornes
+
+<<<SOURCE features.csv:Minotaure_Cornes:HtmlContent>>>
+Le personnage est doté d’imposantes cornes. Il peut effectuer une attaque de mêlée avec celles-ci par un test de Mêlée afin d’infliger 1d8 + Force points de dégâts létaux perforants. Également, il peut bousculer une créature en utilisant ses cornes afin de la repousser de 3 mètres.
+
+<<<SOURCE features.csv:Satyre_CornesEtSabot:Name>>>
+Cornes et sabot
+
+<<<SOURCE features.csv:Satyre_CornesEtSabot:HtmlContent>>>
+Le personnage est doté de cornes et de sabots. Il peut effectuer une attaque de mêlée avec ceux-ci par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux contondants.
+
+<<<SOURCE features.csv:Sarne_Couenne:Name>>>
+Couenne
+
+<<<SOURCE features.csv:Sarne_Couenne:HtmlContent>>>
+Le personnage se voit conférer un bonus (+1) à l’Esquive. Il peut également substituer son Adresse par sa Santé dans le calcul de son Esquive s’il le désire.
+
+<<<SOURCE features.csv:Roublard_CoupDeChance:Name>>>
+Coup de chance
+
+<<<SOURCE features.csv:Roublard_CoupDeChance:HtmlContent>>>
+Lorsque le personnage effectue un test de compétence, il peut Faire 10 même s’il est menacé ou distrait. Il peut Faire 20 au coût de deux utilisations, malgré les contraintes de temps et matérielles. Le test ne doit pas être un test d’attaque, ni un jet de sauvegarde, et le personnage doit être formé pour cette compétence. Il peut utiliser cette capacité avant d’effectuer le test, après avoir jeté les dés, ou après avoir été informé du résultat. Il peut utiliser cette capacité un nombre de fois égal à son tiers de personnage et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Inquisiteur_CourrouxDivin:Name>>>
+Courroux divin
+
+<<<SOURCE features.csv:Inquisiteur_CourrouxDivin:HtmlContent>>>
+Lorsque le personnage réussit une attaque de mêlée, il peut infliger 1d8 points de dégâts supplémentaires s’il le désire. Le type des dégâts supplémentaires dépend de son domaine divin. Également, lorsqu’il réussit une attaque d’opportunité, il peut immédiatement effectuer un pas prudent ou un déplacement à la moitié de sa vitesse au cours de la même réaction. Le test des attaques d’opportunité déclenchées par ce déplacement se voit affligé du désavantage.
+
+<<<SOURCE features.csv:Nain_Debrouillard:Name>>>
+Débrouillard
+
+<<<SOURCE features.csv:Nain_Debrouillard:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Artisanat.
+
+<<<SOURCE features.csv:Soldat_DeductionGuerriere:Name>>>
+Déduction guerrière
+
+<<<SOURCE features.csv:Soldat_DeductionGuerriere:HtmlContent>>>
+Lorsqu’il n’est pas en situation de combat, le personnage peut observer ou interagir avec une créature pendant une minute. Cela lui permet de déterminer si les caractéristiques suivantes de cette créature sont supérieures, inférieures ou égales aux siennes, à la discrétion du maître de jeu : - Adresse - Santé - Vigueur - Vitalité courante et maximale - Énergie courante et maximale - Esquive - Défense
+
+<<<SOURCE features.csv:Commandant_DeductionStrategique:Name>>>
+Déduction stratégique
+
+<<<SOURCE features.csv:Commandant_DeductionStrategique:HtmlContent>>>
+Lorsque le personnage utilise Déduction guerrière (il doit avoir acquis la spécialisation), il peut additionnellement déterminer si les caractéristiques suivantes de la cible sont supérieures, inférieures ou égales aux siennes, à la discrétion du maître de jeu : - Intellect - Sens - Initiative - Force - Précision - Puissance - Stratagème
+
+<<<SOURCE features.csv:Gladiateur_DefenseGlorieuse:Name>>>
+Défense glorieuse
+
+<<<SOURCE features.csv:Gladiateur_DefenseGlorieuse:HtmlContent>>>
+Lorsque le personnage ou une autre créature située à 3 mètres ou moins de sa position qu’il peut voir est touchée par une attaque, il peut utiliser sa réaction afin de conférer à la cible un bonus à l’Esquive contre cette attaque, pouvant ainsi la faire échouer. Le bonus est égal à sa Santé (minimum 1). Si l’attaque échoue, l’attaquant déclenche une attaque d’opportunité de la part du personnage. Il peut effectuer cette attaque au cours de la même réaction. Il peut utiliser cette capacité un nombre de fois égal à sa Santé (minimum 1), et récupère ces utilisations lorsqu’il complète une nuit de sommeil.
+
+<<<SOURCE features.csv:Sarne_Defenses:Name>>>
+Défenses
+
+<<<SOURCE features.csv:Sarne_Defenses:HtmlContent>>>
+Le personnage est doté de redoutables défenses. Il peut effectuer une attaque de mêlée avec ses défenses par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux perforants.
+
+<<<SOURCE features.csv:Kobold_DefianceDraconique:Name>>>
+Défiance draconique
+
+<<<SOURCE features.csv:Kobold_DefianceDraconique:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses jets de sauvegarde contre les effets et pouvoirs induisant la peur. Également, lorsqu’il attaque une créature alors qu’un allié se trouve à 1,5 mètres ou moins de la position de cette créature et que cet allié n’est pas incapable, il se voit conférer l’avantage à son test, et inflige un nombre points de dégâts supplémentaires égal à son tiers. Enfin, une fois par tour, par un action, il peut pousser un cri draconique afin d’intimider les créatures ennemies situées à 3 mètres ou moins de sa position et pouvant l’entendre. Lorsqu’un allié du personnage attaque une créature affectée, il se voit conférer l’avantage à son test, et inflige un nombre de points de dégâts supplémentaires égal à son tiers. Une créature immunisée à la peur n’est pas affectée par cette capacité. Il doit faire halte ou compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Gobelin_Determination:Name>>>
+Détermination
+
+<<<SOURCE features.csv:Gobelin_Determination:HtmlContent>>>
+Malgré sa petitesse, le personnage ne manque pas de cran, ni de volonté. Il peut ajouter son tiers (minimum 1) : - À ses jets de sauvegarde contre les effets et pouvoirs le charmant ou le contraignant à agir d’une certaine manière. - À son Esquive. S’il porte une armure, il retire de ce bonus tout bonus de Défense conféré par son armure. Le bonus conféré par cette capacité ne peut descendre en-deçà de 0. Le bonus de Défense conféré par un bouclier n’influence pas cette capacité. - Aux points de dégâts infligés à une créature de taille supérieure à la sienne.
+
+<<<SOURCE features.csv:Conspirateur_Detournement:Name>>>
+Détournement
+
+<<<SOURCE features.csv:Conspirateur_Detournement:HtmlContent>>>
+Lorsqu’il est la cible d’une attaque et qu’une créature se trouvant à 1,5 mètres ou moins de sa position lui confère un abri quelconque, il peut utiliser sa réaction afin de rediriger cette attaque contre cette créature.
+
+<<<SOURCE features.csv:Gardien_DevotionAnimale:Name>>>
+Dévotion animale
+
+<<<SOURCE features.csv:Gardien_DevotionAnimale:HtmlContent>>>
+Les attaques de son Compagnon animal sont considérées magiques afin de contrer les résistances et immunités. De plus, lorsqu’il canalise un pouvoir le ciblant et que son compagnon animal se trouve à 9 mètres ou moins de sa position, il peut également cibler son compagnon animal.
+
+<<<SOURCE features.csv:Ashtavrin_DoublePsyche:Name>>>
+Double psyché
+
+<<<SOURCE features.csv:Ashtavrin_DoublePsyche:HtmlContent>>>
+Le personnage acquiert les capacités suivantes. - Il est résistant aux points de dégâts psychiques. - Il peut acquérir à rabais le talent Discipline. Lorsqu’il effectue un jet de sauvegarde de Discipline, il peut utiliser sa réaction afin de conférer l’avantage au test avant de savoir s’il réussit ou échoue. - Il possède une seconde psyché rêvant perpétuellement. Il a tout de même besoin de sommeil et peut être endormi de manière surnaturelle, mais il ne rêve pas, il est donc immunisé aux effets surnaturels manipulant les rêves.
+
+<<<SOURCE features.csv:Druide_Druidique:Name>>>
+Druidique
+
+<<<SOURCE features.csv:Druide_Druidique:HtmlContent>>>
+Le personnage apprend le langage secret et mystique des druides. Il est impossible d’apprendre cette langue sans devenir Druide. Un mystérieux voile surnaturel l’empêche de l’apprendre à un non-Druide. Ce voile permet à un pouvoir d’identifier qu’il s’agit du langage secret, mais pas de le comprendre ni de le parler.
+
+<<<SOURCE features.csv:Bricoleur_EclairDeGenie:Name>>>
+Éclair de génie
+
+<<<SOURCE features.csv:Bricoleur_EclairDeGenie:HtmlContent>>>
+Lorsqu’il voit un allié situé à 9 mètres ou moins de sa position effectuer un test de compétence, il peut utiliser sa réaction afin d’ajouter au test un bonus égal à son Intellect (minimum 1). Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Paladin_EgideDivine:Name>>>
+Égide divine
+
+<<<SOURCE features.csv:Paladin_EgideDivine:HtmlContent>>>
+Lorsqu’une créature se trouvant dans l’aura protectrice du personnage est blessée, il peut utiliser sa réaction afin de prendre les dégâts à la place de la cible. Ces dégâts ne peuvent être réduits ni empêchés d’aucune façon. Également, une créature amicale envers le personnage se trouvant dans l’aura se voit conférer l’avantage à ses jets de sauvegarde contre les charmes et les effets de possession.
+
+<<<SOURCE features.csv:Troubadour_ElanHarmonique:Name>>>
+Élan harmonique
+
+<<<SOURCE features.csv:Troubadour_ElanHarmonique:HtmlContent>>>
+Par une action, le personnage pousse une note de magie féérique insufflant vigueur et vitesse à ses alliés. Il désigne un nombre de créatures inférieur ou égal à son Intellect (minimum 1) situées à 18 mètres ou moins de sa position qu’il peut voir et qui l’entendent, et peut s’inclure dans ce nombre. Chaque cible se voit conférer un nombre de points temporaires de Vitalité égal au Stratagème (minimum 5) du personnage, et celui-ci dépense un nombre de points d’Énergie égal à son Stratagème (minimum 5). Une cible peut immédiatement utiliser sa réaction afin d’effectuer un pas prudent ou de se déplacer à la moitié de vitesse. Le test des attaques d’opportunité provoquées par ce déplacement se voit affligé du désavantage. Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Duelliste_Elegance:Name>>>
+Élégance
+
+<<<SOURCE features.csv:Duelliste_Elegance:HtmlContent>>>
+Lorsque le personnage effectue un test d’Acrobaties, d’Athlétisme ou de Furtivité, s’il peut doubler le temps nécessaire afin d’entreprendre l’action et qu’il en fait ainsi, alors il se voit conférer l’avantage à son test.
+
+<<<SOURCE features.csv:Troubadour_ElegieDesLamentations:Name>>>
+Élégie des lamentations
+
+<<<SOURCE features.csv:Troubadour_ElegieDesLamentations:HtmlContent>>>
+Lorsqu’une créature effectue un test de compétence ou un jet de dégâts, le personnage peut utiliser sa réaction et dépenser 10 points d’Énergie avant de savoir si le test réussit ou échoue. Il doit voir cette créature, celle-ci doit pouvoir l’entendre, et elle doit être située à 18 mètres ou moins de sa position. Les créatures immunisées aux charmes ne sont pas affectées par cette capacité. Il retire 1d10 au résultat du test de compétence ou du jet de dégâts de la cible. Il peut utiliser cette capacité un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Gnome_Elementaire:Name>>>
+Élémentaire
+
+<<<SOURCE features.csv:Gnome_Elementaire:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Élémentaire . Il est résistant aux points de dégâts d’acide et de poison. Également, il peut acquérir à rabais le talent Élémentarisme pour l’élément Terre . Lorsqu’il canalise le pouvoir Contrôle de la Terre, il réussit automatiquement le test s’il n’obtient pas un échec critique. Il peut canaliser le niveau 2 du pouvoir dès qu’il atteint le tiers 1, et peut canaliser le niveau 3 dès qu’il atteint le tiers 2, et ce sans nécessiter le talent Magie puissante.
+
+<<<SOURCE features.csv:Ondin_Elementaire:Name>>>
+Élémentaire
+
+<<<SOURCE features.csv:Ondin_Elementaire:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Élémentaire . Il est résistant aux points de dégâts de froid et au froid extrême. Également, il peut acquérir à rabais le talent Élémentarisme pour l’élément Eau . Lorsqu’il canalise le pouvoir Contrôle de l’Eau, il réussit automatiquement le test s’il n’obtient pas un échec critique. Il peut canaliser le niveau 2 du pouvoir dès qu’il atteint le tiers 1, et peut canaliser le niveau 3 dès qu’il atteint le tiers 2, et ce sans nécessiter le talent Magie puissante.
+
+<<<SOURCE features.csv:Salamandre_Elementaire:Name>>>
+Élémentaire
+
+<<<SOURCE features.csv:Salamandre_Elementaire:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Élémentaire . Il est résistant aux points de dégâts de feu et à la chaleur extrême. Également, il peut acquérir à rabais le talent Élémentarisme pour l’élément Feu . Lorsqu’il canalise le pouvoir Contrôle du Feu, il réussit automatiquement le test s’il n’obtient pas un échec critique. Il peut canaliser le niveau 2 du pouvoir dès qu’il atteint le tiers 1, et peut canaliser le niveau 3 dès qu’il atteint le tiers 2, et ce sans nécessiter le talent Magie puissante.
+
+<<<SOURCE features.csv:Sylphe_Elementaire:Name>>>
+Élémentaire
+
+<<<SOURCE features.csv:Sylphe_Elementaire:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Élémentaire . Il est résistant aux points de dégâts de foudre et de tonnerre. Également, il peut acquérir à rabais le talent Élémentarisme pour l’élément Air . Lorsqu’il canalise le pouvoir Contrôle de l’Air, il réussit automatiquement le test s’il n’obtient pas un échec critique. Il peut canaliser le niveau 2 du pouvoir dès qu’il atteint le tiers 1, et peut canaliser le niveau 3 dès qu’il atteint le tiers 2, et ce sans nécessiter le talent Magie puissante.
+
+<<<SOURCE features.csv:Assassin_EmbuscadeMagique:Name>>>
+Embuscade magique
+
+<<<SOURCE features.csv:Assassin_EmbuscadeMagique:HtmlContent>>>
+Lorsque le personnage canalise un pouvoir contre une créature tout en étant dissimulé de celle-ci, alors tout jet de sauvegarde de cette créature contre le pouvoir est affligé du désavantage.
+
+<<<SOURCE features.csv:Assassin_Empoisonneur:Name>>>
+Empoisonneur
+
+<<<SOURCE features.csv:Assassin_Empoisonneur:HtmlContent>>>
+Si le personnage a acquis le talent Trousses, ou dès qu’il l’acquiert, alors il acquiert les capacités suivantes : - Il est formé à l’utilisation de la trousse d’empoisonneur, qui lui permet de concocter des poisons à partir de ressources naturelles telles du venin ou des plantes vénéneuses qu’il peut acheter, cultiver lui-même ou récolter dans la nature. L’acquisition de ce talent ne lui permet pas d’extraire le venin d’une créature morte ou vivante. - Il peut apprendre les poisons de base. - Il peut apprendre un nombre de poisons égal à son rang de Roublardise. - Il peut identifier un poison qu’il connait par un test de Médecine de difficulté faible. S’il ne connait pas le remède ou le poison, la difficulté est élevée. Il peut également tenter de la même manière d’identifier les herbes vénéneuses, ainsi que les créatures venimeuses. - Lorsqu’il identifie ou manipule un poison, il peut substituer un test de Médecine par un test de Roublardise. Également, s’il a acquis le talent Toxicologie, il peut substituer le test de Médecine par un test de Roublardise lorsqu’il tente de modifier un poison. Les propriétés suivantes sont ajoutées à la liste de propriétés qu’il peut sélectionner lorsqu’il modifie un poison. - Concentré. Le degré de difficulté afin de résister aux effets du poison est augmenté de 5. - Pénétrant. Le poison ignore la résistance aux points de dégâts de poison. Toutefois, il n’ignore pas l’immunité.
+
+<<<SOURCE features.csv:Goliath_EnduranceDeLaMontagne:Name>>>
+Endurance de la montagne
+
+<<<SOURCE features.csv:Goliath_EnduranceDeLaMontagne:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Résistance. Également, lorsqu’il reçoit des dégâts physiques, il peut utiliser sa réaction afin de réduire les points reçus. Il effectue un test de Résistance, et réduit les points de dégâts d’un nombre égal au résultat du test. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Enfin, il est résistant aux dégâts de froid, et est immunisé aux effets du climat nordique extrême.
+
+<<<SOURCE features.csv:DansLaRue_EnfantDesRuelles:Name>>>
+Enfant des ruelles
+
+<<<SOURCE features.csv:DansLaRue_EnfantDesRuelles:HtmlContent>>>
+Ayant grandi au cœur des ruelles et des faubourgs, il connaît les codes tacites de la survie urbaine. Victime de nombreuses privations, il n’est pas pénalisé par la faim, ni par la soif. Il se voit également conférer un bonus égal à son tiers (minimum 1) à ses tests effectués afin de trouver ou d’éviter les représentants de la loi et/ou les criminels lorsqu’il se trouve dans un centre urbain.
+
+<<<SOURCE features.csv:Hobgobelin_EntrainementMilitaire:Name>>>
+Entraînement militaire
+
+<<<SOURCE features.csv:Hobgobelin_EntrainementMilitaire:HtmlContent>>>
+Le personnage peut acquérir à rabais un des talents suivants : Mêlée ou Orientation. Également, lorsqu’il aide une créature en situation de combat, il peut dépenser 10 points d’Énergie afin de bénéficier d’une des capacités suivantes au choix : - Le personnage et la cible se voient conférer un nombre de points temporaires de Vitalité égal à 1d10 additionné à la moitié de son Stratagème. - La vitesse du personnage et de la cible augmente de 2 points de mouvement (0,5 mètre par seconde) jusqu’au début du prochain tour du personnage. - Si la cible réussit une attaque dirigée contre une autre créature avant le début du prochain tour du personnage, alors le test de la prochaine attaque effectuée par cette créature dans la prochaine minute est affligé du désavantage.
+
+<<<SOURCE features.csv:Nain_EpaulesLarges:Name>>>
+Épaules larges
+
+<<<SOURCE features.csv:Nain_EpaulesLarges:HtmlContent>>>
+Le personnage se voit conférer un bonus permanent (50 %) à sa Charge.
+
+<<<SOURCE features.csv:Traqueur_Escampette:Name>>>
+Escampette
+
+<<<SOURCE features.csv:Traqueur_Escampette:HtmlContent>>>
+Lorsqu’un des déclencheurs suivants se produit, le personnage peut utiliser sa réaction afin de bénéficier d’une capacité spécifique au déclencheur. Déclencheur Capacité Il est ciblé par une attaque d’opportunité . Le test des attaques d’opportunité dirigées contre lui est affligé du désavantage jusqu’au début de son prochain tour , incluant l’attaque ayant provoqué le déclencheur. Une attaque dirigée contre lui réussit, pendant le tour d’une autre créature. Bonus (+5) à l’ Esquive jusqu’à la fin du tour de cette créature. Une attaque de mêlée dirigée contre lui échoue. Il redirige cette attaque contre une autre créature dans la portée de l’attaque. Le résultat du test est réutilisé.
+
+<<<SOURCE features.csv:Roublard_Escarmouche:Name>>>
+Escarmouche
+
+<<<SOURCE features.csv:Roublard_Escarmouche:HtmlContent>>>
+Lorsqu’une créature ennemie termine son tour à 1,5 mètres ou moins de la position du personnage, alors celui-ci peut utiliser sa réaction afin d’effectuer un Déplacement à la moitié de sa vitesse ou un Pas prudent. Le test des attaques d’opportunité déclenchées par ce déplacement est affligé du désavantage.
+
+<<<SOURCE features.csv:Gnome_Espiegle:Name>>>
+Espiègle
+
+<<<SOURCE features.csv:Gnome_Espiegle:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Investigation. Également, lorsqu’il effectue un pas prudent, il peut se déplacer de 3 mètres.
+
+<<<SOURCE features.csv:Elfe_EspritEveille:Name>>>
+Esprit éveillé
+
+<<<SOURCE features.csv:Elfe_EspritEveille:HtmlContent>>>
+Le personnage ne peut être endormi de manière surnaturelle et il se voit conférer l’avantage à ses jets de sauvegarde contre les charmes. Il peut également s’harmoniser à un artefact magique supplémentaire.
+
+<<<SOURCE features.csv:Nemedien_EspritEveille:Name>>>
+Esprit éveillé
+
+<<<SOURCE features.csv:Nemedien_EspritEveille:HtmlContent>>>
+Le personnage ne peut être endormi de manière surnaturelle. Il peut également acquérir à rabais les talents Occultisme et Perception. S’il a acquis ces deux talents, il peut éveiller ses sens afin de tenter de détecter des traces du surnaturel. Par une action, il effectue un test d’Occultisme. En fonction du résultat, il perçoit une faible aura autour des artefacts, créatures et effets magiques à une distance de 4,5 mètres jusqu’à la fin de son prochain tour. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. - Il détecte les créatures de niveau inférieur ou égal au résultat. - Il détecte les pouvoirs de niveau inférieur ou égal au résultat divisé par 5. - Il détecte les capacités surnaturelles n’ayant pas de niveau si son résultat est supérieur ou égal à 15. - Afin de détecter un artefact d’une certaine rareté, le résultat doit être supérieur ou égal à une certaine valeur selon la table ci-dessous. Résultat Artefacts Résultat Artefacts 5 Commun 20 Très rare 10 Peu fréquent 25 Légendaire 15 Rare 30 Relique
+
+<<<SOURCE features.csv:Spriggan_Essor:Name>>>
+Essor
+
+<<<SOURCE features.csv:Spriggan_Essor:HtmlContent>>>
+Une fois par tour, par une action, le personnage peut prendre une taille Grande. Son équipement est redimensionné afin d’accommoder sa taille altérée, mais un objet lâché reprend sa taille originale après 6 secondes. Ses vitesses sont doublées, mais l’avantage conféré à ses tests de Furtivité devient un désavantage. Il peut reprendre sa taille Petite par une action.
+
+<<<SOURCE features.csv:MaitreDArmes_ExpertiseMartiale:Name>>>
+Expertise martiale
+
+<<<SOURCE features.csv:MaitreDArmes_ExpertiseMartiale:HtmlContent>>>
+Le personnage peut acquérir les talents dans la liste suivante au coût de 2 points de talent seulement. Ce rabais ne s’applique que sur les nouvelles acquisitions, et non sur les talents déjà acquis. - Dérobade - Destruction - Double attaque - Frappe précise - Lancer précis - Onde de choc - Protection - Tir précis Il peut également acquérir à rabais le talent Expertise pour les compétences Mêlée et Orientation.
+
+<<<SOURCE features.csv:Brigand_Exploits:Name>>>
+Exploits
+
+<<<SOURCE features.csv:Brigand_Exploits:HtmlContent>>>
+La chance et la bravoure du personnage lui permettent parfois d’accomplir des exploits. Lorsqu’il désire accomplir un exploit, il doit dépenser 20 points d’Énergie avant de savoir si le test est réussi ou échoué. Il peut également utiliser un point d’Espérance afin de réduire cette dépense à 10 points d’Énergie, ou deux points d’Espérance afin de ne dépenser aucun point d’Énergie. - Bagarre. Lorsqu’il effectue un test d’Initiative, il peut jeter 2d10 et conserver le dé de son choix. - Cascade. Lorsqu’il est ciblé par une attaque et qu’il voit la source de l’attaque, alors il peut utiliser sa réaction afin d’effectuer un Pas prudent ou de se jeter au sol. Lorsqu’il en fait ainsi, il se voit conférer un bonus (+2) à son Esquive contre cette attaque et jusqu’au début de son prochain tour. S’il s’est jeté au sol, le test des attaques de mêlée dirigées contre lui ne se voit pas conférer l’avantage parce qu’il se trouve en position renversée jusqu’au début de son prochain tour. - Contre-attaque. Lorsqu’il voit une créature échouer une attaque de mêlée dirigée contre lui, alors il peut utiliser sa réaction afin d’effectuer une attaque d’opportunité contre cette créature. - Point faible. Il peut effectuer une Attaque sournoise lorsqu’il se trouve à 1,5 mètres ou moins de sa cible, qu’aucune autre créature n’étant pas incapable se trouve à 1,5 mètres ou moins de sa position, et que son test d’attaque n’est pas affligé du désavantage.
+
+<<<SOURCE features.csv:Flibustier_Exploits:Name>>>
+Exploits
+
+<<<SOURCE features.csv:Flibustier_Exploits:HtmlContent>>>
+La chance et la bravoure du personnage lui permettent parfois d’accomplir des exploits. Lorsqu’il désire accomplir un exploit, il doit dépenser 20 points d’Énergie avant de savoir si le test est réussi ou échoué. Il peut également utiliser un point d’Espérance afin de réduire cette dépense à 10 points d’Énergie, ou deux points d’Espérance afin de ne dépenser aucun point d’Énergie. - Coup de semonce. Lorsqu’il réussit une attaque en maniant une arme dotée de la propriété Munition, il peut décider d’effectuer la moitié des points de dégâts de manière non létale. Il ne peut utiliser cette capacité s’il réduit le nombre d’actions utilisées afin d’effectuer cette attaque, par exemple par le talent Tir rapide. Lorsqu’il en fait ainsi, la cible doit réussir un jet de sauvegarde de Discipline de difficulté égale au résultat du test de l’attaque ou être apeurée par le personnage jusqu’à la fin de son prochain tour. - Émancipation. En action libre, il se confère l’avantage à un test contre un effet restreignant ses mouvements, telle l’activité Agripper, ou pour s’émanciper d’un tel effet. Il peut également utiliser sa réaction afin de conférer l’avantage à un tel test effectué par une autre créature qu’il peut voir située à 9 mètres ou moins de sa position. - Tir de diversion. Le personnage fait diversion par une attaque effectuée en maniant une arme dotée de la propriété Munition. Il ne peut utiliser cette capacité s’il réduit le nombre d’actions utilisées afin d’effectuer cette attaque, par exemple par le talent Tir rapide. Il ordonne à une créature de se déplacer, et celle-ci peut utiliser sa réaction afin d’effectuer un Pas prudent ou de se déplacer à la moitié de sa vitesse. Le test des attaques d’opportunité déclenchées par ce déplacement est affligé du désavantage. - Tir pénétrant. Il peut ignorer la Défense de la cible lorsqu’il effectue une attaque en maniant une arme dotée de la propriété Munition. Il ne peut utiliser cette capacité s’il réduit le nombre d’actions utilisées afin d’effectuer cette attaque, par exemple par le talent Tir rapide.
+
+<<<SOURCE features.csv:Illusionniste_Fantaisie:Name>>>
+Fantaisie
+
+<<<SOURCE features.csv:Illusionniste_Fantaisie:HtmlContent>>>
+Par deux actions et en dépensant 15 points d’Énergie, il peut faire apparaître un objet non magique dans un espace inoccupé de son choix sur une surface ou un liquide pouvant le supporter et situé à 10 mètres ou moins de sa position. La valeur de l’objet ne peut dépasser un nombre de deniers égal au niveau du personnage multiplié par 4, et sa taille doit être au plus Grande. L’objet scintille doucement, et une créature qui le touche entend une faible mélodie. L’objet disparaît après un nombre d’heures égal à l’Intellect du personnage (minimum 1). Un seul de ces objets peut exister à la fois. Si le personnage crée un nouvel objet, le précédent disparaît immédiatement.
+
+<<<SOURCE features.csv:Nain_Brun_FantassinEndurci:Name>>>
+Fantassin endurci
+
+<<<SOURCE features.csv:Nain_Brun_FantassinEndurci:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Mêlée. Également, lorsqu’il reçoit des dégâts physiques, il peut utiliser sa réaction afin de réduire de moitié les points reçus. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Spriggan_FarcesEtAttrapes:Name>>>
+Farces et attrapes
+
+<<<SOURCE features.csv:Spriggan_FarcesEtAttrapes:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Furtivité et Roublardise. Il se voit également conférer l’avantage à ses tests de Furtivité.
+
+<<<SOURCE features.csv:FirBolg_Fee:Name>>>
+Fée
+
+<<<SOURCE features.csv:FirBolg_Fee:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Fée . Également, il se voit conférer un bonus à ses jets de sauvegarde contre les capacités surnaturelles, tels les pouvoirs, égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage.
+
+<<<SOURCE features.csv:Nemedien_Fee:Name>>>
+Fée
+
+<<<SOURCE features.csv:Nemedien_Fee:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Fée . Également, il se voit conférer un bonus à ses jets de sauvegarde contre les capacités surnaturelles, tels les pouvoirs, égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage.
+
+<<<SOURCE features.csv:Satyre_Fee:Name>>>
+Fée
+
+<<<SOURCE features.csv:Satyre_Fee:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Fée . Également, il se voit conférer un bonus à ses jets de sauvegarde contre les capacités surnaturelles, tels les pouvoirs, égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage.
+
+<<<SOURCE features.csv:Spriggan_Fee:Name>>>
+Fée
+
+<<<SOURCE features.csv:Spriggan_Fee:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Fée . Également, il se voit conférer un bonus à ses jets de sauvegarde contre les capacités surnaturelles, tels les pouvoirs, égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage.
+
+<<<SOURCE features.csv:Gobelours_Ferocite:Name>>>
+Férocité
+
+<<<SOURCE features.csv:Gobelours_Ferocite:HtmlContent>>>
+Le personnage est doté d’une allonge de 1,5 mètres lorsqu’il effectue une attaque de mêlée. Il peut également ajouter son tiers (minimum 1) à ses jets de sauvegarde contre les effets et pouvoirs le charmant ou le contraignant à agir d’une certaine manière.
+
+<<<SOURCE features.csv:Salamandre_FlammeInterieure:Name>>>
+Flamme intérieure
+
+<<<SOURCE features.csv:Salamandre_FlammeInterieure:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Intuition. Également, une fois par tour, il peut assumer une forme enflammée par une action et en dépensant 4 points d’Énergie. Il peut reprendre sa forme normale par une action. La forme enflammée prend fin après une heure, ou s’il tombe inconscient ou agonisant. Lorsqu’il assume une forme enflammée, les caractéristiques suivantes s’appliquent. - Sa vitesse de marche augmente à 7 (1,75 mètres par seconde), mais il perd sa vitesse d’escalade. - Il dégage de la clarté dans un rayon de 6 mètres et de la pénombre dans un rayon de 6 mètres additionnels. - Il dégage une douce chaleur protégeant contre le froid extrême dans un rayon de 6 mètres. - Par une action, il peut tenter de toucher une créature en effectuant une attaque de mêlée. En cas de réussite, il inflige 1d6 points de dégâts de feu additionnés à sa Puissance. - Les objets inflammables non portés ni tenus qu’il touche s’enflamment.
+
+<<<SOURCE features.csv:TireurDElite_FlecheMagique:Name>>>
+Flèche magique
+
+<<<SOURCE features.csv:TireurDElite_FlecheMagique:HtmlContent>>>
+Lorsque le personnage utilise l’Attaque magique avec une arme possédant la propriété Munition, il peut remplacer sa Puissance par son Stratagème. Également, si son attaque échoue, il peut tenter de rediriger la flèche vers une autre cible située à 18 mètres ou moins de la cible initiale par une action. Il rejoue le test et doit utiliser le nouveau résultat.
+
+<<<SOURCE features.csv:Duelliste_Fleuret:Name>>>
+Fleuret
+
+<<<SOURCE features.csv:Duelliste_Fleuret:HtmlContent>>>
+Une fois par tour, lorsqu’il réussit une attaque de mêlée en maniant une arme possédant la propriété Finesse, alors il se voit conférer un bonus de 2 points de mouvement au prochain déplacement effectué avant la fin de son tour. Également, il peut bénéficier d’un des effets suivants au choix : - Il ajoute son Intellect à son Esquive jusqu’au début de son prochain tour. - Il inflige un nombre de points de dégâts supplémentaires égal à son Intellect (minimum 1) si aucune autre créature qui n’est pas incapable se trouve à 1,5 mètres ou moins de sa position. Sinon, il peut tenter de blesser cette autre créature en réutilisant le résultat du test de l’attaque. Si l’attaque réussit, il inflige un nombre de points de dégâts égal à son Intellect (minimum 1). - Si la taille de la cible est inférieure ou égale à la sienne, alors elle doit effectuer un jet de sauvegarde d’Acrobaties ou d’Athlétisme. La difficulté correspond au résultat du test de l’attaque effectuée par le personnage. En cas d’échec, la cible est renversée au sol, ou repoussée de 1,5 mètres, au choix du personnage.
+
+<<<SOURCE features.csv:Celestin_FormeCeleste:Name>>>
+Forme céleste
+
+<<<SOURCE features.csv:Celestin_FormeCeleste:HtmlContent>>>
+Chaque fois que le tiers du personnage augmente, il acquiert une des transformations suivantes. Il peut activer une transformation qu’il a acquise ou y mettre fin par une action. La durée maximale de la transformation est d’une minute. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité. Une fois par tour, lorsqu’il blesse une créature par une attaque ou un pouvoir alors qu’une transformation est active, alors il peut infliger un nombre de points de dégâts radiants (ou nécrotiques si la transformation est Voile sombre ) égal à 2 + tiers. - Émanation lumineuse. De la radiance brûlante est émise de la bouche et des yeux du personnage. Il émet de la clarté dans un rayon de 3 mètres et de la pénombre dans un rayon de 3 mètres additionnels. Toute créature terminant son tour dans la zone de clarté reçoit un nombre de points de dégâts radiants égal à 2 + tiers du personnage. - Voile sombre. Les yeux du personnage deviennent ténébreux et des ailes fantomatiques apparaissent dans son dos. Toute créature ennemie débutant son tour en se trouvant à 3 mètres ou moins de la position du personnage et voyant celui-ci doit effectuer un jet de sauvegarde de Discipline de difficulté égale au test passif de Représentation (Sens) de celui-ci. En cas d’échec, une créature est apeurée par le personnage jusqu’à la fin de son tour. - Âme radiante. (Tiers 2 ou 3) Une paire d’ailes spectrales et lumineuses apparaissent dans le dos du personnage, lui conférant une vitesse de vol égale à sa vitesse de marche.
+
+<<<SOURCE features.csv:Chaman_FormeEtheree:Name>>>
+Forme éthérée
+
+<<<SOURCE features.csv:Chaman_FormeEtheree:HtmlContent>>>
+Le personnage peut maintenant assumer sa forme sauvage deux fois par jour. Il doit compléter une nuit de sommeil afin de récupérer ces utilisations. Plutôt que de prendre la forme d’une bête, il peut assumer la forme d’un esprit marchant à la frontière de la dimension spirituelle. Il doit se trouver dans une dimension voisine à la dimension spirituelle afin d’en faire ainsi. Lorsqu’il assume sa forme éthérée, il acquiert les capacités suivantes. - Il ajoute ses Sens (minimum 1) à son Esquive. - Il se voit conférer l’avantage à son jet de sauvegarde de Discipline lorsqu’il utilise sa Barrière mentale. - Il acquiert une vitesse de lévitation égale à sa vitesse de marche. Lorsqu’il monte ou descend en altitude, sa vitesse est réduite de moitié. - Il est résistant aux dégâts physiques, mais ses tests d’attaque se voient affligés du désavantage. - Il acquiert une vision dans le noir à une distance de 18 mètres. Il peut également percevoir faiblement ce qui se trouve dans la dimension spirituelle dans cette portée en teintes de gris, il lui est donc pratiquement impossible de discerner les couleurs. Il peut voir l’âme des créatures qui en sont dotées situées à 4,5 mètres ou moins de sa position, ce qui lui permet de détecter la présence de créatures dissimulées ou invisibles. - Il peut communiquer avec les esprits se trouvant dans la dimension spirituelle. Les créatures situées dans le monde matériel peuvent l’entendre communiquer avec l’esprit, et si l’esprit lui répond, les créatures situées dans la dimension spirituelle peuvent entendre l’esprit. - Il se voit conférer l’avantage à ses tests afin de ne pas être immobilisé ou de se libérer d’un effet l’immobilisant telle l’activité Agripper, mais il se voit affligé du désavantage à ses tests lorsqu’il tente d’agripper une autre créature. - Il peut tenter de blesser l’âme d’une créature qui en est dotée en la touchant par une action. Il effectue un test d’Occultisme contre la Défense de la cible. Si l’attaque réussit, il inflige 1d4 points de dégâts spectraux additionnés à sa Puissance. - Il peut canaliser des pouvoirs, mais les cibles de ces pouvoirs se voient conférer l’avantage à leurs jets de sauvegarde.
+
+<<<SOURCE features.csv:Infernon_FormeInfernale:Name>>>
+Forme infernale
+
+<<<SOURCE features.csv:Infernon_FormeInfernale:HtmlContent>>>
+Chaque fois que le tiers du personnage augmente, il acquiert une des transformations suivantes. Il peut activer une transformation qu’il a acquise ou y mettre fin par une action. La durée maximale de la transformation est d’une minute. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité. Une fois par tour, lorsqu’il blesse une créature par une attaque ou un pouvoir alors qu’une transformation est active, alors il peut infliger un nombre de points de dégâts de feu (ou de poison si la transformation est Émanation ténébreuse ) égal à 2 + tiers. - Émanation ténébreuse. Un épais nuage de ténèbres émane de la bouche et des yeux du personnage. Il émet des ténèbres dans un rayon de 4,5 mètres. L’effet compte comme un pouvoir de niveau 2 + tiers du personnage. Toute créature terminant son tour dans la zone de ténèbres reçoit un nombre de points de dégâts de poison égal à 2 + tiers. - Voile infernal. Les yeux du personnage s’enflamment et des ailes de feu apparaissent dans son dos. Toute créature ennemie débutant son tour en se trouvant à 3 mètres ou moins de la position du personnage et voyant celui-ci doit effectuer un jet de sauvegarde de Discipline de difficulté égale au test passif de Représentation (Sens) de celui-ci. En cas d’échec, une créature est apeurée par le personnage jusqu’à la fin de son tour. - Âme infernale. (Tiers 2 ou 3) Une paire d’ailes spectrales et ténébreuses apparaissent dans le dos du personnage, lui conférant une vitesse de vol égale à sa vitesse de marche.
+
+<<<SOURCE features.csv:Animiste_FormeSauvage:Name>>>
+Forme sauvage
+
+<<<SOURCE features.csv:Animiste_FormeSauvage:HtmlContent>>>
+Le personnage prend la forme d’une bête qu’il a vue ou touchée auparavant par une action. Le niveau de la bête doit être inférieur ou égal à ¼, et celle-ci ne doit pas être dotée d’une vitesse de nage, ni de vol. Il peut rester dans cette forme pendant un nombre d’heures égal à son rang d’Occultisme. Il reprend automatiquement sa forme normale après ce délai, s’il tombe inconscient ou agonisant, s’il meurt. Il peut également reprendre sa forme normale par une action. Il peut assumer cette transformation une fois par jour et doit compléter une nuit de sommeil afin de réutiliser cette capacité. Les règles suivantes s’appliquent lorsqu’il assume une forme sauvage : - Sa valeur d’Adresse, de Vigueur et de Santé sont remplacées par celles de la bête. - Il conserve ses rangs de compétences, sauf si le rang de la bête est plus élevé. - Il ne peut utiliser les actions légendaires, les résistances légendaires, ni les actions de repaire de la bête. - Ses points de Vitalité et d’Énergie sont remplacés par ceux de la bête. Lorsqu’il reprend sa forme normale, il retourne aux points de Vitalité qu’il avait avant de prendre sa forme sauvage. Si ses points de Vitalité en forme sauvage chutent à une valeur inférieure à 0, alors l’excès de points de dégâts est transféré aux points de Vitalité de sa forme normale. - En forme sauvage, il ne peut canaliser de pouvoir, et son habileté à parler ou à effectuer une action requérant ses mains sont limitées à celle de la bête. Il ne perd pas la concentration qu’il maintenait sur un pouvoir au moment d’assumer sa forme sauvage, mais il ne peut interagir avec ce pouvoir sans reprendre sa forme normale. Il peut néanmoins utiliser ses capacités d’espèce ainsi que ses talents si la bête le permet. - Il ne peut utiliser son équipement en forme sauvage. Il décide si son équipement tombe au sol à sa position, s’il fusionne avec sa forme sauvage, ou s’il est porté par la forme sauvage. L’équipement porté fonctionne comme sur sa forme normale, mais il ne change pas de taille afin de s’adapter à la forme sauvage. Il est donc possible qu’un équipement soit inutilisable et même gênant à la forme sauvage. L’équipement fusionné avec la forme sauvage n’a aucun effet tant que le personnage ne reprend pas sa forme normale.
+
+<<<SOURCE features.csv:Arboryn_FormeSylvestre:Name>>>
+Forme sylvestre
+
+<<<SOURCE features.csv:Arboryn_FormeSylvestre:HtmlContent>>>
+Une fois par tour, par une action, le personnage peut s’enraciner dans la terre et prendre la forme d’un arbre. Il peut reprendre sa forme normale par une action. Son équipement fusionne avec sa forme sylvestre, il ne peut donc plus être utilisé. En forme d’arbre, il ne peut se déplacer et ses jets de sauvegarde d’Acrobaties sont affligés du désavantage. En revanche, il ne peut être déplacé contre son gré, et sa Défense prend la valeur 20. S’il est enraciné dans un sol fertile, sous la lumière directe du Soleil, une fois par tour en action libre, il peut récupérer 1d10 + Santé (minimum 1) points de Vitalité en dépensant un nombre égal de points d’Énergie. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Lorsqu’il assume cette forme, il ne peut canaliser de pouvoir nécessitant une composante Focus ni Matériel, sauf si ces composantes n’ont pas de coût indiqué et qu’elles sont végétales, par exemple branches, écorce, épines, feuilles, fleurs, pétales, racines, ronces, sève, tiges, vignes, etc. Enfin, lorsqu’il assume cette forme, il est doté de vignes épineuses qu’il peut utiliser à l’instar d’un fouet, et est formé avec celles-ci. Ces vignes sont dotées des propriétés Allonge et Finesse, confèrent un bonus (+2) au test de Mêlée, et infligent 1d6 + Force points de dégâts tranchants. Lorsqu’il réussit une attaque en maniant ces vignes, il peut tenter d’agripper la cible et de la tirer de 1,5 mètres en sa direction par une action.
+
+<<<SOURCE features.csv:FirBolg_ForteCarrure:Name>>>
+Forte carrure
+
+<<<SOURCE features.csv:FirBolg_ForteCarrure:HtmlContent>>>
+La taille du personnage est considérée d’une catégorie supérieure lorsqu’il porte, lève, pousse ou tire un poids.
+
+<<<SOURCE features.csv:Orque_ForteCarrure:Name>>>
+Forte carrure
+
+<<<SOURCE features.csv:Orque_ForteCarrure:HtmlContent>>>
+La taille du personnage est considérée d’une catégorie supérieure lorsqu’il porte, lève, pousse ou tire un poids. Également, il peut ajouter un bonus égal à son tiers (minimum 1) à ses tests de Représentation effectués afin d’intimider une autre créature.
+
+<<<SOURCE features.csv:Ogrillon_ForteCarrure:Name>>>
+Forte carrure
+
+<<<SOURCE features.csv:Ogrillon_ForteCarrure:HtmlContent>>>
+La taille du personnage est considérée d’une catégorie supérieure lorsqu’il porte, lève, pousse ou tire un poids.
+
+<<<SOURCE features.csv:Nemedien_FouleeFeerique:Name>>>
+Foulée féérique
+
+<<<SOURCE features.csv:Nemedien_FouleeFeerique:HtmlContent>>>
+Une fois par tour, par une action, le personnage peut se téléporter dans un espace inoccupé qu’il peut voir et situé à 9 mètres ou moins de sa position. Il peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Lorsqu’il atteint le tiers 1, il sélectionne une saison parmi la liste ci-dessous. Lorsqu’il complète une nuit de sommeil, il peut choisir une autre saison. Si l’effet nécessite un jet de sauvegarde, le personnage doit effectuer un test d’Occultisme lorsqu’il utilise cette capacité, et la difficulté du jet de sauvegarde est égale au résultat du test. - Automne. Immédiatement après la téléportation, jusqu’à deux créatures que le personnage peut voir et situées à 3 mètres ou moins de sa position doivent effectuer un jet de sauvegarde de Discipline. En cas d’échec, une créature est charmée par le personnage pendant une minute, ou jusqu’à ce que le personnage ou une créature alliée ne la blesse. - Hiver. Immédiatement avant la téléportation, une créature que le personnage peut voir et située à 1,5 mètres ou moins de sa position doit effectuer un jet de sauvegarde de Discipline. En cas d’échec, la cible est apeurée par le personnage jusqu’à la fin du prochain tour du personnage. - Printemps. Le personnage peut téléporter une créature consentante en la touchant. - Été. Immédiatement après la téléportation, toute créature de son choix qu’il peut voir et située à 1,5 mètres ou moins de sa position reçoit un nombre de points de dégâts de feu égal à la moitié de sa Puissance.
+
+<<<SOURCE features.csv:Chasseur_FoulerLaTerre:Name>>>
+Fouler la terre
+
+<<<SOURCE features.csv:Chasseur_FoulerLaTerre:HtmlContent>>>
+Le personnage n’est pas ralenti par le terrain difficile naturel, ni par la végétation naturelle. Il se voit également conférer l’avantage à ses jets de sauvegarde contre les effets entravant ses mouvements provenant de la végétation surnaturelle ou d’une créature végétale. Enfin, lorsqu’il voyage à cadence prudente ou normale, il ne laisse aucune trace, sauf s’il le fait intentionnellement.
+
+<<<SOURCE features.csv:Harseme_FourrureEpaisse:Name>>>
+Fourrure épaisse
+
+<<<SOURCE features.csv:Harseme_FourrureEpaisse:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Résistance. Il se voit également conférer un bonus (+1) à l’Esquive. Il peut substituer son Adresse par sa Santé dans le calcul de son Esquive s’il le désire. Enfin, il se voit conférer l’avantage à ses jets de sauvegarde contre les effets du climat et est résistant aux dégâts reçus de cette manière.
+
+<<<SOURCE features.csv:Skame_FourrureEpaisse:Name>>>
+Fourrure épaisse
+
+<<<SOURCE features.csv:Skame_FourrureEpaisse:HtmlContent>>>
+Le personnage est résistant aux dégâts de froid. Il est également immunisé aux effets du climat nordique extrême.
+
+<<<SOURCE features.csv:Nakkarit_FrenesieSanguinaire:Name>>>
+Frénésie sanguinaire
+
+<<<SOURCE features.csv:Nakkarit_FrenesieSanguinaire:HtmlContent>>>
+Une fois par tour, par une action, le personnage peut entrer dans un état de frénésie sanguinaire s’il se trouve à proximité de sang frais. Cet état dure jusqu’au début de son prochain tour et lui confère les capacités suivantes : - Il se voit conférer l’avantage au test de ses attaques de mêlée dirigés contre une créature ayant une plaie ouverte ou ayant saigné récemment. - Il se voit conférer l’avantage à ses tests de Survie effectués afin de pister une créature à partir de traces de sang. - Son odorat perçoit automatiquement les créatures ayant une plaie ouverte ou ayant saigné récemment situées à 6 mètres ou moins de sa position. Cette distance est triplée lorsqu’il se trouve sous l’eau. - Lorsqu’il effectue une morsure, plutôt que d’infliger des points de dégâts de poison, il peut se conférer un nombre égal de points temporaires de Vitalité. Lorsqu’il en fait ainsi, la cible n’effectue pas de jet de sauvegarde de Résistance. Ces points temporaires durent jusqu’au début de son prochain tour, sauf s’il entre à nouveau en état de frénésie sanguinaire. - Il ne peut être endormi de manière surnaturelle, et est immunisé aux charmes et à la peur. Il se voit également conférer l’avantage à ses jets de sauvegarde l’assommant ou le paralysant. - Il ajoute son tiers (minimum 1) à son Esquive. Il peut également entrer en état de frénésie sanguinaire en réaction lorsque ses points de Vitalité chutent à 0. Il doit se trouver à proximité de sang frais et l’état dure jusqu’à la fin de son prochain tour. S’il n’a récupéré aucun point de Vitalité, alors il tombe agonisant à ce moment. Il doit compléter 1+1d6 nuits de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Harseme_Griffes:Name>>>
+Griffes
+
+<<<SOURCE features.csv:Harseme_Griffes:HtmlContent>>>
+Le personnage est doté de griffes acérées. Il peut effectuer une attaque de mêlée avec ses griffes par un test de Mêlée afin d’infliger 1d4 + moitié de sa Force points de dégâts létaux tranchants. La cible doit effectuer un jet de sauvegarde de Résistance. La difficulté correspond au résultat du test de Mêlée de l’attaque effectuée par le personnage. En cas d’échec, les points de dégâts sont répétés à la fin du prochain tour de la cible si elle se déplace ou effectue plus d’une action.
+
+<<<SOURCE features.csv:HautMage_GrimoireEveille:Name>>>
+Grimoire éveillé
+
+<<<SOURCE features.csv:HautMage_GrimoireEveille:HtmlContent>>>
+Le personnage peut enchanter son grimoire en y traçant des symboles magiques avec sa plume magique pendant un rituel d’une durée d’une heure qu’il peut effectuer à la halte. Si le personnage réutilise cette capacité, le grimoire perd ses capacités magiques. Lorsqu’il tient son grimoire enchanté dans une main libre, le personnage se voit conférer les capacités suivantes. - Il se voit conférer l’avantage à tous ses tests d’Occultisme. - Il peut canaliser un pouvoir en rituel en utilisant l’incantation normale du pouvoir, sans devoir y ajouter 10 minutes. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité. - Il peut faire manifester l’esprit de son grimoire enchanté par une action dans un espace inoccupé qu’il peut voir et situé à 18 mètres ou moins de sa position. L’esprit se manifeste sous la forme d’un livre fantomatique, d’une cascade de texte ou d’un savant du passé, au choix du personnage. Il dégage de la pénombre dans un rayon de 3 mètres, est intangible, sa taille est minuscule, et il lévite. - L’esprit entend et voit dans le noir à une distance de 18 mètres. Il partage télépathiquement ses sens avec le personnage (aucune action nécessaire). - Une fois par tour, par une action, le personnage peut déplacer l’esprit de 9 mètres dans un espace qu’il peut voir. L’esprit peut traverser les créatures mais pas les objets. - Le personnage peut canaliser un pouvoir au travers de l’esprit, comme s’il se trouvait dans son espace, en étant toutefois limité aux sens de l’esprit. Il peut en faire ainsi un nombre de fois égal à son Intellect (minimum 1) et doit compléter une nuit de sommeil afin de réutiliser ces utilisations. - Le personnage peut faire disparaître l’esprit par une action. L’esprit disparaît également si la distance le séparant du personnage est de plus de 90 mètres, s’il est dissipé, si le grimoire enchanté est détruit ou si le personnage meurt. - Lorsque le personnage reçoit des points de dégâts, il peut congédier l’esprit en réaction afin de ne recevoir aucun point de dégâts. Il lance ensuite 1d6 et sélectionne un nombre de pouvoirs dans son grimoire égal au résultat. Il ne peut temporairement plus canaliser ces pouvoirs, même s’il possède un parchemin magique ou un autre grimoire. Si le nombre de pouvoirs (excluant les pouvoirs temporairement perdus) dans le grimoire est inférieur au résultat, les points de Vitalité du personnage chutent instantanément à 0. Chaque fois qu’il complète une nuit de sommeil, il peut récupérer un des pouvoirs perdus. Il doit compléter une nuit de sommeil afin de pouvoir réutiliser cette réaction. - Le personnage doit canaliser un pouvoir ou compléter une nuit de sommeil afin de pouvoir manifester l’esprit de son grimoire enchanté à nouveau.
+
+<<<SOURCE features.csv:Cambrioleur_Grimpeur:Name>>>
+Grimpeur
+
+<<<SOURCE features.csv:Cambrioleur_Grimpeur:HtmlContent>>>
+Le personnage acquiert une vitesse d’escalade égale à sa vitesse de marche. Également, lorsqu’il effectue un saut en longueur en prenant son élan, il peut parcourir une distance supplémentaire de 30 centimètres multipliés par son Adresse (minimum 30 centimètres). Enfin, il peut escalader des surfaces horizontales comme si elles étaient verticales, tel un plafond. Il ne bénéficie pas de ces capacités s’il porte une armure lourde ou un bouclier lourd.
+
+<<<SOURCE features.csv:Brigand_GuetApens:Name>>>
+Guet-apens
+
+<<<SOURCE features.csv:Brigand_GuetApens:HtmlContent>>>
+Il se voit conférer l’avantage au test des attaques qu’il effectue contre une créature prise au dépourvu, et la première attaque qu’il effectue contre une créature surprise est automatiquement une réussite critique.
+
+<<<SOURCE features.csv:Ondin_HabitatAquatique:Name>>>
+Habitat aquatique
+
+<<<SOURCE features.csv:Ondin_HabitatAquatique:HtmlContent>>>
+Le personnage est une créature aquatique et il peut respirer sous l’eau.
+
+<<<SOURCE features.csv:Amphydre_HabitatMarecageux:Name>>>
+Habitat marécageux
+
+<<<SOURCE features.csv:Amphydre_HabitatMarecageux:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses jets de sauvegarde contre les capacités et pouvoirs d’empoisonnement. Il est également résistant aux points de dégâts de poison, et son seuil de tolérance à l’alcool augmente de 1. Enfin, il peut communiquer des idées simples aux amphibiens, et il peut comprendre les idées simples des amphibiens en retour.
+
+<<<SOURCE features.csv:Elemancien_HarmonieElementaire:Name>>>
+Harmonie élémentaire
+
+<<<SOURCE features.csv:Elemancien_HarmonieElementaire:HtmlContent>>>
+Le personnage peut acquérir à rabais un talent en fonction de sa spécialité élémentaire. - Air : Fourberie - Eau : Discernement - Feu : Manœuvres de combat - Terre : Robustesse supérieure
+
+<<<SOURCE features.csv:DemiElfe_HeritageElfique:Name>>>
+Héritage elfique
+
+<<<SOURCE features.csv:DemiElfe_HeritageElfique:HtmlContent>>>
+Le personnage ne peut être endormi de manière surnaturelle et il se voit conférer l’avantage à ses jets de sauvegarde contre les charmes.
+
+<<<SOURCE features.csv:EntrepriseFamiliale_HeritageFamilial:Name>>>
+Héritage familial
+
+<<<SOURCE features.csv:EntrepriseFamiliale_HeritageFamilial:HtmlContent>>>
+Issu d’un milieu où chaque membre contribue à un même héritage, il a grandi au cœur d’un réseau soudé par le travail et les liens du sang. Il peut solliciter l’aide ou les compétences de ses proches lorsque la situation s’y prête. La notoriété associée à sa famille, favorable ou non, influence aussi la manière dont les autres le perçoivent et réagissent à sa présence.
+
+<<<SOURCE features.csv:DemiOrque_HeritageOrque:Name>>>
+Héritage orque
+
+<<<SOURCE features.csv:DemiOrque_HeritageOrque:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses jets de sauvegarde contre les effets et pouvoirs induisant la peur.
+
+<<<SOURCE features.csv:Ogrillon_HeritageOrque:Name>>>
+Héritage orque
+
+<<<SOURCE features.csv:Ogrillon_HeritageOrque:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses jets de sauvegarde contre les effets et pouvoirs induisant la peur.
+
+<<<SOURCE features.csv:Gnome_Horlogier:Name>>>
+Horlogier
+
+<<<SOURCE features.csv:Gnome_Horlogier:HtmlContent>>>
+Le personnage peut fabriquer un dispositif en utilisant des matériaux d’une valeur d’au moins 10 deniers. Le dispositif fonctionne pendant 24 heures et doit ensuite être réparé. Le personnage peut démonter un dispositif afin d’en récupérer les matériaux. Les actions de fabriquer, réparer et démonter un dispositif nécessitent des outils de bricoleur, sont d’une durée d’une heure, et peuvent être effectuées à la halte. Un dispositif est doté d’une Esquive de 10 et brise s’il reçoit un point de dégât. Le personnage peut posséder un nombre de dispositifs actifs simultanément égal à son Intellect (minimum 1). Il doit choisir l’une des options suivantes lorsqu’il fabrique un dispositif. À la discrétion du maître de jeu, il peut également choisir une option ne figurant pas parmi la liste suivante. - Allumeur. Permet d’allumer une torche, une chandelle ou un feu de camp en effectuant l’activité Objet. - Boîte à musique. Lorsqu’ouverte, cette boîte joue une chanson unique à un volume modéré. La musique arrête lorsque la boîte est fermée ou que la chanson est terminée. - Jouet. Le jouet prend la forme d’un animal, d’un monstre ou d’une personne. Lorsque placé au sol, il se déplace de 1,5 mètres dans une direction aléatoire pendant le tour du personnage, produisant des sons associés à la créature qu’il représente.
+
+<<<SOURCE features.csv:Paysan_Hospitalite:Name>>>
+Hospitalité
+
+<<<SOURCE features.csv:Paysan_Hospitalite:HtmlContent>>>
+Par son humilité, sa simplicité et ses manières rustiques, le rang social du personnage transparait sans équivoque. Il sait comment subvenir à ses besoins au plus faible prix, comment exploiter, troquer, et trouver les matières brutes. Les roturiers reconnaissent qu’il est du même rang social et seront prêts a lui offrir gite, couvert et parfois même protection contre la loi, toutefois sans risquer leur propre vie.
+
+<<<SOURCE features.csv:Illusionniste_IllusionMajeure:Name>>>
+Illusion majeure
+
+<<<SOURCE features.csv:Illusionniste_IllusionMajeure:HtmlContent>>>
+Lorsque le personnage canalise le pouvoir Hallucination, il peut produire simultanément un effet visuel et un effet sonore en une seule canalisation. Également, lorsqu’il canalise une illusion dont la durée est supérieure ou égale à une minute, alors il peut modifier cette illusion une fois par tour par une action. Il doit voir son illusion afin d’en faire ainsi et doit respecter les caractéristiques décrites par le pouvoir.
+
+<<<SOURCE features.csv:Conspirateur_Imposteur:Name>>>
+Imposteur
+
+<<<SOURCE features.csv:Conspirateur_Imposteur:HtmlContent>>>
+Il peut reproduire de manière infaillible la voix, l’écriture et le comportement d’une autre créature en examinant ces détails de celle-ci pendant 3 heures ou plus. Il n’a pas besoin d’effectuer de test de Tromperie lorsqu’il utilise cette capacité, sauf s’il donne des raisons évidentes qu’il est un imposteur, et se voit conférer l’avantage à ce test. Également, il peut mimer de manière infaillible l’accent et les motifs d’une autre créature qu’il entend parler une langue qu’il connaît pendant au moins une minute, ce qui lui permet de se faire passer pour un locuteur natif de cette langue.
+
+<<<SOURCE features.csv:Combattant_Indomptable:Name>>>
+Indomptable
+
+<<<SOURCE features.csv:Combattant_Indomptable:HtmlContent>>>
+Lorsqu’il échoue un jet de sauvegarde, il peut rejouer le jet de sauvegarde en dépensant 25 points d’Énergie et doit conserver le nouveau résultat. Il peut utiliser cette capacité un nombre de fois égal à son tiers de personnage et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Flibustier_InExtremis:Name>>>
+In extremis
+
+<<<SOURCE features.csv:Flibustier_InExtremis:HtmlContent>>>
+Le personnage peut déjouer la mort lorsque ses points de Vitalité chutent à 0 en dépensant au moins un point d’Espérance et en se jetant au sol. Ses points de Vitalité chutent plutôt à 1, et il dépense un nombre de points d’Énergie égal à l’excédent de points de dégâts. L’effet dépend du nombre de points d’Espérance dépensés. - S’il dépense un seul point, il reçoit un nombre de points de dégâts non létaux égal à l’excédent de points de dégâts et sombre immédiatement dans l’inconscience. - S’il dépense deux points ou moins, sa Fatigue augmente au niveau 3. - S’il dépense deux points ou plus, il feint d’être mort et effectue un test de Tromperie. La ruse peut être révélée par test opposé d’Intuition. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Conspirateur_Infiltration:Name>>>
+Infiltration
+
+<<<SOURCE features.csv:Conspirateur_Infiltration:HtmlContent>>>
+Il peut créer de fausses identités en travaillant pendant 7 jours et en dépensant au moins 25 deniers. Il établit l’histoire, la profession et les affiliations de l’identité, et acquiert ou conçoit le matériel nécessaire. Il ne peut usurper l’identité d’une autre personne de cette manière. Il n’a pas besoin d’effectuer de test de Tromperie lorsqu’il revêt cette identité, sauf s’il donne des raisons évidentes qu’il est un usurpateur, et se voit conférer l’avantage à ce test.
+
+<<<SOURCE features.csv:Barde_InspirationContagieuse:Name>>>
+Inspiration contagieuse
+
+<<<SOURCE features.csv:Barde_InspirationContagieuse:HtmlContent>>>
+Le personnage peut jouer son boléro héroïque par deux actions et en dépensant 10 points d’Énergie. Lorsqu’il en fait ainsi, il est lui aussi inspiré. Également, lorsqu’il voit une créature située à 18 mètres ou moins de sa position utiliser l’inspiration et réussir son test, alors il peut dépenser 5 points d’Énergie en réaction afin d’inspirer une autre créature. Cette créature doit être différente du personnage et de la créature ayant déclenché cette capacité, le personnage doit voir cette créature, celle-ci doit entendre le personnage, et elle doit se trouver à 18 mètres ou moins du personnage.
+
+<<<SOURCE features.csv:Gladiateur_InspirationHardie:Name>>>
+Inspiration hardie
+
+<<<SOURCE features.csv:Gladiateur_InspirationHardie:HtmlContent>>>
+Immédiatement après avoir réussi une attaque, par une action, le personnage peut inspirer la hardiesse à lui-même et aux créatures de son choix situées à 9 mètres ou moins de sa position. Il roule Santé + Force + 2d10 et dépense un nombre de points d’Énergie égal au résultat. Il peut répartir un nombre égal de points temporaires de Vitalité entre lui et les créatures inspirées.
+
+<<<SOURCE features.csv:GrandPretre_InterventionDivine:Name>>>
+Intervention divine
+
+<<<SOURCE features.csv:GrandPretre_InterventionDivine:HtmlContent>>>
+Le personnage peut implorer l’aide de sa divinité par une prière personnalisée d’une durée minimale d’une minute afin de formuler une requête. Le maître de jeu décide si la divinité lui accorde sa requête, l’ignore, ou laisse le hasard décider en jetant 1d100 (la divinité intervient si le résultat est inférieur ou égal au niveau du personnage). Si la divinité intervient, le personnage ne peut réutiliser cette capacité pendant les 7 prochains jours. Sinon, il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Orque_IntuitionPrimale:Name>>>
+Intuition primale
+
+<<<SOURCE features.csv:Orque_IntuitionPrimale:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Intuition et Perception. Il se voit également conférer l’avantage à ses jets de sauvegarde contre les effets et pouvoirs induisant la peur.
+
+<<<SOURCE features.csv:Conjurateur_InvocationsMysterieuses:Name>>>
+Invocations mystérieuses
+
+<<<SOURCE features.csv:Conjurateur_InvocationsMysterieuses:HtmlContent>>>
+Le personnage découvre un nombre d’invocations mystérieuses égal à ses Sens (minimum 1). Lorsque ses Sens augmentent, il peut découvrir de nouvelles invocations mystérieuses. Une fois par jour, en effectuant un rituel d’une durée minimale d’une heure, il peut oublier une invocation et la remplacer par une nouvelle invocation mystérieuse. Il peut effectuer ce rituel à la halte et en méditant.
+
+<<<SOURCE features.csv:Minotaure_Labyrinthe:Name>>>
+Labyrinthe
+
+<<<SOURCE features.csv:Minotaure_Labyrinthe:HtmlContent>>>
+Lorsque le personnage tente de trouver le Nord relativement à sa position actuelle, ou lorsqu’il tente de se déplacer sans se perdre, il ajoute à son test de Survie un bonus égal à son tiers. Lorsqu’il atteint le tiers 2, il peut remplacer ce bonus par un avantage. Également, il peut communiquer des idées simples aux bovins, et il peut comprendre les idées simples des bovins en retour.
+
+<<<SOURCE features.csv:Gobelin_Leste:Name>>>
+Leste
+
+<<<SOURCE features.csv:Gobelin_Leste:HtmlContent>>>
+Le personnage peut traverser un espace occupé par une créature hostile si la différence entre leur taille est d’au moins une catégorie. Également, lorsqu’il traverse un espace occupé par une créature hostile, cet espace n’est pas considéré comme du terrain difficile. Il peut acquérir à rabais le talent Furtivité, et sa première acquisition du talent Accélération ne lui coûte que 2 points de talent.
+
+<<<SOURCE features.csv:Ashtavrin_LienPsychique:Name>>>
+Lien psychique
+
+<<<SOURCE features.csv:Ashtavrin_LienPsychique:HtmlContent>>>
+Le personnage peut communiquer par télépathie avec toute créature qu’il peut voir et située à une distance inférieure ou égale à 75 centimètres multipliés par son niveau. La créature le comprend si elle connaît au moins une langue, même si le personnage ne connaît pas cette langue. Il ne peut communiquer qu’avec une seule créature à la fois. Lorsqu’il utilise cette capacité, il peut utiliser une action afin d’établir ou de rompre un lien télépathique avec la cible. Ce lien prend fin après une heure et permet à la cible de lui parler par télépathie. Afin d’utiliser cette capacité, la cible doit voir le personnage et respecter la distance maximale. Une seule créature à la fois ne peut bénéficier de ce lien. Si le personnage établit un nouveau lien, le lien précédent est rompu.
+
+<<<SOURCE features.csv:Amphydre_LutteurAmphibien:Name>>>
+Lutteur amphibien
+
+<<<SOURCE features.csv:Amphydre_LutteurAmphibien:HtmlContent>>>
+Le personnage est une créature aquatique et il peut respirer sous l’eau. Il peut également acquérir à rabais les talents Athlétisme et Mêlée.
+
+<<<SOURCE features.csv:GrandPretre_MagieSupreme:Name>>>
+Magie suprême
+
+<<<SOURCE features.csv:GrandPretre_MagieSupreme:HtmlContent>>>
+Une fois par tour, lorsque le personnage canalise un pouvoir associé à son domaine divin et infligeant des points de dégâts, il peut ajouter ses Sens (minimum 1) aux points de dégâts infligés.
+
+<<<SOURCE features.csv:ApprentiDUnMaitre_MaitriseSinguliere:Name>>>
+Maîtrise singulière
+
+<<<SOURCE features.csv:ApprentiDUnMaitre_MaitriseSinguliere:HtmlContent>>>
+Le maître du personnage lui a inculqué une maîtrise précise et exceptionnelle. Sélectionnez une action précise. Lorsque votre personnage effectue cette action précise, vous pouvez conférer un bonus (+2) à son test. Le personnage peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1), et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Conspirateur_Manipulateur:Name>>>
+Manipulateur
+
+<<<SOURCE features.csv:Conspirateur_Manipulateur:HtmlContent>>>
+Lorsqu’il n’est pas en situation de combat, le personnage peut observer ou interagir avec une créature pendant une minute. Cela lui permet de déterminer si les caractéristiques suivantes de cette créature sont supérieures, inférieures ou égales aux siennes, à la discrétion du maître de jeu, et peut également découvrir un trait de personnalité ou un événement faisant partie de l’histoire de la cible. - Intellect - Sens - Rang de Diplomatie, d’Intuition, de Représentation et de Tromperie - Niveau
+
+<<<SOURCE features.csv:Sorcier_ManipulationDuChaos:Name>>>
+Manipulation du chaos
+
+<<<SOURCE features.csv:Sorcier_ManipulationDuChaos:HtmlContent>>>
+Lorsque le personnage effectue un test de compétence, avant d’en connaître le résultat, il peut dépenser un ou deux points d’essence élémentaire associés à l’Esprit en action libre afin de jeter à nouveau un ou deux dés. Cette capacité ne s’applique pas aux attaques, ni aux jets de sauvegarde. Il doit utiliser le nouveau résultat. S’il dépense trois points d’essence élémentaire, alors il peut conserver le résultat de son choix. Également, lorsqu’il voit une autre créature effectuer un test, incluant les attaques et les jets de sauvegarde, il peut utiliser sa réaction et dépenser deux points d’essence élémentaire afin de lui conférer un bonus ou de lui affliger une pénalité (1d10), au choix. Il doit utiliser cette capacité avant que le résultat du test ne prenne effet.
+
+<<<SOURCE features.csv:Gardien_ManteauDesOmbres:Name>>>
+Manteau des ombres
+
+<<<SOURCE features.csv:Gardien_ManteauDesOmbres:HtmlContent>>>
+Lorsque le personnage est ciblé par une attaque et que le test n’est pas effectué avec avantage, il peut utiliser sa réaction afin d’affliger du désavantage le test, avant de savoir s’il réussit ou échoue.
+
+<<<SOURCE features.csv:Boheme_Marginal:Name>>>
+Marginal
+
+<<<SOURCE features.csv:Boheme_Marginal:HtmlContent>>>
+Grâce à son passé de vagabond, de hors-la-loi, ou une combinaison de ces éléments, le personnage connait les rouages du système et sait comment jouer avec les lois en place. Il sait comment éviter de payer des taxes, naviguer les marchés noirs et autres emplacements clandestins, et comment subvenir à ses besoins par des moyens hors de portée du grand public. Ces savoirs peuvent lui permettre d’acquérir des objets interdits et de rencontrer des personnalités criminelles.
+
+<<<SOURCE features.csv:Flibustier_Marin:Name>>>
+Marin
+
+<<<SOURCE features.csv:Flibustier_Marin:HtmlContent>>>
+Le personnage bénéficie des capacités suivantes lorsqu’il ne porte pas d’armure lourde, ni de bouclier lourd. - Bonus (+1) à l’Esquive. - Le personnage acquiert une vitesse de nage égale à sa vitesse de marche. Le test des attaques qu’il effectue sous l’eau n’est donc plus affligé du désavantage. - Lorsqu’il est dans l’eau, il peut traîner une autre créature sans subir de pénalité à sa vitesse de nage. La taille de la créature doit être d’au plus une catégorie supérieure à la sienne. - Il peut combattre en maniant plusieurs armes ne possédant pas la propriété Légère sans subir de pénalité à ses tests d’attaque.
+
+<<<SOURCE features.csv:Ensorceleur_Materialisation:Name>>>
+Matérialisation
+
+<<<SOURCE features.csv:Ensorceleur_Materialisation:HtmlContent>>>
+Lorsque le personnage canalise une illusion, il peut sélectionner un objet inanimé et non magique faisant partie de l’illusion. Il peut en faire ainsi une fois par tour, par une action, pendant la durée de l’illusion. L’objet est matérialisé et devient réel pendant une minute. Il ne peut blesser ni nuire directement à autrui. Il peut par exemple matérialiser une échelle pour escalader un mur, ou un pont pour traverser un un gouffre.
+
+<<<SOURCE features.csv:Rebelle_MensongeInstinctif:Name>>>
+Mensonge instinctif
+
+<<<SOURCE features.csv:Rebelle_MensongeInstinctif:HtmlContent>>>
+En grandissant à contourner les interdits et à dissimuler ses incartades, le personnage a développé une aisance naturelle pour brouiller les pistes. Il peut ajouter un bonus égal à son tiers (minimum 1) à ses tests de Tromperie lorsqu’il tente de s’éviter des ennuis en détournant l’attention ou en masquant une action suspecte. Il peut également ajouter ce bonus à ses tests de Tromperie effectués afin de dissimuler ses réelles intentions et d’éviter les soupçons.
+
+<<<SOURCE features.csv:Nain_MetabolismeNain:Name>>>
+Métabolisme nain
+
+<<<SOURCE features.csv:Nain_MetabolismeNain:HtmlContent>>>
+Le personnage se voit conférer un bonus à son seuil de tolérance à l’alcool égal à son tiers (minimum 1).
+
+<<<SOURCE features.csv:Assassin_Meurtrier:Name>>>
+Meurtrier
+
+<<<SOURCE features.csv:Assassin_Meurtrier:HtmlContent>>>
+Lorsque le personnage effectue une attaque sournoise, il ajoute 2d6 points de dégâts supplémentaires, et les points de dégâts infligés par l’hémorragie augmentent à 3d6.
+
+<<<SOURCE features.csv:Skame_Meute:Name>>>
+Meute
+
+<<<SOURCE features.csv:Skame_Meute:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Intuition et Survie. Également, par une action, une fois par tour il peut pousser un hurlement. Toute créature alliée située à 9 mètres ou moins de sa position entendant le hurlement, voyant le personnage et n’étant pas incapable se voit conférer l’avantage au test de sa prochaine attaque avant la fin de son prochain tour. Le personnage peut utiliser cette capacité un nombre de fois égal à son tiers (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Enfin, il peut communiquer des idées simples aux loups, et il peut comprendre les idées simples des loups en retour.
+
+<<<SOURCE features.csv:Milicien_Militaire:Name>>>
+Militaire
+
+<<<SOURCE features.csv:Milicien_Militaire:HtmlContent>>>
+Le personnage est un simple mercenaire, membre d’une milice local, ou encore engagé par une armée. Son rang lui permet d’être en relation avec des supérieurs, et peut lui permettre d’accéder à des endroits qui sont normalement restreints ou d’emprunter du matériel réservé aux officiers. Également, il peut ne dormir que 4 heures par nuit de sommeil et compléter par 4 heures de halte. Lorsqu’il dort entre 4 et 6 heures, sa nuit est considérée complète. En revanche, son niveau de Fatigue n’augmente pas et ne diminue pas.
+
+<<<SOURCE features.csv:Necromant_MoissonSinistre:Name>>>
+Moisson sinistre
+
+<<<SOURCE features.csv:Necromant_MoissonSinistre:HtmlContent>>>
+Une fois par tour, lorsqu’il canalise un pouvoir et que les points de Vitalité d’une créature chutent à 0 en raison de ce pouvoir, il récupère un nombre de points de Vitalité égal à la moitié des points d’Énergie dépensés. Il ne peut utiliser cette capacité lorsque la créature est un mort-vivant ou une construction.
+
+<<<SOURCE features.csv:Harseme_Morsure:Name>>>
+Morsure
+
+<<<SOURCE features.csv:Harseme_Morsure:HtmlContent>>>
+Le personnage est doté d’une puissante mâchoire. Il peut effectuer une attaque de mêlée avec sa morsure par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux perforants. Si la taille de la cible est supérieure à la sienne, il remplace le d6 par 1 ; sinon, si elle est inférieure à la sienne, il remplace la d6 par un d12.
+
+<<<SOURCE features.csv:Skame_Morsure:Name>>>
+Morsure
+
+<<<SOURCE features.csv:Skame_Morsure:HtmlContent>>>
+Le personnage est doté d’une puissante mâchoire. Il peut effectuer une morsure (attaque de mêlée) par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux perforants.
+
+<<<SOURCE features.csv:Dhampir_MorsureVampirique:Name>>>
+Morsure vampirique
+
+<<<SOURCE features.csv:Dhampir_MorsureVampirique:HtmlContent>>>
+Le personnage est doté d’une paire de canines acérées. Il peut les utiliser par un test d’Athlétisme, de Mêlée ou de Résistance, au choix. Lorsqu’il réussit une attaque avec celles-ci, il inflige 1d4 points de dégâts perforants additionnés à sa Force. Il se voit conférer l’avantage au test lorsque ses points de Vitalité courants sont inférieurs ou égaux à la moitié de sa Vitalité maximale. Si la cible n’est pas un mort-vivant ni une construction, il peut dépenser des points d’Énergie afin de bénéficier d’un des deux effets suivants. - Élévation. Il dépense un nombre de points compris entre 1 et le résultat du d4 additionné à sa Santé. Il ajoute un bonus égal à ce nombre à son prochain test de compétence. - Guérison. Il dépense un nombre de points compris entre 1 et la moitié des points de dégâts infligés, et récupère un nombre égal de points de Vitalité.
+
+<<<SOURCE features.csv:Cambrioleur_Mouchard:Name>>>
+Mouchard
+
+<<<SOURCE features.csv:Cambrioleur_Mouchard:HtmlContent>>>
+Pendant son tour, s’il ne se déplace pas ou qu’il n’effectue que des déplacements furtifs, alors il se voit conférer l’avantage à ses tests de Furtivité, d’Investigation et de Perception lorsqu’il entreprend les activités Chercher et Se cacher.
+
+<<<SOURCE features.csv:Sarne_Mutilation:Name>>>
+Mutilation
+
+<<<SOURCE features.csv:Sarne_Mutilation:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Athlétisme. Également, il peut effectuer une attaque de mêlée avec ses défenses en action libre lorsqu’il court en ligne droite sur une distance d’au moins 4,5 mètres immédiatement avant d’effectuer cette attaque. Si l’attaque réussit, il inflige 1d6 points de dégâts supplémentaires. Tous les dégâts infligés sont létaux et tranchants. Si la taille de la cible est inférieure ou égale à celle du personnage, la cible doit effectuer un jet de sauvegarde d’Acrobaties ou d’Athlétisme. La difficulté correspond au résultat du test de l’attaque effectuée par le personnage. En cas d’échec, la cible tombe renversée au sol. Cette capacité peut être combinée au talent Charge.
+
+<<<SOURCE features.csv:Elfe_Haut_NeDesEtoiles:Name>>>
+Né des étoiles
+
+<<<SOURCE features.csv:Elfe_Haut_NeDesEtoiles:HtmlContent>>>
+Le personnage acquiert gratuitement un pouvoir de tiers 0 d’astromancie et un des signes astrologiques associés au pouvoir. Il est né alors que cette constellation était à son paroxysme dans le ciel et lui accorde une importance significative. Il porte probablement un exemplaire de ce signe sur lui, par exemple un tatouage, un maquillage, une broderie, un bijou.
+
+<<<SOURCE features.csv:Marchand_Negociateur:Name>>>
+Négociateur
+
+<<<SOURCE features.csv:Marchand_Negociateur:HtmlContent>>>
+Qu’il soit un vendeur ambulant ou propriétaire d’une boutique stationnaire, le personnage fait un grand nombre de rencontres. Ces rencontres lui permettent d’établir un réseau de contact étendu et lui apportent des connaissances générales variées. Il peut utiliser ces connexions pour établir facilement un lien avec une personne d’intérêt, se procurer un objet rare, et négocier le prix de ses achats. Il connait également la base du fonctionnement des systèmes économiques auxquels il a participé.
+
+<<<SOURCE features.csv:Sarne_Negociateur:Name>>>
+Négociateur
+
+<<<SOURCE features.csv:Sarne_Negociateur:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Diplomatie. Il peut également communiquer des idées simples aux sangliers, et il peut comprendre les idées simples des sangliers en retour.
+
+<<<SOURCE features.csv:Guerisseur_NotorieteMedicale:Name>>>
+Notoriété médicale
+
+<<<SOURCE features.csv:Guerisseur_NotorieteMedicale:HtmlContent>>>
+Les conseils et directions donnés par le personnage en lien avec la médecine et la santé sont rarement pris à la légère. Cela lui confère une certaine notoriété à tous les niveaux de la pyramide sociale, et peut également lui permettre de se procurer du matériel médical à prix réduit, ou d’échanger ses services de guérison contre diverses faveurs.
+
+<<<SOURCE features.csv:Medecin_OperationChirurgicale:Name>>>
+Opération chirurgicale
+
+<<<SOURCE features.csv:Medecin_OperationChirurgicale:HtmlContent>>>
+Le personnage peut effectuer une opération chirurgicale en utilisant des bandages, remèdes et autre matériel médical. Le prix de ces matériaux dépend de l’effet escompté, et ces matériaux sont consommés par l’opération. L’opération dure une minute. Si elle est interrompue, les matériaux sont perdus et l’opération doit être recommencée du début. - Points de suture. Le personnage rattache un membre de la cible sur son corps. Le membre doit provenir du même corps que celui sur lequel il est rattaché, et ce membre ne peut être la tête. (50 deniers) - Opération générale. Le personnage doit avoir acquis le talent Réanimation afin d’utiliser cette capacité. Il restaure toutes les fonctions vitales du corps de la cible et peut rattacher tous ses membres perdus. Les membres rattachés doivent provenir du corps de son patient. Il peut effectuer cette opération en même temps qu’il tente de ramener à la vie son patient, sans pénalité supplémentaire. (250 deniers)
+
+<<<SOURCE features.csv:Gobelours_Opportuniste:Name>>>
+Opportuniste
+
+<<<SOURCE features.csv:Gobelours_Opportuniste:HtmlContent>>>
+Lorsque le personnage réussit une attaque dirigée contre une créature prise au dépourvu, il inflige un nombre de d6 de points de dégâts supplémentaires égal à son tiers (minimum 1). Il peut également acquérir à rabais le talent Furtivité, et il peut traverser et s’arrêter dans un espace exigu conçu pour une créature de taille Petite ou moindre sans pénalité à sa vitesse.
+
+<<<SOURCE features.csv:ApprentiALEtranger_OuvertureCulturelle:Name>>>
+Ouverture culturelle
+
+<<<SOURCE features.csv:ApprentiALEtranger_OuvertureCulturelle:HtmlContent>>>
+Du fait de son éducation effectuée à l’étranger, le personnage s’est formé un réseau de contacts dans cette région. S’il y retourne, il pourra certainement compter sur eux pour l’assister ou le diriger. Il y a également vécu une période d’adaptation plus ou moins difficile. Il se voit conférer un bonus égal à son tiers (minimum 1) à ses tests de Linguistique effectués afin de communiquer une idée simple à une créature avec laquelle il ne partage aucune langue.
+
+<<<SOURCE features.csv:Ensorceleur_Parhelie:Name>>>
+Parhélie
+
+<<<SOURCE features.csv:Ensorceleur_Parhelie:HtmlContent>>>
+Lorsqu’il est ciblé par une attaque, il peut utiliser sa réaction afin de créer un double illusoire entre lui et l’attaquant. L’attaque échoue automatiquement et le double disparaît. Il doit faire halte ou compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:PetitGens_Savant_ParoleSilencieuse:Name>>>
+Parole silencieuse
+
+<<<SOURCE features.csv:PetitGens_Savant_ParoleSilencieuse:HtmlContent>>>
+Le personnage peut communiquer par télépathie avec toute créature située à 18 mètres ou moins de sa position. La créature le comprend si elle partage au moins une langue avec celui-ci. Le personnage ne peut communiquer qu’avec une seule créature à la fois, et celle-ci ne peut pas lui répondre. Il peut également acquérir à rabais un des talents suivants : Connaissance ou Occultisme.
+
+<<<SOURCE features.csv:Medecin_Pathologie:Name>>>
+Pathologie
+
+<<<SOURCE features.csv:Medecin_Pathologie:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses tests de Médecine effectués afin de diagnostiquer maladie. Également, le personnage peut concocter une des préparations suivantes en utilisant les 10 charges d’une trousse de premiers soins et en dépensant 25 points d’Énergie. Cette concoction prend une heure et peut être effectuée pendant une halte. - Inoculation. Le personnage inocule une des maladies listées au niveau 5 du pouvoir Calamité. Il peut ensuite tenter d’infecter une créature par une action en effectuant une attaque de mêlée et un test de Médecine. Si l’attaque réussit, la capacité prend l’effet du pouvoir. La difficulté du jet de sauvegarde de la cible est égale au test passif de Médecine du personnage. Si la préparation n’est pas administrée dans les 24 heures suivant sa concoction, elle est perdue. - Vaccin. Le vaccin peut être administré par une action. Il immunise la cible aux nouvelles maladies non magiques contractées pendant les 7 prochains jours, mais ne guérit pas les maladies affligeant déjà la cible. S’il n’est pas administré dans les 7 jours suivant sa concoction, il est perdu.
+
+<<<SOURCE features.csv:Brigand_PenseesIntrusives:Name>>>
+Pensées intrusives
+
+<<<SOURCE features.csv:Brigand_PenseesIntrusives:HtmlContent>>>
+Le personnage bénéficie des capacités suivantes. - Lorsqu’il réussit une attaque en maniant une arme improvisée, le ou les dés de dégâts sont au moins des d8. - Lorsqu’il tente une attaque en maniant une arme improvisée, il peut décider si les dégâts infligés sont létaux ou non avant de connaître le résultat du test. - Il peut utiliser une arme d’une manière non conventionnelle afin que celle-ci soit considérée comme une arme improvisée, par exemple le pommeau d’une épée, le manche d’une hache, ou encore le corps d’un arc. Lorsqu’il en fait ainsi, il peut utiliser les talents Bris et Destruction avec cette arme.
+
+<<<SOURCE features.csv:Champion_PerceptionDivine:Name>>>
+Perception divine
+
+<<<SOURCE features.csv:Champion_PerceptionDivine:HtmlContent>>>
+Par une action, le personnage peut dépenser 5 points d’Énergie afin de détecter la présence des célestiels, infernaux et morts-vivants dans un rayon de 18 mètres sur lui-même jusqu’à la fin de son prochain tour. Si une de ces créatures se trouve dans la zone et ne bénéficie pas d’un abri total, alors il connaît son emplacement précis. Il détecte également la nature de cette créature, mais ne connaît pas leur identité. Il détecte également la présence et l’emplacement de lieux et d’objets consacrés ou profanés dans la zone, par exemple par le pouvoir Temple. Il peut utiliser cette capacité un nombre de fois égal à sa Santé (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Goliath_PetitGeant:Name>>>
+Petit géant
+
+<<<SOURCE features.csv:Goliath_PetitGeant:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Athlétisme. Également, sa taille est considérée d’une catégorie supérieure lorsqu’il porte, lève, pousse ou tire un poids.
+
+<<<SOURCE features.csv:Gobelours_PetitGeant:Name>>>
+Petit géant
+
+<<<SOURCE features.csv:Gobelours_PetitGeant:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Athlétisme. Également, sa taille est considérée d’une catégorie supérieure lorsqu’il porte, lève, pousse ou tire un poids.
+
+<<<SOURCE features.csv:Medecin_Pharmacie:Name>>>
+Pharmacie
+
+<<<SOURCE features.csv:Medecin_Pharmacie:HtmlContent>>>
+Lorsque le personnage improvise un remède, il peut réduire de moitié le nombre de charges consommées. Alternativement, il peut produire deux remèdes de la même sorte par la même action en consommant le nombre normal de charges.
+
+<<<SOURCE features.csv:Nakkarit_PhysiologieOphidienne:Name>>>
+Physiologie ophidienne
+
+<<<SOURCE features.csv:Nakkarit_PhysiologieOphidienne:HtmlContent>>>
+Le personnage est doté d’un imposant corps serpentin et d’une redoutable mâchoire. - Sa vitesse augmente à 6 points de mouvement (9 mètres par seconde) lorsqu’il se déplace en rampant, et se relever ne lui coûte qu’un seul point de mouvement. S’il acquiert le talent Acrobaties, alors il peut se relever en action libre. - Il peut effectuer une morsure (attaque de mêlée) par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux perforants. La cible doit effectuer un jet de sauvegarde de Résistance de difficulté égale au résultat du test du personnage. En cas d’échec, celle-ci reçoit un nombre de d6 de points de dégâts de poison supplémentaires égal au tiers du personnage (minimum 1). - Il peut frapper une créature avec son corps (attaque de mêlée) par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux contondants. Il peut ensuite s’enrouler autour de la créature afin de tenter de l’agripper. Il peut s’enrouler par une action et effectuer un test d’Athlétisme, ou en action libre et réutiliser le résultat des dés pour le test d’Athlétisme. - Il est résistant aux dégâts de poison, et se voit conférer l’avantage à ses tests contre les effets d’empoisonnement. Il peut également acquérir à rabais le talent Médecine.
+
+<<<SOURCE features.csv:Arboryn_PhysiologieVegetale:Name>>>
+Physiologie végétale
+
+<<<SOURCE features.csv:Arboryn_PhysiologieVegetale:HtmlContent>>>
+Le personnage appartient à la catégorie de créature Plante . Lorsqu’il reçoit des dégâts de feu, il doit effectuer un jet de sauvegarde de Discipline de difficulté égale aux points de dégâts reçus. En cas d’échec, il est apeuré jusqu’à la fin de son prochain tour. Il peut acquérir à rabais le talent Perception. Il a besoin d’eau comme toute créature vivante, mais s’il passe au moins 4 heures en forme sylvestre, enraciné dans un sol fertile sous la lumière directe du Soleil, alors il n’a pas besoin de nourriture pendant les 24 prochaines heures. Ces heures n’ont pas besoin d’être consécutives, mais elles doivent être effectuées à la halte. Il peut également remplacer sa nuit de sommeil par 4 heures ou plus consécutives en forme sylvestre, enraciné dans un sol fertile sous la lumière directe du Soleil, en état de transe végétative. Pendant cette transe, le personnage est en état de conscience partielle, mélangeant rêves éveillés et lucidité détachée. Il demeure partiellement réceptif à son environnement et peut effectuer avec désavantage des tests passifs.
+
+<<<SOURCE features.csv:Mage_PlumeMagique:Name>>>
+Plume magique
+
+<<<SOURCE features.csv:Mage_PlumeMagique:HtmlContent>>>
+Le personnage peut enchanter une plume à écrire par un rituel d’une durée d’une heure qu’il peut effectuer à la halte. La plume perd ses propriétés magiques si le personnage meurt ou effectue ce rituel à nouveau. Lorsque le personnage écrit avec la plume, celle-ci ne nécessite pas d’encre : elle produit sur la surface une encre de la couleur au choix du personnage. Par une action, il peut effacer du texte qu’il a écrit avec la plume en passant celle-ci sur le texte. Il peut utiliser sa plume magique afin de créer un parchemin magique. Pour se faire, il copie un pouvoir qu’il a acquis et inscrit dans son grimoire sur un parchemin ou une feuille de papier vierge. Le tiers du pouvoir doit être inférieur ou égal à 1, l’incantation de la capacité ciblée doit être d’au plus deux actions, et cette capacité ne doit pas requérir de composante Focus ni Matériel indiquant un coût. La création de ce parchemin nécessite un nombre de minutes égal à 1 + niveau de la capacité. Le personnage doit posséder son grimoire avec lui en tout temps pendant ce processus. Seul le personnage peut lire, comprendre et utiliser le parchemin magique. Le parchemin est réduit en cendres lorsqu’il est utilisé. Si le personnage crée un nouveau parchemin, ou 24 heures après sa création, l’encre s’efface, laissant un parchemin vierge. Le personnage doit compléter une nuit de sommeil afin de créer un nouveau parchemin magique.
+
+<<<SOURCE features.csv:Infernon_PorteurDeFlambeau:Name>>>
+Porteur de flambeau
+
+<<<SOURCE features.csv:Infernon_PorteurDeFlambeau:HtmlContent>>>
+Le personnage acquiert gratuitement le pouvoir Souffle empoisonné. Il peut canaliser son niveau 2 dès qu’il atteint le tiers 1, et son niveau 3 dès qu’il atteint le tiers 2, et ce même s’il n’a pas acquis le talent Magie puissante. Par une action et un test d’Occultisme, il peut cracher des flammes dans un cône de 4,5 mètres. Il peut effectuer un test passif s’il le désire. Toute créature se trouvant dans la zone doit effectuer un jet de sauvegarde d’Acrobaties de difficulté égale au résultat du test. En cas d’échec, une créature reçoit un nombre de points de dégâts de feu égal à 1 + tiers d4 additionnés à la Puissance du personnage. En cas de réussite, une créature ne reçoit que la moitié des points de dégâts. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Celestin_PorteurDeLumiere:Name>>>
+Porteur de lumière
+
+<<<SOURCE features.csv:Celestin_PorteurDeLumiere:HtmlContent>>>
+Le personnage acquiert gratuitement le pouvoir Lumière. Il peut canaliser son niveau 2 dès qu’il atteint le tiers 1, et son niveau 3 dès qu’il atteint le tiers 2, et ce même s’il n’a pas acquis le talent Magie puissante. Également, il peut toucher une créature consentante par une action afin de la guérir d’un nombre de points de Vitalité égal à 1 + tiers d4 additionnés à sa Puissance. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Dhampir_PorteurDuLinceul:Name>>>
+Porteur du linceul
+
+<<<SOURCE features.csv:Dhampir_PorteurDuLinceul:HtmlContent>>>
+Le personnage acquiert gratuitement le pouvoir Frisson. Il peut canaliser son niveau 2 dès qu’il atteint le tiers 1, et son niveau 3 dès qu’il atteint le tiers 2, et ce même s’il n’a pas acquis le talent Magie puissante.
+
+<<<SOURCE features.csv:Illusionniste_PotentielHeroique:Name>>>
+Potentiel héroïque
+
+<<<SOURCE features.csv:Illusionniste_PotentielHeroique:HtmlContent>>>
+Lorsque le personnage joue un Boléro héroïque, il peut dépenser 5 points d’Énergie supplémentaires afin d’en jouer une version endiablée. Lorsqu’il en fait ainsi, une illusion prenant la forme d’une note de musique apparaît autour de la cible et orbite autour de sa tête. Elle est intangible et invulnérable, translucide et dégage une lumière négligeable. Lorsque la cible utilise le dé conféré par le boléro héroïque, l’illusion prend fin, procurant un effet supplémentaire à la cible en fonction de la nature du test. - Attaque. Immédiatement après le test, l’illusion explose en produisant un son violent et soudain. Toute créature située à 1,5 mètres ou moins de la cible doit effectuer un jet de sauvegarde de Résistance de difficulté égale au test passif de Représentation (Intellect) du personnage. En cas d’échec, une créature reçoit un nombre de points de dégâts de tonnerre égal au résultat du dé additionné à l’Intellect du personnage et est repoussée de 1,5 mètres si sa taille est de catégorie inférieure ou égale à celle de la cible. - Compétence. L’illusion éclate comme une bulle en émettant des étincelles colorées et inoffensives. La cible peut jeter deux fois le dé et conserver le résultat de son choix. - Jet de sauvegarde. Immédiatement après le jet de sauvegarde, l’illusion disparaît sous une douce musique. La cible se voit conférer un nombre de points de Vitalité temporaires égal au résultat du dé additionné à l’Intellect du personnage.
+
+<<<SOURCE features.csv:Champion_PouvoirDivin:Name>>>
+Pouvoir divin
+
+<<<SOURCE features.csv:Champion_PouvoirDivin:HtmlContent>>>
+Une fois par jour, le personnage peut invoquer un pouvoir divin spécifique à son domaine divin. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité. S’il a acquis la spécialisation Clerc, il s’agit de la même capacité et possède désormais deux utilisations par jour.
+
+<<<SOURCE features.csv:Clerc_PouvoirDivin:Name>>>
+Pouvoir divin
+
+<<<SOURCE features.csv:Clerc_PouvoirDivin:HtmlContent>>>
+Une fois par jour, le personnage peut invoquer un pouvoir divin spécifique à son domaine divin. Il doit compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Oracle_PresageSuperieur:Name>>>
+Présage supérieur
+
+<<<SOURCE features.csv:Oracle_PresageSuperieur:HtmlContent>>>
+Lorsque le personnage tente de recevoir un Présage, il bénéficie des capacités suivantes : - La période de temps passe de 30 minutes à 24 heures. - Il reçoit une courte vision expliquant le résultat et révélant une conséquence importante et probable de la démarche. - Il peut présenter deux démarches distinctes à propos d’une même situation et reçoit un présage pour chacune, ce qui permet de comparer la résultat et la conséquence de chaque démarche.
+
+<<<SOURCE features.csv:Noble_Privilegie:Name>>>
+Privilégié
+
+<<<SOURCE features.csv:Noble_Privilegie:HtmlContent>>>
+Le personnage est connu de la noblesse par le prestige de sa famille et les actes accomplis par les membres de sa lignée. Bien que les gens aient des attentes envers lui, ils sont tout de même disposés à l’accommoder, à lui offrir gite, couvert et protection contre des faveurs équivalentes. Son prestige lui ouvre des portes fermées au commun des mortels, ce qui lui permet d’être invité ou de demander une invitation à des événements de l’aristocratie, et d’entrer en contact avec d’autres membres de la noblesse. Il connait également les modalités et manières qui lui permettent d’être respecté auprès de la noblesse.
+
+<<<SOURCE features.csv:Artisan_Professionnel:Name>>>
+Professionnel
+
+<<<SOURCE features.csv:Artisan_Professionnel:HtmlContent>>>
+Grâce à ses apprentissages et à ses réalisations, le personnage est membre d’une organisation de professionnels comme lui, ou il connait ces organisations. S’il ne peut subvenir à ses besoins, il n’aura aucun mal à trouver du travail grâce à ces organisations afin de couvrir minimalement ces dépenses. Ces organisations possèdent souvent un pouvoir politique important, ce qui peut l’aider à rencontrer des gens importants, à rallier des fidèles à une cause ou à mettre la main sur des matériaux rares. Il connait également la base du fonctionnement des systèmes économiques auxquels il a participé.
+
+<<<SOURCE features.csv:Chasseur_ProiePrivilegiee:Name>>>
+Proie privilégiée
+
+<<<SOURCE features.csv:Chasseur_ProiePrivilegiee:HtmlContent>>>
+Lorsqu’il attaque sa cible privilégiée, il ajoute 1d8 points de dégâts supplémentaires plutôt que 1d4. Également, il se voit conférer l’avantage à ses jets de sauvegarde contre les charmes et les effets de peur provenant de sa cible privilégiée.
+
+<<<SOURCE features.csv:Traqueur_ProieUltime:Name>>>
+Proie ultime
+
+<<<SOURCE features.csv:Traqueur_ProieUltime:HtmlContent>>>
+Lorsqu’il attaque sa proie privilégiée, il ajoute 1d12 points de dégâts supplémentaires plutôt que 1d8. Également, par une action, il peut étudier sa proie privilégiée afin d’acquérir les capacités suivantes. Il doit voir la cible, et celle-ci doit se trouver à 18 mètres ou moins de sa position. - Il découvre les résistances, vulnérabilités et immunités de la cible. Si celle-ci est protégée contre les pouvoirs de Divination, le personnage découvre qu’elle n’a aucune immunité, résistance ni vulnérabilité. - Il ajoute 1d10 à ses jets de sauvegarde contre les capacités de la cible, ainsi qu’à ses tests effectués afin de s’en échapper. - Il peut effectuer une attaque physique en réaction contre la cible lorsqu’elle canalise un pouvoir ou utilise une capacité nécessitant un jet de sauvegarde de la part du personnage. - Le personnage ne peut utiliser cette capacité que si la cible se trouve à 18 mètres ou moins de sa position. - Il effectue cette attaque immédiatement avant que la capacité de la cible ne prenne effet. - Si l’attaque réussit, le personnage se voit conférer l’avantage à son jet de sauvegarde. - La canalisation échoue si le résultat du test d’Occultisme de la cible est inférieur au résultat du test de l’attaque.
+
+<<<SOURCE features.csv:Champion_ProtectionDivine:Name>>>
+Protection divine
+
+<<<SOURCE features.csv:Champion_ProtectionDivine:HtmlContent>>>
+Une aura protectrice émane du personnage dans un rayon de 3 mètres lorsqu’il est conscient. Lorsque le personnage ou une créature dans la zone effectue un jet de sauvegarde, il peut conférer un bonus au test égal à sa Santé (minimum 1) après avoir jeté les dés mais avant de savoir si le test est réussi ou échoué. Lorsqu’il en fait ainsi, il dépense un nombre de points d’Énergie égal au bonus conféré. Cette capacité ne nécessite aucune action ni réaction. Également, le personnage et toute créature amicale envers lui se voit conférer l’avantage à ses jets de sauvegarde contre la peur.
+
+<<<SOURCE features.csv:GrandPretre_Providence:Name>>>
+Providence
+
+<<<SOURCE features.csv:GrandPretre_Providence:HtmlContent>>>
+Le personnage peut invoquer son pouvoir divin afin de canaliser un pouvoir de tiers 0 ou 1 associé à son domaine divin. Pour se faire, il récite une prière (Verbal) en touchant son symbole divin (Somatique). Les composantes Focus et Matériel dont la valeur ne dépassent pas 100 deniers sont fournies par le pouvoir divin. La canalisation réussit automatiquement et il ne dépense aucun point d’Énergie. Il effectue tout de même un test d’Occultisme puisque cette réussite ne garantit pas que le pouvoir affecte la ou les cibles.
+
+<<<SOURCE features.csv:GuerrierFauve_RageAncestrale:Name>>>
+Rage ancestrale
+
+<<<SOURCE features.csv:GuerrierFauve_RageAncestrale:HtmlContent>>>
+Le personnage peut entrer dans une rage ancestrale par une action s’il ne porte pas d’armure lourde, ni de bouclier lourd. Cet état prend fin s’il tombe inconscient ou s’il y met fin volontairement par une action. Dans cet état, il acquiert les capacités suivantes : - Immédiatement après être entré en rage, en action libre, il peut effectuer un Pas prudent ou un Déplacement à la moitié de sa vitesse. Le test des attaques d’opportunité déclenchées par ce mouvement est affligé du désavantage. - Il se voit conférer l’avantage à ses tests d’Athlétisme. - Il est résistant aux dégâts physiques. - Il est immunisé aux charmes et à la peur. S’il était affecté par un de ces effets lorsqu’il est entré en rage, alors l’effet est suspendu pendant qu’il est en état de rage. - Il ne peut canaliser de pouvoir, et perd immédiatement sa concentration lorsqu’il entre en rage.
+
+<<<SOURCE features.csv:Commandant_Ralliement:Name>>>
+Ralliement
+
+<<<SOURCE features.csv:Commandant_Ralliement:HtmlContent>>>
+Le personnage peut pousser un cri de ralliement lorsqu’il utilise une des capacités suivantes. L’effet du cri dépend de la capacité utilisée. Il doit avoir acquis la spécialisation lui permettant d’utiliser cette capacité. Afin de bénéficier des effets du cri, une créature doit être située à 18 mètres ou moins du personnage, elle doit pouvoir l’entendre, le personnage doit la voir, et cette créature ne doit être ni incapable, ni inconsciente. - Ardeur au combat. Le personnage désigne une créature alliée. Celle-ci peut dépenser 15 points d’Énergie et utiliser sa réaction afin d’effectuer une action de son choix. - Indomptable. Le personnage désigne une créature alliée ayant échoué un jet de sauvegarde. Celle-ci peut dépenser 25 points d’Énergie en action libre afin de rejouer le jet de sauvegarde, et elle doit utiliser le nouveau résultat. - Second souffle. Le personnage désigne un nombre de créatures alliées inférieur ou égal à son Intellect (minimum 1). Chaque créature peut dépenser le même nombre de points d’Énergie que le personnage en action libre afin de récupérer un nombre égal de points de Vitalité.
+
+<<<SOURCE features.csv:Exile_Rancunier:Name>>>
+Rancunier
+
+<<<SOURCE features.csv:Exile_Rancunier:HtmlContent>>>
+Le personnage a renoncé à sa fidélité envers son seigneur ou sa patrie, ou il a été banni de sa patrie et chassé par son seigneur. Victime de nombreuses privations, il n’est pas pénalisé par la faim, ni par la soif. Il sait également faire plus avec moins. Lorsqu’il trouve de l’eau ou de la nourriture en milieu sauvage, il peut nourrir un nombre de personnes inférieur ou égal à ses Sens (minimum 1).
+
+<<<SOURCE features.csv:Alchimiste_ReactifsAlchimiques:Name>>>
+Réactifs alchimiques
+
+<<<SOURCE features.csv:Alchimiste_ReactifsAlchimiques:HtmlContent>>>
+Le personnage peut altérer en action libre les pouvoirs qu’il canalise ou les élixirs qu’il concocte à l’aide de fournitures d’alchimiste. - Lorsqu’il canalise un pouvoir prodiguant des soins ou infligeant des points de dégâts appartenant à certains types (acide, feu, nécrotique ou poison), il peut ajouter la moitié de son Stratagème aux soins prodigués ou points de dégâts infligés à une créature. - Lorsqu’une créature consomme un élixir qu’il a concocté, celle-ci se voit conférer un nombre de points de Vitalité temporaires égal à 3d6 additionnés à la moitié du Stratagème du personnage.
+
+<<<SOURCE features.csv:Religieux_RefugeDesFideles:Name>>>
+Refuge des fidèles
+
+<<<SOURCE features.csv:Religieux_RefugeDesFideles:HtmlContent>>>
+Le personnage est membre d’un culte ou d’une religion. Il œuvre à un temple ou à un lieu spirituel, et est connu des autres fidèles de son culte. Il sait où sont établis les lieux de son culte et où se rassemblent ses fidèles. Son temple et les fidèles de son culte sont prêts à l’héberger et à le sauver en cas de nécessité, souvent en échange de faveurs équivalentes ou d’une aumône quelconque. Sa religion peut également lui permettre d’accéder à des reliques, des services spirituels particuliers, ou des personnalités religieuses.
+
+<<<SOURCE features.csv:Archer_RegardPercant:Name>>>
+Regard perçant
+
+<<<SOURCE features.csv:Archer_RegardPercant:HtmlContent>>>
+Lorsqu’il effectue l’activité Viser et tirer, il peut utiliser deux actions et effectuer l’activité Chercher en même temps, en action libre. Lorsqu’il en fait ainsi, il se voit conférer l’avantage à son test de Perception.
+
+<<<SOURCE features.csv:GuerrierFauve_Represailles:Name>>>
+Représailles
+
+<<<SOURCE features.csv:GuerrierFauve_Represailles:HtmlContent>>>
+Lorsque le personnage est blessé par une créature qu’il peut voir située à 1,5 mètres ou moins de sa position, il peut effectuer une attaque d’opportunité contre cette créature en réaction.
+
+<<<SOURCE features.csv:Ensorceleur_RepresentationMajestueuse:Name>>>
+Représentation majestueuse
+
+<<<SOURCE features.csv:Ensorceleur_RepresentationMajestueuse:HtmlContent>>>
+Le personnage peut charger une représentation de magie féérique et séduisante. Cette représentation peut être par exemple un spectacle de chant, de danse, ou un poème qu’il récite. Par une action, il débute la représentation et se drape d’une magie féérique qui le rend plus beau, majestueux et farouche. Il dépense un point d’Énergie par seconde afin de maintenir la représentation. En situation de combat, il peut maintenir la représentation en action libre et dépense 6 points d’Énergie par tour. Pendant la représentation, une fois par tour, par une action, le personnage peut donner une Commande à une créature par un test de Représentation et en dépensant les points d’Énergie. Une créature déjà charmée par le personnage échoue automatiquement le jet de sauvegarde. Si une créature tente de l’attaquer ou d’utiliser un pouvoir nuisible contre lui pendant la représentation, elle doit effectuer un jet de sauvegarde de Discipline de difficulté égale au test passif de Représentation du personnage. En cas d’échec, la créature doit choisir une nouvelle cible pour perdre l’attaque ou le pouvoir. Cette capacité ne protège pas le personnage contre les effets de zone. Lorsque la représentation atteint une minute, le personnage peut désigner un nombre d’humanoïdes inférieur ou égal à son Intellect (minimum 1) situés à 18 mètres ou moins de sa position ayant regardé et écouté l’intégralité du spectacle, puis il effectue ensuite un test de Représentation (il peut effectuer un test passif). Une cible doit réussir un jet de sauvegarde de Discipline de difficulté égale au résultat du test ou être charmée par le personnage. Si elle réussit le jet de sauvegarde, elle ne se doute aucunement que le personnage a tenté de la charmer. Une créature charmée idolâtre le personnage, parle de lui en termes élogieux à quiconque lui adresse la parole, et entrave quiconque s’oppose à lui, en évitant la violence sauf si elle était déjà encline à combattre pour sa cause. L’effet prend fin après une heure, si la cible reçoit des dégâts, si le personnage l’attaque, ou si elle le voit attaquer ou blesser l’un de ses alliés. Le personnage doit faire halte ou compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Nain_Gris_ResilienceMarecageuse:Name>>>
+Résilience marécageuse
+
+<<<SOURCE features.csv:Nain_Gris_ResilienceMarecageuse:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Résistance. Il se voit également conférer l’avantage à ses jets de sauvegarde contre les effets et pouvoirs causant l’empoisonnement. Enfin, il est résistant aux points de dégâts de poison.
+
+<<<SOURCE features.csv:Celestin_ResistanceCeleste:Name>>>
+Résistance céleste
+
+<<<SOURCE features.csv:Celestin_ResistanceCeleste:HtmlContent>>>
+Le personnage est résistant aux dégâts nécrotiques et radiants.
+
+<<<SOURCE features.csv:SangDragon_ResistanceDraconique:Name>>>
+Résistance draconique
+
+<<<SOURCE features.csv:SangDragon_ResistanceDraconique:HtmlContent>>>
+Le personnage acquiert gratuitement le talent Résistance. Il est également résistant aux dégâts du type associé à son Souffle draconique .
+
+<<<SOURCE features.csv:Infernon_ResistanceInfernale:Name>>>
+Résistance infernale
+
+<<<SOURCE features.csv:Infernon_ResistanceInfernale:HtmlContent>>>
+Le personnage est résistant aux dégâts de feu et de poison.
+
+<<<SOURCE features.csv:ChampsDeBataille_ResolutionInebranlable:Name>>>
+Résolution inébranlable
+
+<<<SOURCE features.csv:ChampsDeBataille_ResolutionInebranlable:HtmlContent>>>
+Ayant grandi au milieu des atrocités de la guerre, le personnage est doté d’une résolution exceptionnelle. Lorsqu’il échoue un jet de sauvegarde contre un effet de peur ou d’étourdissement, alors il peut dépenser 15 points d’Énergie afin de rejouer le test. Alternativement, il peut dépenser 15 points d’Énergie afin d’éviter les effets de la Fatigue pour un test ou déplacement. Il peut utiliser ces capacités un nombre de fois égal à son tiers (minimum 1), et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Brute_Rigide:Name>>>
+Rigide
+
+<<<SOURCE features.csv:Brute_Rigide:HtmlContent>>>
+Le personnage ajoute sa Santé (minimum 1) à son Esquive. S’il porte une armure, il retire de ce bonus tout bonus de Défense conféré par son armure. Le bonus conféré par cette capacité ne peut descendre en-deçà de 0. Le bonus de Défense conféré par un bouclier n’influence pas cette capacité.
+
+<<<SOURCE features.csv:Hobgobelin_RigueurMartiale:Name>>>
+Rigueur martiale
+
+<<<SOURCE features.csv:Hobgobelin_RigueurMartiale:HtmlContent>>>
+Le personnage peut acquérir à rabais le talent Discipline. Il peut également ajouter son tiers (minimum 1) à ses jets de sauvegarde contre les effets et pouvoirs le charmant ou le contraignant à agir d’une certaine manière. Lorsqu’il réussit une attaque, il peut infliger un nombre de points de dégâts supplémentaires égal au nombre de créatures alliées (maximum 5) qu’il peut voir en dépensant un nombre égal de points d’Énergie. Enfin, lorsqu’il échoue un test, il peut se conférer un bonus égal au nombre de créatures alliées (maximum 5) qu’il peut voir situées à 9 mètres ou moins de sa position. Il doit faire halte ou compléter une nuit de sommeil afin de réutiliser cette capacité.
+
+<<<SOURCE features.csv:Magelame_RituelMartial:Name>>>
+Rituel martial
+
+<<<SOURCE features.csv:Magelame_RituelMartial:HtmlContent>>>
+Le personnage peut effectuer un rituel d’une durée d’une heure en tenant une de ses armes de mêlée. Il peut effectuer ce rituel pendant une halte. Le rituel crée un lien magique entre le personnage et cette arme. Il peut créer un nombre maximal de liens égal à son tiers. S’il effectue le rituel en ayant atteint cette limite, alors il doit briser un lien avec une autre arme. Par une action, le personnage peut invoquer une arme avec laquelle il est lié. Si l’arme se trouve dans la même dimension que le personnage, alors celle-ci se téléporte instantanément dans sa main libre. Lorsqu’il manie une arme avec laquelle il a créé un lien, il ne peut être désarmé de cette arme, même par magie, sauf s’il est incapable. Il acquiert également les capacités suivantes. - Lorsqu’il effectue une Charge, il peut se téléporter au lieu de courir. Le nombre d’actions utilisées et la distance à parcourir restent les mêmes, mais le personnage évite les dangers dus à ce déplacement, tels les pièges, les attaques d’opportunité et le terrain difficile. - Lorsqu’il réussit une attaque, s’il a acquis le talent Magie puissante, alors le prochain jet de sauvegarde de la cible contre un pouvoir canalisé par le personnage avant la fin de son prochain tour se voit affligé du désavantage. - Lorsqu’il effectue l’activité Canaliser, s’il a acquis le talent Magie guerrière, alors cette activité ne déclenche pas d’attaque d’opportunité, peu importe la portée du pouvoir. - Lorsqu’il effectue l’activité Canaliser par deux actions, s’il a acquis le talent Attaque magique, alors il peut effectuer une Attaque magique en action libre immédiatement après la canalisation.
+
+<<<SOURCE features.csv:Centaure_Sabots:Name>>>
+Sabots
+
+<<<SOURCE features.csv:Centaure_Sabots:HtmlContent>>>
+Le personnage est doté de solides sabots. Il peut effectuer une attaque de mêlée avec ses sabots par un test de Mêlée afin d’infliger 1d6 + Force points de dégâts létaux contondants.
+
+<<<SOURCE features.csv:Nakkarit_SangFroid:Name>>>
+Sang-froid
+
+<<<SOURCE features.csv:Nakkarit_SangFroid:HtmlContent>>>
+Le personnage se voit conférer l’avantage à ses jets de sauvegarde contre les charmes, la peur et les effets induisant le sommeil. Il peut également acquérir à rabais le talent Discipline. Néanmoins, il est sensible à la chaleur extrême et au froid extrême. Dans ces conditions météorologiques, il doit boire le double de la quantité quotidienne d’eau et doit doubler la durée de son immersion complète.
+
+<<<SOURCE features.csv:MaitreDArmes_SangFroid:Name>>>
+Sang-froid
+
+<<<SOURCE features.csv:MaitreDArmes_SangFroid:HtmlContent>>>
+Par une action, le personnage fait le vide dans son esprit. Il se confère 1d10 + Santé (minimum 1) point temporaire de Vitalité et dépense un nombre égal de points d’Énergie. Le test de ses attaques se voit également conférer l’avantage jusqu’à la fin de son tour. Également, lorsqu’il effectue des attaques multiples et que le test de ses attaques se voit conférer l’avantage, il peut réduire de 5 la pénalité des attaques multiples en renonçant à l’avantage.
+
+<<<SOURCE features.csv:Dhampir_SansVie:Name>>>
+Sans vie
+
+<<<SOURCE features.csv:Dhampir_SansVie:HtmlContent>>>
+Le personnage n’a pas besoin de respirer.
+
+<<<SOURCE features.csv:Paladin_SanteDivine:Name>>>
+Santé divine
+
+<<<SOURCE features.csv:Paladin_SanteDivine:HtmlContent>>>
+Le personnage est immunisé aux maladies. Également, il peut toucher une créature consentante par une action afin de la soigner d’un nombre de points de Vitalité de son choix variant entre 1 et sa Puissance (minimum 5). Il dépense un nombre de points d’Énergie égal au nombre de points de Vitalité récupérés. Les morts-vivants et constructions ne sont pas affectés par cette capacités. Il peut utiliser cette capacité un nombre de fois égal à sa Santé et doit complèter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Necromant_SbiresFunebres:Name>>>
+Sbires funèbres
+
+<<<SOURCE features.csv:Necromant_SbiresFunebres:HtmlContent>>>
+Lorsque le personnage canalise le pouvoir Danse macabre, il peut dépenser un point d’essence élémentaire afin de cibler un cadavre ou un tas d’os supplémentaire, créant ainsi un zombie ou un squelette supplémentaire. Également, lorsqu’il crée un mort-vivant à l’aide d’un pouvoir associé à l’élément Esprit (Nécromancie), la Vitalité maximale de la créature augmente d’un nombre égal au double de la Puissance du personnage, et cette créature inflige un nombre de points de dégâts supplémentaires égal à la moitié de la Puissance du personnage.
+
+<<<SOURCE features.csv:Combattant_SecondSouffle:Name>>>
+Second souffle
+
+<<<SOURCE features.csv:Combattant_SecondSouffle:HtmlContent>>>
+En situation de combat, permet au personnage de récupérer des points de Vitalité en action libre pendant son tour. Il récupère 1d10 + Santé (minimum 1) points de Vitalité et dépense un nombre égal de points d’Énergie. Il peut utiliser cette capacité un nombre de fois égal à son tiers de personnage et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:Nakkarit_SeigneurDesAbimes:Name>>>
+Seigneur des abîmes
+
+<<<SOURCE features.csv:Nakkarit_SeigneurDesAbimes:HtmlContent>>>
+Le personnage est une créature aquatique et il peut respirer sous l’eau. Il peut également communiquer des idées simples aux bêtes aquatiques, mais il ne peut les comprendre en retour. Toutefois, lorsqu’il tente d’influencer une bête aquatique de taille Moyenne ou inférieure, il se voit conférer l’avantage à son test. Une fois par jour, le personnage doit complètement s’immerger dans l’eau pendant au moins une heure. Il se voit affliger d’un niveau de Fatigue s’il ne respecte pas cette contrainte. Ce niveau de Fatigue ne peut être retiré que par magie ou en s’immergeant complètement dans l’eau pendant au moins une heure.
+
+<<<SOURCE features.csv:Elfe_SensAffutes:Name>>>
+Sens affûtés
+
+<<<SOURCE features.csv:Elfe_SensAffutes:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Orientation et Perception.
+
+<<<SOURCE features.csv:Eclaireur_SensDuDanger:Name>>>
+Sens du danger
+
+<<<SOURCE features.csv:Eclaireur_SensDuDanger:HtmlContent>>>
+Lorsqu’il n’est pas aveuglé, assourdi, ni incapable, il se voit conférer l’avantage à ses jets de sauvegarde d’Acrobaties lorsqu’il voit le déclencheur, par exemple un piège. Également, lorsqu’il voit une créature dont la taille est supérieure d’au moins une catégorie à la sienne échouer une attaque dirigée contre lui, alors il peut immédiatement effectuer une attaque d’opportunité en réaction.
+
+<<<SOURCE features.csv:Dhampir_SensibiliteSolaire:Name>>>
+Sensibilité solaire
+
+<<<SOURCE features.csv:Dhampir_SensibiliteSolaire:HtmlContent>>>
+Lorsque le personnage attaque une cible ou tente de voir quelque chose situé sous la lumière directe du Soleil, alors son test est affligé du désavantage.
+
+<<<SOURCE features.csv:Elfe_Sombre_SensibiliteSolaire:Name>>>
+Sensibilité solaire
+
+<<<SOURCE features.csv:Elfe_Sombre_SensibiliteSolaire:HtmlContent>>>
+Lorsque le personnage attaque une cible ou tente de voir quelque chose situé sous la lumière directe du Soleil, alors son test est affligé du désavantage.
+
+<<<SOURCE features.csv:Nakkarit_SensibiliteSolaire:Name>>>
+Sensibilité solaire
+
+<<<SOURCE features.csv:Nakkarit_SensibiliteSolaire:HtmlContent>>>
+Lorsque le personnage attaque une cible ou tente de voir quelque chose situé sous la lumière directe du Soleil, alors son test est affligé du désavantage.
+
+<<<SOURCE features.csv:Kobold_SensibiliteSolaire:Name>>>
+Sensibilité solaire
+
+<<<SOURCE features.csv:Kobold_SensibiliteSolaire:HtmlContent>>>
+Lorsque le personnage attaque une cible ou tente de voir quelque chose situé sous la lumière directe du Soleil, alors son test est affligé du désavantage.
+
+<<<SOURCE features.csv:Chasseur_SensPrimitifs:Name>>>
+Sens primitifs
+
+<<<SOURCE features.csv:Chasseur_SensPrimitifs:HtmlContent>>>
+Lorsqu’il ne se trouve pas en milieu urbain, le personnage peut dépenser 15 points d’Énergie par une action afin d’observer son environnement. Il observe par exemple les traces au sol, de l’écorce griffée, une ou plusieurs carcasses, les mouvements de la faune ou encore le climat général. Pour chacun des types suivants, il détermine si une créature appartenant à ce type se trouve à 1,5 kilomètres ou moins de sa position : aberration, célestiel, dragon, élémentaire, fée, infernal et mort-vivant. Il détermine seulement la présence de ces créatures, pas leur emplacement.
+
+<<<SOURCE features.csv:Paladin_SermentSacre:Name>>>
+Serment sacré
+
+<<<SOURCE features.csv:Paladin_SermentSacre:HtmlContent>>>
+Le personnage prête un serment sacré à un ensemble de préceptes et acquiert les capacités spécifiques. S’il contrevient gravement ou de manière répétée aux préceptes de son serment, alors ces capacités sont remplacées par celles du Briseur de serment.
+
+<<<SOURCE features.csv:Inquisiteur_SermentSacre:Name>>>
+Serment sacré
+
+<<<SOURCE features.csv:Inquisiteur_SermentSacre:HtmlContent>>>
+Le personnage prête un serment sacré à un ensemble de préceptes et acquiert les capacités spécifiques. S’il contrevient gravement ou de manière répétée aux préceptes de son serment, alors ces capacités sont remplacées par celles du Briseur de serment.
+
+<<<SOURCE features.csv:Elfe_Lunaire_SortilegesLunaires:Name>>>
+Sortilèges lunaires
+
+<<<SOURCE features.csv:Elfe_Lunaire_SortilegesLunaires:HtmlContent>>>
+Le personnage apprend le signe astrologique « Lune ». Une fois par jour, il peut canaliser le niveau 1 du pouvoir Lumière sans nécessiter de composante Focus ni Matériel. Il doit dépenser les points d’Énergie nécessaires, mais il peut Faire 20 au test d’Occultisme. Il récupère cette capacité à minuit. - Lorsqu’il atteint le tiers 1, il peut canaliser le niveau 2 du pouvoir Sédation une fois par jour, et récupère cette capacité à minuit. - Lorsqu’il atteint le tiers 2, il peut canaliser le niveau 3 du pouvoir Invisibilité une fois par jour, et récupère cette capacité à minuit. - Lorsqu’il atteint le tiers 3, il peut récupérer une de ces capacités en complétant une halte d’une durée d’une heure sous le clair de Lune. S’il a acquis ces pouvoirs, il peut choisir de les canaliser par cette capacité en respectant les conditions, ou il peut les canaliser normalement.
+
+<<<SOURCE features.csv:Elfe_Sombre_SortilegesTenebreux:Name>>>
+Sortilèges ténébreux
+
+<<<SOURCE features.csv:Elfe_Sombre_SortilegesTenebreux:HtmlContent>>>
+Une fois par jour, le personnage peut canaliser le niveau 1 du pouvoir Lumière sans nécessiter de composante Focus ni Matériel. Il doit dépenser les points d’Énergie nécessaires, mais il peut Faire 20 au test d’Occultisme. Il récupère cette capacité lorsqu’il complète une nuit de sommeil. Lorsqu’il en fait ainsi, il peut remplacer les 6 mètres de clarté par de la pénombre, pour un total de 12 mètres de pénombre. - Lorsqu’il atteint le tiers 1, il peut canaliser le niveau 2 du pouvoir Flammes féériques une fois par jour, et récupère cette capacité lorsqu’il complète une nuit de sommeil. - Lorsqu’il atteint le tiers 2, il peut canaliser le niveau 3 du pouvoir Poulpe une fois par jour, et récupère cette capacité lorsqu’il complète une nuit de sommeil. - Lorsqu’il atteint le tiers 3, il peut récupérer une de ces capacités en complétant une halte d’une durée d’une heure en étant à l’abri de la lumière du Soleil. S’il a acquis ces pouvoirs, il peut choisir de les canaliser par cette capacité en respectant les conditions, ou il peut les canaliser normalement.
+
+<<<SOURCE features.csv:SangDragon_SouffleDraconique:Name>>>
+Souffle draconique
+
+<<<SOURCE features.csv:SangDragon_SouffleDraconique:HtmlContent>>>
+Le personnage est doté d’un souffle draconique dont la forme et les effets varient en fonction de son héritage. Il peut utiliser ce souffle une fois par tour, par une action et en dépensant 15 points d’Énergie. Il peut utiliser cette capacité un nombre de fois égal à sa Santé (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Il effectue un test de Résistance et toute créature située dans la zone (sauf lui-même) doit effectuer un jet de sauvegarde de difficulté égale au résultat du test. En cas d’échec, une créature reçoit un nombre de points de dégâts du type applicable égal à la Santé du personnage, additionnée à son tiers, le tout additionné à 2d6 par tiers (minimum 1d6). Une créature ne reçoit que la moitié des points de dégâts en cas de réussite. Héritage Type des dégâts Zone Jet de sauvegarde Blanc Froid Cône de 4,5 mètres Résistance Bleu Foudre Ligne de 9 mètres par 1,5 mètres Acrobaties Jaune Tonnerre Toute créature située à 1,5 mètres ou moins de sa position Discipline Noir Acide Ligne de 9 mètres par 1,5 mètres Acrobaties Orange Psychique Sphère de 1,5 mètres de rayon centrée sur un point qu'il peut voir situé à 4,5 mètres ou moins de sa position Discipline Rouge Feu Cône de 4,5 mètres Résistance Vert Poison Cône de 4,5 mètres Résistance
+
+<<<SOURCE features.csv:Assassin_Souriciere:Name>>>
+Souricière
+
+<<<SOURCE features.csv:Assassin_Souriciere:HtmlContent>>>
+Pendant le premier tour d’un combat, lorsque le personnage réussit une attaque contre une créature, alors le test de toute attaque dirigée contre cette créature se voit conférer l’avantage jusqu’au début du prochain tour du personnage.
+
+<<<SOURCE features.csv:Elementariste_SpecialiteElementaire:Name>>>
+Spécialité élémentaire
+
+<<<SOURCE features.csv:Elementariste_SpecialiteElementaire:HtmlContent>>>
+Le personnage se spécialise dans un des éléments pour lesquels il a acquis le talent Élémentarisme. Il peut acquérir les pouvoirs de tiers 1 associés à cet élément et acquiert gratuitement un de ces pouvoirs. Il peut acquérir à rabais deux talents en fonction en fonction de cet élément. S’il a acquis un de ces deux talents, alors le rabais est transféré à l’autre talent. S’il a acquis ces deux talents, alors les deux rabais s’appliquent à l’acquisition de son prochain pouvoir élémentaire. - Air : Tromperie et Tissu de mensonges - Eau : Intuition et Suspicion - Feu : Mêlée et Formation martiale - Terre : Résistance et Robustesse accrue - Esprit : Discipline et Endurance accrue
+
+<<<SOURCE features.csv:Commandant_StrategeRemarquable:Name>>>
+Stratège remarquable
+
+<<<SOURCE features.csv:Commandant_StrategeRemarquable:HtmlContent>>>
+Lorsque le personnage effectue un test de compétence, il peut élaborer une stratégie afin d’augmenter ses chances de succès. La durée de l’action ou de l’activité est multipliée par 1,5. En situation de combat, l’activité doit être résolue à la fin du tour, sinon elle échoue. Lorsqu’il en fait ainsi, il dépense un nombre de points d’Énergie égale à son Stratagème et remplace son rang par la moitié de son Stratagème (minimum 1). Si l’activité est une attaque, alors il peut remplacer le bonus au test par un bonus aux points de dégâts infligés. S’il a utilisé Déduction guerrière contre la cible, alors il ajoute aux points de dégâts infligés la totalité de son Stratagème plutôt que seulement la moitié.
+
+<<<SOURCE features.csv:PetitGens_Gitan_Subtil:Name>>>
+Subtil
+
+<<<SOURCE features.csv:PetitGens_Gitan_Subtil:HtmlContent>>>
+Le personnage peut acquérir à rabais un des talents parmi la liste suivante : Furtivité ou Roublardise. Également, il peut tenter de se cacher d’une créature qui le voit lorsqu’il est légèrement obscurci par la présence d’une autre créature de taille supérieure à la sienne.
+
+<<<SOURCE features.csv:Sorcier_SurtensionMagique:Name>>>
+Surtension magique
+
+<<<SOURCE features.csv:Sorcier_SurtensionMagique:HtmlContent>>>
+Une fois par tour, lorsque le personnage inflige des points de dégâts en canalisant un pouvoir, alors il peut dépenser un point d’essence élémentaire associé à l’Esprit afin d’infliger à une seule créature un nombre de points de dégâts supplémentaires de force égal à la moitié de sa Puissance. Lorsqu’il atteint le tiers 3, il peut dépenser deux points d’essence élémentaire plutôt qu’un seul afin d’infliger un nombre de points de dégâts supplémentaires de force égal à sa Puissance. Également, lorsqu’il met fin à un pouvoir en utilisant Protection contre la magie, il acquiert un nombre de points d’essence élémentaire associés à l’Esprit égal au tiers du pouvoir interrompu (minimum 1).
+
+<<<SOURCE features.csv:Cambrioleur_Tacticien:Name>>>
+Tacticien
+
+<<<SOURCE features.csv:Cambrioleur_Tacticien:HtmlContent>>>
+Permet au personnage d’aider un allié à attaquer une créature située à 9 mètres ou moins de sa position. Son allié et la créature ciblée doivent pouvoir voir et entendre le personnage. Également, lorsqu’il n’est pas en situation de combat, il peut observer ou interagir avec une créature pendant une minute. Cela lui permet de déterminer si les caractéristiques suivantes de cette créature sont supérieures, inférieures ou égales aux siennes : - Niveau - Intellect - Sensibilité - Santé À la discrétion du maître de jeu, il peut également découvrir un trait de personnalité ou un événement faisant partie de l’histoire de cette créature.
+
+<<<SOURCE features.csv:Brute_Temerite:Name>>>
+Témérité
+
+<<<SOURCE features.csv:Brute_Temerite:HtmlContent>>>
+En situation de combat, le personnage peut entrer en état de témérité en action libre au début de son tour, avant d’avoir effectué quelconque action. Il ne doit pas porter d’armure lourde ni de bouclier lourd afin de pouvoir entrer en état de témérité. Les effets de cet état sont les suivants, et ils durent jusqu’au début de son prochain tour. - Il se voit conférer l’avantage à ses tests de Mêlée. - Bonus de 1d6 points de dégâts supplémentaires lorsqu’il réussit une attaque effectuée par un test de Mêlée. - Bonus de 2 points de mouvement. - Bonus de 1d6 à ses jets de sauvegarde. - Le test des attaques dirigées contre lui se voit conférer l’avantage.
+
+<<<SOURCE features.csv:Shurglock_TenacitePrimale:Name>>>
+Ténacité primale
+
+<<<SOURCE features.csv:Shurglock_TenacitePrimale:HtmlContent>>>
+Façonné par un environnement hostile où seuls les plus tenaces subsistent, le personnage peut acquérir à rabais les talents Furtivité et Survie. Également, il peut ajouter son tiers (minimum 1) : - À ses jets de sauvegarde contre les effets et pouvoirs le charmant ou le contraignant à agir d’une certaine manière. - À son Esquive. Le bonus est doublé contre les attaques d’opportunité. S’il porte une armure, il retire de ce bonus tout bonus de Défense conféré par son armure. Le bonus conféré par cette capacité ne peut descendre en-deçà de 0. Le bonus de Défense conféré par un bouclier n’influence pas cette capacité. - Aux points de dégâts infligés à une créature de taille supérieure à la sienne.
+
+<<<SOURCE features.csv:Archer_TirABoutPortant:Name>>>
+Tir à bout portant
+
+<<<SOURCE features.csv:Archer_TirABoutPortant:HtmlContent>>>
+Il peut effectuer l’activité Viser et tirer lorsqu’il utilise sa réaction afin d’effectuer une attaque d’opportunité. Lorsqu’il en fait ainsi, il ne peut utiliser qu’une seule action.
+
+<<<SOURCE features.csv:TireurDElite_TirFulgurant:Name>>>
+Tir fulgurant
+
+<<<SOURCE features.csv:TireurDElite_TirFulgurant:HtmlContent>>>
+Lorsque le personnage effectue un Tir précis, il bénéficie des capacités suivantes. - Les points de dégâts infligés ignorent la résistance de la cible. - Il peut dépenser 15 points d’Énergie avant de savoir si le test est réussi ou échoué afin de conférer l’avantage au test. - Il peut dépenser 15 points d’Énergie avant de savoir si l’attaque réussit ou échoue. Si la taille de la cible est inférieure ou égale à celle du personnage, alors la cible doit effectuer un jet de sauvegarde de Discipline ou de Résistance. La difficulté correspond au résultat du test d’Orientation effectué par le personnage. En cas d’échec, la cible est étourdie jusqu’au début de son prochain tour. - Il peut dépenser 15 points d’Énergie avant de savoir si l’attaque réussit ou échoue. Si la taille de la cible est inférieure ou égale à celle du personnage, alors la cible doit effectuer un jet de sauvegarde d’Acrobaties ou d’Athlétisme. La difficulté correspond au résultat du test d’Orientation effectué par le personnage. En cas d’échec, la cible est renversée au sol, ou repoussée de 1,5 mètres, au choix du personnage. - Il peut combiner les talents Attaque neutralisante et Attaque incapacitante avec le tir précis s’il a acquis ces talents.
+
+<<<SOURCE features.csv:Archer_TirPuissant:Name>>>
+Tir puissant
+
+<<<SOURCE features.csv:Archer_TirPuissant:HtmlContent>>>
+Lorsqu’il effectue l’activité Viser et tirer, il peut cibler deux créatures par une même attaque en dépensant 10 points d’Énergie. Ces deux créatures doivent être situées à 1,5 mètres l’une de l’autre, elles doivent se trouver dans la portée de l’arme, et une de ces créatures doit être placée derrière l’autre, de manière qu’elles se trouvent toutes deux dans la ligne de mire du personnage. Le même test d’attaque et le même jet de dégâts sont utilisés contre ces deux créatures.
+
+<<<SOURCE features.csv:GuerrierFauve_TotemAnimal:Name>>>
+Totem animal
+
+<<<SOURCE features.csv:GuerrierFauve_TotemAnimal:HtmlContent>>>
+Lorsque le personnage acquiert cette spécialisation, il sélectionne un animal spirituel parmi la liste suivante et acquiert les capacités spécifiques à cet animal. Il ne peut changer cet animal par la suite. Il doit fabriquer ou se procurer un objet totémique physique (une amulette ou un ornement similaire) qui incorpore fourrure ou plumes, griffes, dents ou os de l’animal totem. À son gré, il acquiert également des traits physiques mineurs qui rappellent son esprit totem. Par exemple, s’il a un ours comme totem spirituel, il peut être inhabituellement velu et à la peau épaisse ; s’il a opté pour un aigle, ses yeux peuvent devenir d’un jaune vif. Son animal totem peut être une créature apparentée à celles listées ici, mais plus appropriée à sa terre natale. Par exemple, il pourrait choisir un faucon ou un vautour plutôt qu’un aigle. - Aigle. Il peut voir jusqu’à 1,5 kilomètres sans difficulté, capable de distinguer même de fins détails comme s’il observait quelque chose situé à 30 mètres ou moins de sa position. Également, la pénombre n’afflige pas du désavantage ses tests de Perception. Lorsqu’il entre en Rage ancestrale , il acquiert les capacités suivantes. - Le test des attaques d’opportunité dirigées contre lui se voit affligé du désavantage. - Il se voit doter d’une vitesse de vol égale à sa vitesse de marche. Cette capacité ne fonctionne que par courtes poussées : il chute s’il termine son tour dans les airs et que rien ne le maintient en l’air. - Élan. Qu’il soit monté ou à pied, sa cadence est doublée, de même que celle d’au plus dix créatures qu’il désigne, tant qu’elles se trouvent à 18 mètres ou moins de sa position et qu’il n’est pas incapable. Lorsqu’il entre en Rage ancestrale , il acquiert les capacités suivantes. - Sa vitesse de marche augmente de 4,5 mètres (3 points de mouvement). - Pendant un déplacement, par une action, il peut traverser l’espace d’une créature d’au plus une catégorie de taille supérieure à la sienne. La cible doit réussir un jet de sauvegarde Athlétisme de [difficulté égale au test passif d’Athlétisme du personnage, ou être renversée et recevoir 1d12 + moitié de la Force points de dégâts contondants. - Loup. Il peut se déplacement furtivement sans réduire sa vitesse, et il peut être attentif à son environnement à la cadence hâtive sans subir de pénalité. Lorsqu’il entre en Rage ancestrale , il acquiert les capacités suivantes. - Les créatures alliées au personnage se voient conférer l’avantage au test de leurs attaques de mêlée dirigées contre une créature située à 1,5 mètres ou moins de la position de celui-ci et hostile envers celui-ci. - Une fois par tour, lorsqu’il réussit une attaque de mêlée contre une créature d’au plus une catégorie de taille supérieure à la sienne, il peut la bousculer en action libre. - Ours. Il est considéré d’une catégorie de taille supérieure pour le calcul de l’encombrement, et il se voit conférer l’avantage à ses tests d’Athlétisme effectués afin de pousser, tirer, soulever ou briser des objets. Lorsqu’il entre en Rage ancestrale , il acquiert les capacités suivantes. - Il est résistant envers tous les types de dégâts, à l’exception des dégâts psychiques. - Une aura de peur émane de lui dans un rayon de 1,5 mètres. Si une créature hostile envers lui située dans la zone tente d’attaquer une cible différente du personnage et ne disposant de cette capacité, alors son test se voit affligé du désavantage. Une créature est immunisée à cet effet si elle ne peut le voir ni l’entendre. - Tigre. Il peut acquérir à rabais le talent Expertise pour les compétences suivantes : Acrobaties, Athlétisme, Furtivité et Survie. - La distance de son saut en longueur augmente de 3 mètres, et la hauteur de son saut en hauteur augmente de 90 centimètres. - Une fois par tour, lorsqu’il se déplace d’au moins 6 mètres en ligne droite vers une cible d’au plus une catégorie de taille supérieure à la sienne et qu’il réussit une attaque de mêlée contre celle-ci, alors il peut effectuer une seconde attaque de mêlée contre celle-ci en action libre. Cette attaque n’est pas affligée de la pénalité d’attaques multiples.
+
+<<<SOURCE features.csv:Barde_ToucheATout:Name>>>
+Touche-à-tout
+
+<<<SOURCE features.csv:Barde_ToucheATout:HtmlContent>>>
+Lorsque le personnage effectue un test d’une compétence pour laquelle il n’est pas formé, il peut utiliser une des capacités suivantes. - Il ajoute un bonus à son test égal à son Intellect (minimum 1) et dépense un nombre égal de points d’Énergie. - Il utilise la moitié de son rang plutôt que seulement la moitié et dépense un nombre de points d’Énergie égal à la différence entre ces deux nombres.
+
+<<<SOURCE features.csv:Paladin_ToucherPurificateur:Name>>>
+Toucher purificateur
+
+<<<SOURCE features.csv:Paladin_ToucherPurificateur:HtmlContent>>>
+Par une action, le personnage dépense 15 points d’Énergie et touche une créature consentante afin de retirer un poison ou une maladie l’affectant. Également, il peut toucher une créature consentante par une action afin de mettre fin à un pouvoir l’affectant. Il dépense un nombre de points d’Énergie égal à 1 + niveau du pouvoir, le tout multiplié par 2. Il peut utiliser cette capacité un nombre de fois égal à sa Santé (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations. Les morts-vivants et constructions ne sont pas affectés par ces capacités.
+
+<<<SOURCE features.csv:Flibustier_Traitrise:Name>>>
+Traîtrise
+
+<<<SOURCE features.csv:Flibustier_Traitrise:HtmlContent>>>
+Lorsque le personnage attaque une créature dont la taille est de catégorie inférieure ou égale à la sienne, si au moins une créature hostile envers la cible se trouve à 1,5 mètres ou moins de celle-ci, et que aucune créature se trouvant à 1,5 mètres ou moins de celle-ci est son alliée, alors le test se voit conférer l’avantage. Également, lorsqu’une créature échoue une attaque de mêlée dirigée contre le personnage, il peut agir en représailles en réaction et effectuer une des actions suivantes. - Un pas prudent. - Un déplacement à la moitié de sa vitesse. Le test des attaques d’opportunité déclenchées par ce déplacement se voit affligé du désavantage. - Il dépense un point d’Espérance et force l’attaquant à rediriger l’attaque contre une autre créature qu’il peut voir. Cette capacité est gaspillée si l’attaquant est immunisé aux charmes.
+
+<<<SOURCE features.csv:Elfe_Transe:Name>>>
+Transe
+
+<<<SOURCE features.csv:Elfe_Transe:HtmlContent>>>
+Le personnage peut remplacer la nuit de sommeil conventionnelle de 8 heures par une transe d’une durée de seulement 4 heures. Compléter cette transe procure les mêmes effets que de compléter une nuit de sommeil. Pendant cette transe, le personnage est en état de conscience partielle, mélangeant rêves éveillés et lucidité détachée. Il demeure partiellement réceptif à son environnement et peut effectuer avec désavantage des tests passifs.
+
+<<<SOURCE features.csv:Nemedien_Transe:Name>>>
+Transe
+
+<<<SOURCE features.csv:Nemedien_Transe:HtmlContent>>>
+Le personnage peut remplacer la nuit de sommeil conventionnelle de 8 heures par une transe d’une durée de seulement 4 heures. Compléter cette transe procure les mêmes effets que de compléter une nuit de sommeil. Pendant cette transe, le personnage est en état de conscience partielle, mélangeant rêves éveillés et lucidité détachée. Il demeure partiellement réceptif à son environnement et peut effectuer avec désavantage des tests passifs.
+
+<<<SOURCE features.csv:MaitreElementaire_UnionElementaire:Name>>>
+Union élémentaire
+
+<<<SOURCE features.csv:MaitreElementaire_UnionElementaire:HtmlContent>>>
+Le personnage peut acquérir le talent Fermeté élémentaire pour l’élément de sa spécialité élémentaire au coût de 2 points de talent seulement. Il peut également acquérir à rabais un talent en fonction de sa spécialité élémentaire. - Air : Mythomane - Eau : Conjecture - Feu : Poigne de fer - Terre : Robustesse extraordinaire
+
+<<<SOURCE features.csv:DemiElfe_Versatilite:Name>>>
+Versatilité
+
+<<<SOURCE features.csv:DemiElfe_Versatilite:HtmlContent>>>
+Le personnage peut acquérir à rabais deux talents le formant pour une compétence.
+
+<<<SOURCE features.csv:DemiOrque_Versatilite:Name>>>
+Versatilité
+
+<<<SOURCE features.csv:DemiOrque_Versatilite:HtmlContent>>>
+Le personnage peut acquérir à rabais deux talents le formant pour une compétence.
+
+<<<SOURCE features.csv:Humain_Versatilite:Name>>>
+Versatilité
+
+<<<SOURCE features.csv:Humain_Versatilite:HtmlContent>>>
+Le personnage peut acquérir à rabais deux talents le formant pour une compétence.
+
+<<<SOURCE features.csv:SousContrainte_VieEnCoulisses:Name>>>
+Vie en coulisses
+
+<<<SOURCE features.csv:SousContrainte_VieEnCoulisses:HtmlContent>>>
+Ayant grandi sous une supervision constante, le personnage a développé l’art de s’effacer lorsqu’il doit préserver sa tranquillité ou ses secrets face à l’autorité. Il se voit conférer un bonus égal à son tiers (minimum 1) à ses tests de Furtivité effectués afin de se soustraire d’une figure d’autorité. Il peut également ajouter ce bonus à ses tests de Tromperie effectués afin de persuader qu’il est innocent alors que c’est faux, sans toutefois rejeter le blâme sur quelqu’un d’autre.
+
+<<<SOURCE features.csv:Dhampir_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Dhampir_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Elfe_Lunaire_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Elfe_Lunaire_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Elfe_Sombre_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Elfe_Sombre_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 36 mètres.
+
+<<<SOURCE features.csv:Gardien_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Gardien_VisionNocturne:HtmlContent>>>
+Il acquiert une vision nocturne à une distance de 18 mètres. S’il possède déjà une vision nocturne, alors la distance de celle-ci est doublée.
+
+<<<SOURCE features.csv:Gnome_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Gnome_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Gobelin_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Gobelin_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Nain_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Nain_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Spriggan_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Spriggan_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Nakkarit_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Nakkarit_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Kobold_VisionNocturne:Name>>>
+Vision nocturne
+
+<<<SOURCE features.csv:Kobold_VisionNocturne:HtmlContent>>>
+Le personnage acquiert une vision dans le noir à une distance de 18 mètres.
+
+<<<SOURCE features.csv:Ethermancien_VoieDesQuatreElements:Name>>>
+Voie des quatre éléments
+
+<<<SOURCE features.csv:Ethermancien_VoieDesQuatreElements:HtmlContent>>>
+Le personnage peut dépenser des points d’essence élémentaire afin de produire une des capacités suivantes. - Contrôle des éléments (1). Par une action, le personnage contrôle brièvement les forces élémentaires situées à 9 mètres ou moins de sa position, provoquant un des effets suivants. - Allumer ou éteindre instantanément une chandelle, une torche ou un petit feu de camp. - Créer un effet sensoriel inoffensif et instantané lié à l’air, à la terre, au feu ou à l’eau, tel qu’une pluie d’étincelles, une bouffée de vent, une vaporisation de brume légère ou un doux grondement de pierre. - Faire prendre à de la terre, du feu, de l’eau ou de la brume pouvant tenir dans un cube de 30 centimètres d’arête une forme grossière qu’il désigne, pendant 1 minute. - Refroidir ou réchauffer jusqu’à 500 grammes de matière non vivante pendant jusqu’à 1 heure. - Destrier des vents (4). Le personnage canalise le pouvoir Liberté au niveau 3 en se ciblant lui-même. - Étreinte de l’aquilon (3). Le personnage canalise le pouvoir Contrainte au niveau 3. - Fouet de l’onde (2). Par une action, le personnage crée un fouet d’eau afin de déséquilibrer une créature qu’il peut voir et située à 9 mètres ou moins de sa position. Il effectue un test d’Occultisme, et la cible doit effectuer un jet de sauvegarde d’Acrobaties de difficulté égale au résultat du test. En cas d’échec, la cible reçoit 2d10 + Puissance points de dégâts contondants, et est renversée ou déplacée d’au plus 7,5 mètres en direction du personnage, au choix de celui-ci. En cas de réussite, la cible ne reçoit que la moitié des points de dégâts, et elle n’est pas déplacée ni renversée. Pour chaque point supplémentaire dépensé, la cible reçoit 1d10 points de dégâts supplémentaires. - Rafale (2). Le personnage effectue une attaque à mains nues en direction d’une créature située à 9 mètres ou moins de sa position. La cible doit effectuer un jet de sauvegarde d’Athlétisme de difficulté égale au résultat du test. En cas d’échec, la cible reçoit 2d10 + Puissance points de dégâts contondants, et est renversée ou repoussée de 6 mètres. En cas de réussite, la cible ne reçoit que la moitié des points de dégâts, et elle n’est pas déplacée ni renversée. Pour chaque point supplémentaire dépensé, la cible reçoit 1d10 points de dégâts supplémentaires. - Sculpture de glace (1). Par une action, le personnage désigne une zone de glace ou d’eau d’au plus 9 mètres de côté, située à 36 mètres ou moins de sa position. Il peut transformer l’eau de la zone en glace et inversement, et remodeler la glace de la zone comme il l’entend. Il peut élever ou abaisser l’élévation de la glace, créer ou combler une tranchée, ériger ou aplanir un mur, ou former un pilier. L’ampleur de ces changements ne peut dépasser la moitié de la plus grande dimension de la zone. Par exemple, s’il affecte un carré de 9 mètres de côté, il peut créer un pilier d’au plus 4,5 mètres de haut, élever ou abaisser l’élévation du carré d’au plus 4,5 mètres, creuser une tranchée d’au plus 4,5 mètres de profondeur, et ainsi de suite. Il ne peut pas façonner la glace de manière à piéger ou blesser une créature dans la zone. - Serpent de feu (1). Le personnage effectue une attaque à mains nues en direction d’une créature située à 3 mètres ou moins de sa position. Des vrilles de flammes s’étendent en direction de la cible et les dégâts de l’attaque sont convertis en dégâts de feu. Il peut dépenser un point supplémentaire afin d’infliger 1d12 points de dégâts supplémentaires.
+
+<<<SOURCE features.csv:FirBolg_VoileEvanescent:Name>>>
+Voile évanescent
+
+<<<SOURCE features.csv:FirBolg_VoileEvanescent:HtmlContent>>>
+Le personnage peut acquérir à rabais les talents Illusions mineures et Paréidolie. Également, lorsqu’il canalise le niveau 2 du pouvoir Hallucination, il peut réduire sa taille d’un mètre et étrécir sa carrure afin de mieux se fondre auprès des Humains et autres humanoïdes. Enfin, il est dissimulé de la magie divinatoire et des capacités surnaturelles de scrutation et de localisation.
+
+<<<SOURCE features.csv:Gardien_VoileNaturel:Name>>>
+Voile naturel
+
+<<<SOURCE features.csv:Gardien_VoileNaturel:HtmlContent>>>
+Une fois par tour, par une action et en dépensant 15 points d’Énergie, il peut se fondre dans son environnement. Sa personne, son équipement et les objets qu’il tient deviennent invisibles jusqu’au début de son prochain tour. Il peut utiliser cette capacité un nombre de fois égal à ses Sens (minimum 1) et doit compléter une nuit de sommeil afin de récupérer ces utilisations.
+
+<<<SOURCE features.csv:TireurDElite_VoleeDeFleches:Name>>>
+Volée de flèches
+
+<<<SOURCE features.csv:TireurDElite_VoleeDeFleches:HtmlContent>>>
+Une fois par tour, en effectuant l’activité Viser et tirer par une action et en dépensant 15 points d’Énergie, le personnage peut tirer une volée de flèches envers plusieurs créatures qu’il peut voir se trouvant à 4,5 mètres ou moins d’un point situé dans la portée de son arme. Il réutilise le même test d’attaque et le même jet de dégâts pour toutes les cibles. S’il n’a pas acquis le talent Frénésie, alors son test d’attaque est affligé d’une pénalité égale au nombre de cibles. La Volée de flèches ne peut être combiné avec le Tir précis, ni avec la Flèche magique ou le Tir fulgurant .
+
+<<<SOURCE features.csv:Inquisiteur_ZeleDivin:Name>>>
+Zèle divin
+
+<<<SOURCE features.csv:Inquisiteur_ZeleDivin:HtmlContent>>>
+Une aura de conquête émane du personnage dans un rayon de 3 mètres lorsqu’il est conscient. Le personnage et toute créature amicale envers lui se trouvant dans l’aura se voient conférer un bonus égal à sa Santé (minimum 1) à leurs tests d’Initiative. Également, si une créature apeurée par le personnage se trouve dans l’aura, sa vitesse est réduite à 0 tant qu’elle reste dans la zone, et elle reçoit 1d12 points de dégâts lorsqu’elle débute son tour dans la zone. Le type des dégâts varie en fonction de son domaine divin.

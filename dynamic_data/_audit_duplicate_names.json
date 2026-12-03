@@ -1,0 +1,1277 @@
+{
+  "total_entities": 1599,
+  "unique_names": 1494,
+  "duplicate_names": 80,
+  "duplicates": {
+    "Vision nocturne": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Dhampir_VisionNocturne",
+        "id": "Dhampir_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elfe_Lunaire_VisionNocturne",
+        "id": "Elfe_Lunaire_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elfe_Sombre_VisionNocturne",
+        "id": "Elfe_Sombre_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Gardien_VisionNocturne",
+        "id": "Gardien_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Gnome_VisionNocturne",
+        "id": "Gnome_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Gobelin_VisionNocturne",
+        "id": "Gobelin_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Kobold_VisionNocturne",
+        "id": "Kobold_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nain_VisionNocturne",
+        "id": "Nain_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nakkarit_VisionNocturne",
+        "id": "Nakkarit_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Spriggan_VisionNocturne",
+        "id": "Spriggan_VisionNocturne",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Apprentissage accéléré": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=DemiElfe_ApprentissageAccelere",
+        "id": "DemiElfe_ApprentissageAccelere",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=DemiOrque_ApprentissageAccelere",
+        "id": "DemiOrque_ApprentissageAccelere",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Humain_ApprentissageAccelere",
+        "id": "Humain_ApprentissageAccelere",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=SangDragon_ApprentissageAccelere",
+        "id": "SangDragon_ApprentissageAccelere",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Attaque élémentaire": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Augure_AttaqueElementaire",
+        "id": "Augure_AttaqueElementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Catalyste_AttaqueElementaire",
+        "id": "Catalyste_AttaqueElementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elemancien_AttaqueElementaire",
+        "id": "Elemancien_AttaqueElementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Haruspice_AttaqueElementaire",
+        "id": "Haruspice_AttaqueElementaire",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Fée": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=FirBolg_Fee",
+        "id": "FirBolg_Fee",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nemedien_Fee",
+        "id": "Nemedien_Fee",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Satyre_Fee",
+        "id": "Satyre_Fee",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Spriggan_Fee",
+        "id": "Spriggan_Fee",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Sensibilité solaire": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Dhampir_SensibiliteSolaire",
+        "id": "Dhampir_SensibiliteSolaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elfe_Sombre_SensibiliteSolaire",
+        "id": "Elfe_Sombre_SensibiliteSolaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Kobold_SensibiliteSolaire",
+        "id": "Kobold_SensibiliteSolaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nakkarit_SensibiliteSolaire",
+        "id": "Nakkarit_SensibiliteSolaire",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Élémentaire": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Gnome_Elementaire",
+        "id": "Gnome_Elementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Ondin_Elementaire",
+        "id": "Ondin_Elementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Salamandre_Elementaire",
+        "id": "Salamandre_Elementaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Sylphe_Elementaire",
+        "id": "Sylphe_Elementaire",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Défense": [
+      {
+        "type": "Activité",
+        "ref": "assets/data/activities.json:/regles/combat/activites/defense",
+        "id": "/regles/combat/activites/defense",
+        "source": "assets/data/activities.json"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/combat/attaque/defense.vue (title → /regles/combat/attaque/defense)",
+        "id": "/regles/combat/attaque/defense",
+        "source": "pages/regles/combat/attaque/defense.vue"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/equipement/defense.vue (title → /regles/equipement/defense)",
+        "id": "/regles/equipement/defense",
+        "source": "pages/regles/equipement/defense.vue"
+      }
+    ],
+    "Flamme éternelle": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=LueurLunaire_ContinualFlame",
+        "id": "LueurLunaire_ContinualFlame",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Lumiere_ContinualFlame",
+        "id": "Lumiere_ContinualFlame",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Luminescence_ContinualFlame",
+        "id": "Luminescence_ContinualFlame",
+        "source": "dynamic_data/spell_effects.csv"
+      }
+    ],
+    "Forte carrure": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=FirBolg_ForteCarrure",
+        "id": "FirBolg_ForteCarrure",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Ogrillon_ForteCarrure",
+        "id": "Ogrillon_ForteCarrure",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Orque_ForteCarrure",
+        "id": "Orque_ForteCarrure",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Réparation": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=ArtsDruidiques_Mending",
+        "id": "ArtsDruidiques_Mending",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Prestidigitation_Mending",
+        "id": "Prestidigitation_Mending",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Thaumaturgie_Mending",
+        "id": "Thaumaturgie_Mending",
+        "source": "dynamic_data/spell_effects.csv"
+      }
+    ],
+    "Résistance": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=resistance",
+        "id": "resistance",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/equipement/resistance.vue (title → /regles/equipement/resistance)",
+        "id": "/regles/equipement/resistance",
+        "source": "pages/regles/equipement/resistance.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=resistance",
+        "id": "resistance",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Versatilité": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=DemiElfe_Versatilite",
+        "id": "DemiElfe_Versatilite",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=DemiOrque_Versatilite",
+        "id": "DemiOrque_Versatilite",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Humain_Versatilite",
+        "id": "Humain_Versatilite",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Élémentarisme": [
+      {
+        "type": "Doctrine",
+        "ref": "dynamic_data/doctrines.csv:Key=Elementariste_Elementarisme",
+        "id": "Elementariste_Elementarisme",
+        "source": "dynamic_data/doctrines.csv"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/elementarisme/index.vue (title → /regles/elementarisme)",
+        "id": "/regles/elementarisme",
+        "source": "pages/regles/elementarisme/index.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=elementarisme",
+        "id": "elementarisme",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Acrobaties": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=acrobaties",
+        "id": "acrobaties",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=acrobaties",
+        "id": "acrobaties",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Alchimie": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/magie/alchimie.vue (title → /regles/magie/alchimie)",
+        "id": "/regles/magie/alchimie",
+        "source": "pages/regles/magie/alchimie.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=alchimie",
+        "id": "alchimie",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Ami des bêtes": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=FirBolg_AmiDesBetes",
+        "id": "FirBolg_AmiDesBetes",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Ogrillon_AmiDesBetes",
+        "id": "Ogrillon_AmiDesBetes",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Archer": [
+      {
+        "type": "Signe (pentacle)",
+        "ref": "assets/data/pentacle.json:sign=Archer",
+        "id": "Archer",
+        "source": "assets/data/pentacle.json"
+      },
+      {
+        "type": "Spécialisation",
+        "ref": "dynamic_data/specializations.csv:Slug=archer",
+        "id": "archer",
+        "source": "dynamic_data/specializations.csv"
+      }
+    ],
+    "Armes improvisées": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/equipement/armes/improvisees.vue (title → /regles/equipement/armes/improvisees)",
+        "id": "/regles/equipement/armes/improvisees",
+        "source": "pages/regles/equipement/armes/improvisees.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=armes-improvisees",
+        "id": "armes-improvisees",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Artisanat": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=artisanat",
+        "id": "artisanat",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=artisanat",
+        "id": "artisanat",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Astromancie": [
+      {
+        "type": "Doctrine",
+        "ref": "dynamic_data/doctrines.csv:Key=Astromancien_Astromancie",
+        "id": "Astromancien_Astromancie",
+        "source": "dynamic_data/doctrines.csv"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/astromancie/index.vue (title → /regles/astromancie)",
+        "id": "/regles/astromancie",
+        "source": "pages/regles/astromancie/index.vue"
+      }
+    ],
+    "Athlétisme": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=athletisme",
+        "id": "athletisme",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=athletisme",
+        "id": "athletisme",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Attaque": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/equipement/armes/attaque.vue (title → /regles/equipement/armes/attaque)",
+        "id": "/regles/equipement/armes/attaque",
+        "source": "pages/regles/equipement/armes/attaque.vue"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/magie/effets/attaque.vue (title → /regles/magie/effets/attaque)",
+        "id": "/regles/magie/effets/attaque",
+        "source": "pages/regles/magie/effets/attaque.vue"
+      }
+    ],
+    "Attaques multiples": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/combat/attaque/multiples.vue (title → /regles/combat/attaque/multiples)",
+        "id": "/regles/combat/attaque/multiples",
+        "source": "pages/regles/combat/attaque/multiples.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=attaques-multiples",
+        "id": "attaques-multiples",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Barde": [
+      {
+        "type": "Accessoire de monture",
+        "ref": "assets/data/items/mount_accessories.json:barde",
+        "id": "barde",
+        "source": "assets/data/items/mount_accessories.json"
+      },
+      {
+        "type": "Spécialisation",
+        "ref": "dynamic_data/specializations.csv:Slug=barde",
+        "id": "barde",
+        "source": "dynamic_data/specializations.csv"
+      }
+    ],
+    "Charge": [
+      {
+        "type": "Statistique",
+        "ref": "dynamic_data/statistics.csv:Slug=charge",
+        "id": "charge",
+        "source": "dynamic_data/statistics.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=charge",
+        "id": "charge",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Chariot": [
+      {
+        "type": "Signe (pentacle)",
+        "ref": "assets/data/pentacle.json:sign=Chariot",
+        "id": "Chariot",
+        "source": "assets/data/pentacle.json"
+      },
+      {
+        "type": "Véhicule terrestre",
+        "ref": "assets/data/items/vehicles_land.json:chariot",
+        "id": "chariot",
+        "source": "assets/data/items/vehicles_land.json"
+      }
+    ],
+    "Connaissance": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=connaissance",
+        "id": "connaissance",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=connaissance",
+        "id": "connaissance",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Diplomatie": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=diplomatie",
+        "id": "diplomatie",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=diplomatie",
+        "id": "diplomatie",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Discipline": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=discipline",
+        "id": "discipline",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=discipline",
+        "id": "discipline",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Entraînement militaire": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Hobgobelin_EntrainementMilitaire",
+        "id": "Hobgobelin_EntrainementMilitaire",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Doctrine",
+        "ref": "dynamic_data/doctrines.csv:Key=Soldat_EntrainementMilitaire",
+        "id": "Soldat_EntrainementMilitaire",
+        "source": "dynamic_data/doctrines.csv"
+      }
+    ],
+    "Esprit éveillé": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elfe_EspritEveille",
+        "id": "Elfe_EspritEveille",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nemedien_EspritEveille",
+        "id": "Nemedien_EspritEveille",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Esquive": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/combat/attaque/esquive.vue (title → /regles/combat/attaque/esquive)",
+        "id": "/regles/combat/attaque/esquive",
+        "source": "pages/regles/combat/attaque/esquive.vue"
+      },
+      {
+        "type": "Statistique",
+        "ref": "dynamic_data/statistics.csv:Slug=esquive",
+        "id": "esquive",
+        "source": "dynamic_data/statistics.csv"
+      }
+    ],
+    "Exaltation": [
+      {
+        "type": "Doctrine",
+        "ref": "dynamic_data/doctrines.csv:Key=Barde_Exaltation",
+        "id": "Barde_Exaltation",
+        "source": "dynamic_data/doctrines.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=exaltation",
+        "id": "exaltation",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Expertise": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Exaltation_SkillEmpowerment",
+        "id": "Exaltation_SkillEmpowerment",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=expertise",
+        "id": "expertise",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Exploits": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Brigand_Exploits",
+        "id": "Brigand_Exploits",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Flibustier_Exploits",
+        "id": "Flibustier_Exploits",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Fascination": [
+      {
+        "type": "Doctrine",
+        "ref": "dynamic_data/doctrines.csv:Key=Troubadour_Fascination",
+        "id": "Troubadour_Fascination",
+        "source": "dynamic_data/doctrines.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=fascination",
+        "id": "fascination",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Feu": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/domaines/animisme/feu.vue (title → /regles/domaines/animisme/feu)",
+        "id": "/regles/domaines/animisme/feu",
+        "source": "pages/regles/domaines/animisme/feu.vue"
+      },
+      {
+        "type": "Élément (pentacle)",
+        "ref": "assets/data/pentacle.json:element=Feu",
+        "id": "Feu",
+        "source": "assets/data/pentacle.json"
+      }
+    ],
+    "Focus": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=AffiniteMinerale_StoneskinF",
+        "id": "AffiniteMinerale_StoneskinF",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=focus",
+        "id": "focus",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Fourrure épaisse": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Harseme_FourrureEpaisse",
+        "id": "Harseme_FourrureEpaisse",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Skame_FourrureEpaisse",
+        "id": "Skame_FourrureEpaisse",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Furtivité": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=furtivite",
+        "id": "furtivite",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=furtivite",
+        "id": "furtivite",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Harsème": [
+      {
+        "type": "Langue",
+        "ref": "dynamic_data/languages.csv:Slug=harseme",
+        "id": "harseme",
+        "source": "dynamic_data/languages.csv"
+      },
+      {
+        "type": "Lignage",
+        "ref": "dynamic_data/lineages.csv:Slug=harseme",
+        "id": "harseme",
+        "source": "dynamic_data/lineages.csv"
+      }
+    ],
+    "Herboristerie": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/herboristerie/index.vue (title → /regles/herboristerie)",
+        "id": "/regles/herboristerie",
+        "source": "pages/regles/herboristerie/index.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=herboristerie",
+        "id": "herboristerie",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Héritage orque": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=DemiOrque_HeritageOrque",
+        "id": "DemiOrque_HeritageOrque",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Ogrillon_HeritageOrque",
+        "id": "Ogrillon_HeritageOrque",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Infusions magiques": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/annexes/infusions-magiques.vue (title → /regles/annexes/infusions-magiques)",
+        "id": "/regles/annexes/infusions-magiques",
+        "source": "pages/regles/annexes/infusions-magiques.vue"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=infusions-magiques",
+        "id": "infusions-magiques",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Initiative": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/combat/deroulement/initiative.vue (title → /regles/combat/deroulement/initiative)",
+        "id": "/regles/combat/deroulement/initiative",
+        "source": "pages/regles/combat/deroulement/initiative.vue"
+      },
+      {
+        "type": "Statistique",
+        "ref": "dynamic_data/statistics.csv:Slug=initiative",
+        "id": "initiative",
+        "source": "dynamic_data/statistics.csv"
+      }
+    ],
+    "Intuition": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=intuition",
+        "id": "intuition",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=intuition",
+        "id": "intuition",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Investigation": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=investigation",
+        "id": "investigation",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=investigation",
+        "id": "investigation",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Invocations mystérieuses": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Conjurateur_InvocationsMysterieuses",
+        "id": "Conjurateur_InvocationsMysterieuses",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/annexes/invocations-mysterieuses.vue (title → /regles/annexes/invocations-mysterieuses)",
+        "id": "/regles/annexes/invocations-mysterieuses",
+        "source": "pages/regles/annexes/invocations-mysterieuses.vue"
+      }
+    ],
+    "Linguistique": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=linguistique",
+        "id": "linguistique",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=linguistique",
+        "id": "linguistique",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Lumière": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/domaines/divins/lumiere.vue (title → /regles/domaines/divins/lumiere)",
+        "id": "/regles/domaines/divins/lumiere",
+        "source": "pages/regles/domaines/divins/lumiere.vue"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=lumiere",
+        "id": "lumiere",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Lyre": [
+      {
+        "type": "Outil",
+        "ref": "assets/data/items/tools.json:lyre",
+        "id": "lyre",
+        "source": "assets/data/items/tools.json"
+      },
+      {
+        "type": "Signe (pentacle)",
+        "ref": "assets/data/pentacle.json:sign=Lyre",
+        "id": "Lyre",
+        "source": "assets/data/pentacle.json"
+      }
+    ],
+    "Masse": [
+      {
+        "type": "Arme",
+        "ref": "assets/data/items/weapons.json:masse",
+        "id": "masse",
+        "source": "assets/data/items/weapons.json"
+      },
+      {
+        "type": "Objet général",
+        "ref": "assets/data/items/general.json:masse",
+        "id": "masse",
+        "source": "assets/data/items/general.json"
+      }
+    ],
+    "Matérialisation": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Ensorceleur_Materialisation",
+        "id": "Ensorceleur_Materialisation",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=materialisation",
+        "id": "materialisation",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Morsure": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Harseme_Morsure",
+        "id": "Harseme_Morsure",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Skame_Morsure",
+        "id": "Skame_Morsure",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Mort": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/combat/conditions/mort.vue (title → /regles/combat/conditions/mort)",
+        "id": "/regles/combat/conditions/mort",
+        "source": "pages/regles/combat/conditions/mort.vue"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/domaines/divins/mort.vue (title → /regles/domaines/divins/mort)",
+        "id": "/regles/domaines/divins/mort",
+        "source": "pages/regles/domaines/divins/mort.vue"
+      }
+    ],
+    "Médecine": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=medecine",
+        "id": "medecine",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=medecine",
+        "id": "medecine",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Mêlée": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=melee",
+        "id": "melee",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=melee",
+        "id": "melee",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Niveau": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/magie/pouvoirs/niveau.vue (title → /regles/magie/pouvoirs/niveau)",
+        "id": "/regles/magie/pouvoirs/niveau",
+        "source": "pages/regles/magie/pouvoirs/niveau.vue"
+      },
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/personnages/progression/niveau.vue (title → /regles/personnages/progression/niveau)",
+        "id": "/regles/personnages/progression/niveau",
+        "source": "pages/regles/personnages/progression/niveau.vue"
+      }
+    ],
+    "Négociateur": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Marchand_Negociateur",
+        "id": "Marchand_Negociateur",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Sarne_Negociateur",
+        "id": "Sarne_Negociateur",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Objet": [
+      {
+        "type": "Activité",
+        "ref": "assets/data/activities.json:/regles/combat/activites/objet",
+        "id": "/regles/combat/activites/objet",
+        "source": "assets/data/activities.json"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Localisation_LocateObject",
+        "id": "Localisation_LocateObject",
+        "source": "dynamic_data/spell_effects.csv"
+      }
+    ],
+    "Occultisme": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=occultisme",
+        "id": "occultisme",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=occultisme",
+        "id": "occultisme",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Orientation": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=orientation",
+        "id": "orientation",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=orientation",
+        "id": "orientation",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Orrinique": [
+      {
+        "type": "Langue",
+        "ref": "dynamic_data/languages.csv:Slug=orrinique",
+        "id": "orrinique",
+        "source": "dynamic_data/languages.csv"
+      },
+      {
+        "type": "Script",
+        "ref": "dynamic_data/scripts.csv:Slug=orrinique",
+        "id": "orrinique",
+        "source": "dynamic_data/scripts.csv"
+      }
+    ],
+    "Perception": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=perception",
+        "id": "perception",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=perception",
+        "id": "perception",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Petit géant": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Gobelours_PetitGeant",
+        "id": "Gobelours_PetitGeant",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Goliath_PetitGeant",
+        "id": "Goliath_PetitGeant",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Poulpe": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Poulpe",
+        "id": "Poulpe",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=poulpe",
+        "id": "poulpe",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Pouvoir divin": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Champion_PouvoirDivin",
+        "id": "Champion_PouvoirDivin",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Clerc_PouvoirDivin",
+        "id": "Clerc_PouvoirDivin",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Protection": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Carapace_Resistance",
+        "id": "Carapace_Resistance",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=protection",
+        "id": "protection",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Représentation": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=representation",
+        "id": "representation",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=representation",
+        "id": "representation",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Roublardise": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=roublardise",
+        "id": "roublardise",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=roublardise",
+        "id": "roublardise",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Sang-froid": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=MaitreDArmes_SangFroid",
+        "id": "MaitreDArmes_SangFroid",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nakkarit_SangFroid",
+        "id": "Nakkarit_SangFroid",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Serment sacré": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Inquisiteur_SermentSacre",
+        "id": "Inquisiteur_SermentSacre",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Paladin_SermentSacre",
+        "id": "Paladin_SermentSacre",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Serviteur": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=MainMagique_UnseenServant",
+        "id": "MainMagique_UnseenServant",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=serviteur",
+        "id": "serviteur",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Skame": [
+      {
+        "type": "Langue",
+        "ref": "dynamic_data/languages.csv:Slug=skame",
+        "id": "skame",
+        "source": "dynamic_data/languages.csv"
+      },
+      {
+        "type": "Lignage",
+        "ref": "dynamic_data/lineages.csv:Slug=skame",
+        "id": "skame",
+        "source": "dynamic_data/lineages.csv"
+      }
+    ],
+    "Suggestion": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=SeductionCollective_MassSuggestion1",
+        "id": "SeductionCollective_MassSuggestion1",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=Seduction_Suggestion",
+        "id": "Seduction_Suggestion",
+        "source": "dynamic_data/spell_effects.csv"
+      }
+    ],
+    "Survie": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=survie",
+        "id": "survie",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=survie",
+        "id": "survie",
+        "source": "dynamic_data/talents.csv"
+      }
+    ],
+    "Séduction": [
+      {
+        "type": "Effet de pouvoir",
+        "ref": "dynamic_data/spell_effects.csv:Key=SeductionCollective_FastFriends",
+        "id": "SeductionCollective_FastFriends",
+        "source": "dynamic_data/spell_effects.csv"
+      },
+      {
+        "type": "Pouvoir",
+        "ref": "dynamic_data/spells.csv:Slug=seduction",
+        "id": "seduction",
+        "source": "dynamic_data/spells.csv"
+      }
+    ],
+    "Terre": [
+      {
+        "type": "Page statique",
+        "ref": "pages/regles/domaines/animisme/terre.vue (title → /regles/domaines/animisme/terre)",
+        "id": "/regles/domaines/animisme/terre",
+        "source": "pages/regles/domaines/animisme/terre.vue"
+      },
+      {
+        "type": "Élément (pentacle)",
+        "ref": "assets/data/pentacle.json:element=Terre",
+        "id": "Terre",
+        "source": "assets/data/pentacle.json"
+      }
+    ],
+    "Transe": [
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Elfe_Transe",
+        "id": "Elfe_Transe",
+        "source": "dynamic_data/features.csv"
+      },
+      {
+        "type": "Aptitude",
+        "ref": "dynamic_data/features.csv:Key=Nemedien_Transe",
+        "id": "Nemedien_Transe",
+        "source": "dynamic_data/features.csv"
+      }
+    ],
+    "Tromperie": [
+      {
+        "type": "Compétence",
+        "ref": "dynamic_data/skills.csv:Slug=tromperie",
+        "id": "tromperie",
+        "source": "dynamic_data/skills.csv"
+      },
+      {
+        "type": "Talent",
+        "ref": "dynamic_data/talents.csv:Slug=tromperie",
+        "id": "tromperie",
+        "source": "dynamic_data/talents.csv"
+      }
+    ]
+  }
+}

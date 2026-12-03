@@ -1,0 +1,119 @@
+<<<SOURCE educations.csv:apprenti-a-l-etranger:Name>>>
+Apprenti à l’étranger
+
+<<<SOURCE educations.csv:apprenti-a-l-etranger:MetaDescription>>>
+Découvrez l’éducation Apprenti à l’étranger, formant à la linguistique et favorisant l’ouverture culturelle ainsi qu’un réseau de contacts internationaux.
+
+<<<SOURCE educations.csv:apprenti-a-l-etranger:Summary>>>
+Éducation axée sur la linguistique et l’ouverture culturelle mondiale.
+
+<<<SOURCE educations.csv:apprenti-a-l-etranger:HtmlContent>>>
+L’éducation du personnage a été effectuée à l’étranger, dans une région différente de sa terre natale. Il y a appris une nouvelle langue ainsi que l’importance de s’ouvrir aux autres cultures différentes de la sienne.
+
+<<<SOURCE educations.csv:apprenti-d-un-maitre:Name>>>
+Apprenti d’un maître
+
+<<<SOURCE educations.csv:apprenti-d-un-maitre:MetaDescription>>>
+Découvrez l’éducation Apprenti d’un maître, symbole d’un apprentissage rigoureux et d’une maîtrise transmise par un mentor.
+
+<<<SOURCE educations.csv:apprenti-d-un-maitre:Summary>>>
+Formé par un maître, il maîtrise parfaitement un art précis.
+
+<<<SOURCE educations.csv:apprenti-d-un-maitre:HtmlContent>>>
+Le personnage a tout appris d’un maître partageant un art ou une profession avec lui. Ce maître lui a enseigné les subtilités qui permettront au personnage d’être éventuellement reconnu comme un maître lui aussi. Cet apprentissage a été effectué dans l’ordre et la discipline, sous la direction du maître.
+
+<<<SOURCE educations.csv:champs-de-bataille:Name>>>
+Champs de bataille
+
+<<<SOURCE educations.csv:champs-de-bataille:MetaDescription>>>
+Découvrez une éducation marquée par la guerre. Endurci par la survie, le personnage développe une résistance exceptionnelle et une détermination sans faille.
+
+<<<SOURCE educations.csv:champs-de-bataille:Summary>>>
+Éducation forgée par la guerre, résistance et volonté inébranlables.
+
+<<<SOURCE educations.csv:champs-de-bataille:HtmlContent>>>
+Le personnage est un enfant de la guerre, un fugitif d’un conflit ayant affecté les civils. Son enfance est maigre enmoments heureux et aisés, ce a fait de lui une personne endurcie dotée d’une personnalité pragmatique.
+
+<<<SOURCE educations.csv:classique:Name>>>
+Classique
+
+<<<SOURCE educations.csv:classique:MetaDescription>>>
+Découvrez une éducation traditionnelle d’élite, fondée sur le savoir, la rigueur et un réseau d’anciens contacts utiles dans les milieux cultivés.
+
+<<<SOURCE educations.csv:classique:Summary>>>
+Éducation érudite, savoir étendu et réseau d’influence académique.
+
+<<<SOURCE educations.csv:classique:HtmlContent>>>
+Peu peuvent se vanter d’avoir reçu une éducation traditionnelle comme celle du personnage. Il a suivi un parcours scolaire conforme et sans dérogation ayant mené à une instruction de haute qualité. Malgré son manque d’expériences personnelles, son grand savoir lui permet de se débrouiller même dans les situations les plus difficiles.
+
+<<<SOURCE educations.csv:dans-la-rue:Name>>>
+Dans la rue
+
+<<<SOURCE educations.csv:dans-la-rue:MetaDescription>>>
+Découvrez l’éducation Dans la rue , forgée par la faim et l’instinct. Souple et débrouillard, l’enfant des ruelles survit parmi les faubourgs et la misère.
+
+<<<SOURCE educations.csv:dans-la-rue:Summary>>>
+Enfant des ruelles, agile et rusé, il a appris à survivre sans règles.
+
+<<<SOURCE educations.csv:dans-la-rue:HtmlContent>>>
+Élevé dans la rue, le personnage est peut-être issu d’une famille de sans-abris. Il peut également avoir été élevé par d’autres clochards, n’ayant jamais connu ses parents. Recruté par un cirque ambulant ou esquivant les situations malencontreuses par ses prouesses physiques, ses mouvements sont prompts et souples.
+
+<<<SOURCE educations.csv:entreprise-familiale:Name>>>
+Entreprise familiale
+
+<<<SOURCE educations.csv:entreprise-familiale:MetaDescription>>>
+Découvrez l’éducation Entreprise familiale, où intuition, entraide et héritage forgent un personnage issu d’un milieu soudé et travailleur.
+
+<<<SOURCE educations.csv:entreprise-familiale:Summary>>>
+Élevé dans le travail familial, doté d’intuition et d’un réseau soudé.
+
+<<<SOURCE educations.csv:entreprise-familiale:HtmlContent>>>
+Depuis sa tendre enfance, le personnage participe à l’activité principale de sa famille. Peu instruit, il a cependant développé une bonne intuition lui permettant de mener à bien ses tâches. Par la division du travail et la coopération avec sa fratrie, il a appris à collaborer et à partager.
+
+<<<SOURCE educations.csv:judicieux:Name>>>
+Judicieux
+
+<<<SOURCE educations.csv:judicieux:MetaDescription>>>
+Découvrez l’éducation Judicieux, une formation qui forge un esprit calme, analytique et expert en décisions éclairées.
+
+<<<SOURCE educations.csv:judicieux:Summary>>>
+Esprit posé et analytique, prêt à guider par des décisions avisées.
+
+<<<SOURCE educations.csv:judicieux:HtmlContent>>>
+Peu importe le mode de vie dans lequel il a été élevé, le personnage prend des décisions sensées et éclairées au moment opportun. Il saisit les opportunités et on lui demande souvent conseil. Il sait mettre en exécution des plans complexes et trier les informations pertinentes.
+
+<<<SOURCE educations.csv:mentor-venerable:Name>>>
+Mentor vénérable
+
+<<<SOURCE educations.csv:mentor-venerable:MetaDescription>>>
+Découvrez l’éducation Mentor vénérable, symbole d’un apprentissage calme et réfléchi transmis par un sage observateur du monde.
+
+<<<SOURCE educations.csv:mentor-venerable:Summary>>>
+A grandi auprès d’un sage, cultivant la patience et la clairvoyance.
+
+<<<SOURCE educations.csv:mentor-venerable:HtmlContent>>>
+Le personnage a été confié à un vieux sage, par exemple ses grands-parents ou aux moines d’un sanctuaire. Il aura développé un tempérament serein pendant son enfance. Son mentor lui aura également enseigné à prendre le temps d’observer son environnement et à porter attention aux détails afin de poser des conclusions rationnelles.
+
+<<<SOURCE educations.csv:rebelle:Name>>>
+Rebelle
+
+<<<SOURCE educations.csv:rebelle:MetaDescription>>>
+Découvrez l’éducation Rebelle, centrée sur la ruse, l’esquive et l’art de brouiller les pistes pour échapper aux ennuis.
+
+<<<SOURCE educations.csv:rebelle:Summary>>>
+Esprit frondeur, expert en mensonge et en diversion subtile.
+
+<<<SOURCE educations.csv:rebelle:HtmlContent>>>
+Malgré les efforts de ses parents à tenter d’élever un enfant calme et discipliné, le personnage désirait voler de ses propres ailes et faire ses expériences. Il a pu se soustraire à la surveillance de ses parents en camouflant ses méfaits par le mensonge, dupant ses parents ou les adultes qui l’ont pris la main dans le sac.
+
+<<<SOURCE educations.csv:sous-contrainte:Name>>>
+Sous contrainte
+
+<<<SOURCE educations.csv:sous-contrainte:MetaDescription>>>
+Découvrez l’éducation Sous contrainte, forgée par la surveillance stricte et l’art d’agir en silence pour préserver sa tranquillité et ses secrets.
+
+<<<SOURCE educations.csv:sous-contrainte:Summary>>>
+Enfant surveillé devenu expert pour s’effacer et dissimuler ses actions.
+
+<<<SOURCE educations.csv:sous-contrainte:HtmlContent>>>
+Le personnage a vécu sous une supervision étroite au sein d’une famille stricte. Il s’est conformé aux demandes de ses parents et a coopéré lorsqu’il le jugeait nécessaire. Il a appris à dissimuler ses erreurs et fautes de parcours, et mène une double-vie dont ses parents n’en savent rien.

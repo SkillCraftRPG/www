@@ -1,0 +1,130 @@
+{
+  "summary": {
+    "syntaxe": 1,
+    "doublon": 4,
+    "terminologie": 10,
+    "orthographe": 1,
+    "accord": 1
+  },
+  "hits": [
+    {
+      "source": "dynamic_data/castes.csv:boheme:HtmlContent",
+      "category": "syntaxe",
+      "match": "dont laquelle",
+      "suggest": "de laquelle",
+      "context": "ains. Il est incapable de s’intégrer à la société dont laquelle il dépend afin de survivre, il est donc fréquemme"
+    },
+    {
+      "source": "dynamic_data/features.csv:Ensorceleur_Materialisation:HtmlContent",
+      "category": "doublon",
+      "match": "un un",
+      "suggest": "un",
+      "context": "pour escalader un mur, ou un pont pour traverser un un gouffre."
+    },
+    {
+      "source": "dynamic_data/features.csv:Illusionniste_PotentielHeroique:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "e musique. La cible se voit conférer un nombre de points de Vitalité temporaires égal au résultat du dé additionné à l’Intellect d"
+    },
+    {
+      "source": "dynamic_data/features.csv:Alchimiste_ReactifsAlchimiques:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "concocté, celle-ci se voit conférer un nombre de points de Vitalité temporaires égal à 3d6 additionnés à la moitié du Stratagème"
+    },
+    {
+      "source": "dynamic_data/specializations.csv:sorcier:HtmlContent",
+      "category": "orthographe",
+      "match": "ou choix",
+      "suggest": "au choix",
+      "context": "x dés lors d’une épreuve (résultats à conserver), ou choix du résultat ; hors attaques et sauvegardes. Par r"
+    },
+    {
+      "source": "dynamic_data/spell_effects.csv:AdaptationNaturelle_BarkskinDarkvisionEnhanceAbility:HtmlContent",
+      "category": "terminologie",
+      "match": "non joueurs",
+      "suggest": "non-joueur(s)",
+      "context": "de déterminer l’attitude initiale des personnages non joueurs."
+    },
+    {
+      "source": "dynamic_data/spell_effects.csv:AdaptationNaturelle_BarkskinDarkvisionEnhanceAbility:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "La cible se voit également conférer un nombre de points de Vitalité temporaires égal à la Puissance du personnage. - Férocité du"
+    },
+    {
+      "source": "dynamic_data/spell_effects.csv:AdaptationNaturelle_GuardianOfNature:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "s capacités suivantes. - Il acquiert un nombre de points de Vitalité temporaires égal à sa Puissance. - Avantage à ses tests de Di"
+    },
+    {
+      "source": "dynamic_data/spell_effects.csv:Necrogenese_NegativeEnergyFlood:HtmlContent",
+      "category": "accord",
+      "match": "points temporaire",
+      "suggest": "points temporaires",
+      "context": "ort-vivant, elle se voit conférer 8d8 + Puissance points temporaire de Vitalité. Sinon, la cible doit effectuer un je"
+    },
+    {
+      "source": "dynamic_data/talents.csv:astrologie:HtmlContent",
+      "category": "doublon",
+      "match": "de de",
+      "suggest": "de",
+      "context": "Grimoire Afin de bénéficier de de talent, le personnage doit posséder un grimoire d"
+    },
+    {
+      "source": "dynamic_data/talents.csv:astuce:HtmlContent",
+      "category": "doublon",
+      "match": "une l’",
+      "suggest": "article + l’…",
+      "context": "avantage. - Une fois par tour, lorsqu’il effectue une l’activité Objet ou une activité requérant un test d"
+    },
+    {
+      "source": "dynamic_data/talents.csv:critique-extraordinaire:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "l’autre dé. L’excédent de soins est transféré en points de Vitalité temporaires."
+    },
+    {
+      "source": "dynamic_data/talents.csv:lutte:HtmlContent",
+      "category": "doublon",
+      "match": "de de",
+      "suggest": "de",
+      "context": "catégorie supérieure à la sienne, il peut tenter de de renverser la situation. Par une action, il effect"
+    },
+    {
+      "source": "dynamic_data/talents.csv:manoeuvres-de-combat:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "fiant. Par une action, le personnage confère 1d10 points de Vitalité temporaires à une créature alliée qui peut le voir ou l’enten"
+    },
+    {
+      "source": "dynamic_data/talents.csv:obeissance-animale:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "essées pendant une heure afin de lui conférer des points de Vitalité temporaires. - Cet entraînement peut être effectué pendant un"
+    },
+    {
+      "source": "dynamic_data/talents.csv:savoir-legendaire:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "trouvent dans ce lieu historique : - Un nombre de points de Vitalité temporaires égal à la moitié du résultat du test de Connaissa"
+    },
+    {
+      "source": "dynamic_data/talents.csv:tolerance-a-l-alcool-iii:HtmlContent",
+      "category": "terminologie",
+      "match": "points de Vitalité temporaires",
+      "suggest": "points temporaires de Vitalité",
+      "context": "des points d’alcoolémie, il peut se conférer des points de Vitalité temporaires en dépensant un nombre égal de points d’Énergie."
+    }
+  ]
+}

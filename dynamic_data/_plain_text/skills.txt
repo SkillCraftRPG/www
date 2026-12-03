@@ -1,0 +1,239 @@
+<<<SOURCE skills.csv:acrobaties:Name>>>
+Acrobaties
+
+<<<SOURCE skills.csv:acrobaties:MetaDescription>>>
+Découvrez Acrobaties, compétence d’adresse permettant d’amortir les chutes, garder l’équilibre, exécuter des manœuvres agiles et se libérer de liens.
+
+<<<SOURCE skills.csv:acrobaties:Summary>>>
+Maîtrise du corps : équilibre, figures complexes et évasion physique.
+
+<<<SOURCE skills.csv:acrobaties:HtmlContent>>>
+La compétence Acrobaties permet au personnage de : - amortir une chute - conserver son équilibre sur des surfaces instables - exécuter des manœuvres acrobatiques - se contorsionner pour se libérer de liens
+
+<<<SOURCE skills.csv:artisanat:Name>>>
+Artisanat
+
+<<<SOURCE skills.csv:artisanat:MetaDescription>>>
+Découvrez la compétence Artisanat, permettant de concevoir, réparer ou démonter des objets grâce à l’adresse, aux outils et aux matériaux appropriés.
+
+<<<SOURCE skills.csv:artisanat:Summary>>>
+Crée, répare ou démonte des objets à l’aide d’outils adaptés.
+
+<<<SOURCE skills.csv:artisanat:HtmlContent>>>
+La compétence Artisanat permet au personnage de : - concevoir ou fabriquer un objet - démanteler un objet pour en récupérer les composantes utiles - réparer ou restaurer un objet Ces actions nécessitent les outils, matériaux et tables de travail appropriés.
+
+<<<SOURCE skills.csv:athletisme:Name>>>
+Athlétisme
+
+<<<SOURCE skills.csv:athletisme:MetaDescription>>>
+Découvrez la compétence Athlétisme, qui mesure la force physique, la vitesse et l’endurance pour sauter, grimper ou nager avec puissance et précision.
+
+<<<SOURCE skills.csv:athletisme:Summary>>>
+Force, agilité et endurance pour grimper, sauter et nager.
+
+<<<SOURCE skills.csv:athletisme:HtmlContent>>>
+La compétence Athlétisme permet au personnage de : - effectuer des sauts en longueur et en hauteur - escalader des surfaces avec ou sans prises - nager ou se maintenir à la surface de l’eau
+
+<<<SOURCE skills.csv:connaissance:Name>>>
+Connaissance
+
+<<<SOURCE skills.csv:connaissance:MetaDescription>>>
+Découvrez la compétence Connaissance, qui permet d’utiliser savoirs généraux ou spécialisés pour analyser, comprendre et reconnaître le monde qui vous entoure.
+
+<<<SOURCE skills.csv:connaissance:Summary>>>
+Utilise savoirs généraux et spécialisés pour comprendre le monde.
+
+<<<SOURCE skills.csv:connaissance:HtmlContent>>>
+La compétence Connaissance permet au personnage de faire appel à ses savoirs généraux ou spécialisés pour répondre à une question précise, qu’elle concerne un sujet commun ou un domaine particulier.
+
+<<<SOURCE skills.csv:diplomatie:Name>>>
+Diplomatie
+
+<<<SOURCE skills.csv:diplomatie:MetaDescription>>>
+Découvrez la compétence Diplomatie, qui permet d’influencer autrui, d’obtenir des informations ou de se fondre dans la foule avec tact et justesse.
+
+<<<SOURCE skills.csv:diplomatie:Summary>>>
+Permet d’influencer, négocier et obtenir des faveurs par le tact.
+
+<<<SOURCE skills.csv:diplomatie:HtmlContent>>>
+La compétence Diplomatie permet au personnage de : - influencer l’attitude d’autrui par le tact, les mots justes ou une étiquette appropriée - obtenir des informations précises en interagissant habilement avec les bonnes personnes - se fondre dans une foule sans attirer l’attention
+
+<<<SOURCE skills.csv:discipline:Name>>>
+Discipline
+
+<<<SOURCE skills.csv:discipline:MetaDescription>>>
+Découvrez la compétence Discipline, qui renforce la volonté, la résistance physique et mentale, et la stabilité face aux influences surnaturelles.
+
+<<<SOURCE skills.csv:discipline:Summary>>>
+Renforce la volonté et la résistance physique et mentale.
+
+<<<SOURCE skills.csv:discipline:HtmlContent>>>
+La compétence Discipline permet au personnage de : - conserver son sang-froid dans une situation difficile - maintenir un Pouvoir actif malgré les perturbations - rester en position malgré une blessure ou un environnement hostile - résister à certaines formes d’influence surnaturelle
+
+<<<SOURCE skills.csv:furtivite:Name>>>
+Furtivité
+
+<<<SOURCE skills.csv:furtivite:MetaDescription>>>
+Découvrez la compétence Furtivité, qui permet de se déplacer, d’agir et de se dissimuler sans être vu, même en terrain découvert ou dans une foule.
+
+<<<SOURCE skills.csv:furtivite:Summary>>>
+Permet de se dissimuler, se camoufler et agir sans être vu.
+
+<<<SOURCE skills.csv:furtivite:HtmlContent>>>
+La compétence Furtivité permet au personnage de : - manipuler discrètement un objet sans être vu - minimiser les traces laissées lors d’un déplacement - se camoufler dans un environnement - se dissimuler dans l’ombre ou au sein d’une foule - se déplacer silencieusement en terrain dégagé ou encombré
+
+<<<SOURCE skills.csv:intuition:Name>>>
+Intuition
+
+<<<SOURCE skills.csv:intuition:MetaDescription>>>
+Découvrez la compétence Intuition, qui permet de lire les émotions, détecter les mensonges et percevoir les intentions cachées ou influences subtiles.
+
+<<<SOURCE skills.csv:intuition:Summary>>>
+Permet de lire les émotions, repérer les mensonges et influences.
+
+<<<SOURCE skills.csv:intuition:HtmlContent>>>
+La compétence Intuition permet au personnage de : - déchiffrer le langage corporel - détecter une tentative de manipulation, qu’elle soit dirigée contre lui ou non - déterminer si quelqu’un ment ou tente de l’influencer - percevoir les intentions réelles d’une créature - utiliser son intelligence émotionnelle, c’est-à-dire percevoir, comprendre, exprimer et gérer les émotions
+
+<<<SOURCE skills.csv:investigation:Name>>>
+Investigation
+
+<<<SOURCE skills.csv:investigation:MetaDescription>>>
+Découvrez la compétence Investigation de SkillCraft pour analyser les indices, déceler les incohérences, comprendre les mécanismes et résoudre les mystères.
+
+<<<SOURCE skills.csv:investigation:Summary>>>
+Analyse les indices, détecte les incohérences et tire des conclusions.
+
+<<<SOURCE skills.csv:investigation:HtmlContent>>>
+La compétence Investigation permet au personnage de : - analyser un mécanisme complexe tel un piège - détecter les incohérences - estimer la valeur d’un objet - reconstituer une scène à partir de fines observations - tirer des conclusions simples à partir d’indices - évaluer les coûts de fabrication et de revente d’un objet
+
+<<<SOURCE skills.csv:linguistique:Name>>>
+Linguistique
+
+<<<SOURCE skills.csv:linguistique:MetaDescription>>>
+Découvrez la compétence Linguistique, dédiée à la création et la falsification de textes, ainsi qu’à l’apprentissage et au déchiffrage des langues.
+
+<<<SOURCE skills.csv:linguistique:Summary>>>
+Permet d’apprendre, lire et falsifier des langues ou symboles.
+
+<<<SOURCE skills.csv:linguistique:HtmlContent>>>
+La compétence Linguistique permet au personnage de : - comprendre ou produire un document écrit, qu’il soit simple ou complexe - décrypter un texte - falsifier un texte - interpréter un message non verbal - lire des schémas, comme des cartes ou des interfaces - tenter de comprendre un texte rédigé dans une langue inconnue
+
+<<<SOURCE skills.csv:medecine:Name>>>
+Médecine
+
+<<<SOURCE skills.csv:medecine:MetaDescription>>>
+Découvrez la compétence Médecine, qui permet de diagnostiquer, traiter, soigner et stabiliser les blessés grâce au savoir médical et à l’analyse du personnage.
+
+<<<SOURCE skills.csv:medecine:Summary>>>
+Diagnostiquer, traiter et stabiliser grâce au savoir médical.
+
+<<<SOURCE skills.csv:medecine:HtmlContent>>>
+La compétence Médecine permet au personnage de : - appliquer les premiers soins - diagnostiquer une maladie, un poison ou une blessure - déterminer ou préparer le traitement approprié - stabiliser un allié mourant
+
+<<<SOURCE skills.csv:melee:Name>>>
+Mêlée
+
+<<<SOURCE skills.csv:melee:MetaDescription>>>
+Découvrez la compétence Mêlée, dédiée au combat rapproché, à la maîtrise des armes simples et à la puissance physique brute incarnée par la Vigueur.
+
+<<<SOURCE skills.csv:melee:Summary>>>
+Compétence de combat rapproché fondée sur la force et la maîtrise.
+
+<<<SOURCE skills.csv:melee:HtmlContent>>>
+La compétence Mêlée permet au personnage d’effectuer une attaque avec un membre de son corps ou une arme de mêlée.
+
+<<<SOURCE skills.csv:occultisme:Name>>>
+Occultisme
+
+<<<SOURCE skills.csv:occultisme:MetaDescription>>>
+Découvrez la compétence Occultisme, essentielle pour comprendre, canaliser et maîtriser les phénomènes et pouvoirs surnaturels du monde magique.
+
+<<<SOURCE skills.csv:occultisme:Summary>>>
+Permet d’analyser, canaliser et optimiser les forces surnaturelles.
+
+<<<SOURCE skills.csv:occultisme:HtmlContent>>>
+La compétence Occultisme permet au personnage de : - activer ou de manipuler un objet magique - canaliser un Pouvoir ou utiliser une capacité surnaturelle - faire des liens entre des effets magiques connus - identifier la nature surnaturelle d’un effet - s’adapter à un artefact
+
+<<<SOURCE skills.csv:orientation:Name>>>
+Orientation
+
+<<<SOURCE skills.csv:orientation:MetaDescription>>>
+Découvrez la compétence Orientation, qui régit le tir à distance, la conduite et la maîtrise des trajectoires en combat ou en déplacement.
+
+<<<SOURCE skills.csv:orientation:Summary>>>
+Gère la précision du tir, la conduite et la visée à distance.
+
+<<<SOURCE skills.csv:orientation:HtmlContent>>>
+La compétence Orientation permet au personnage de : - conduire une monture ou un véhicule - effectuer une attaque avec une arme à distance - exécuter une manœuvre en réponse à un danger - lancer un objet vers une cible approximative ou précise - suivre une carte ou un plan
+
+<<<SOURCE skills.csv:perception:Name>>>
+Perception
+
+<<<SOURCE skills.csv:perception:MetaDescription>>>
+Découvrez la compétence Perception, essentielle pour repérer les sons, pièges ou créatures dissimulées grâce à des sens aiguisés.
+
+<<<SOURCE skills.csv:perception:Summary>>>
+Aiguise les sens et révèle les détails cachés.
+
+<<<SOURCE skills.csv:perception:HtmlContent>>>
+La compétence Perception permet au personnage de : - capter des sons faibles comme une conversation chuchotée ou lointaine - déceler un piège ou un passage secret - repérer une créature dissimulée, furtive ou discrète
+
+<<<SOURCE skills.csv:representation:Name>>>
+Représentation
+
+<<<SOURCE skills.csv:representation:MetaDescription>>>
+Découvrez la compétence Représentation, liant art et stratégie pour captiver, inspirer ou intimider à travers performances et talents.
+
+<<<SOURCE skills.csv:representation:Summary>>>
+Allie art, émotion et manipulation en combat.
+
+<<<SOURCE skills.csv:representation:HtmlContent>>>
+La compétence Représentation permet au personnage de : - distraire ou captiver un auditoire - faire diversion - inspirer la peur - provoquer pour détourner l’attention - se produire dans une discipline artistique comme la poésie, la danse, la musique ou le théâtre
+
+<<<SOURCE skills.csv:resistance:Name>>>
+Résistance
+
+<<<SOURCE skills.csv:resistance:MetaDescription>>>
+Découvrez la compétence Résistance, qui renforce la vitalité, l’endurance et la capacité à supporter les chocs physiques ou mentaux extrêmes.
+
+<<<SOURCE skills.csv:resistance:Summary>>>
+Renforce la vitalité et la capacité à encaisser les chocs.
+
+<<<SOURCE skills.csv:resistance:HtmlContent>>>
+La compétence Résistance permet au personnage de : - ne pas s’effondrer sous un important choc physique - rester debout après avoir subi de lourds dégâts - résister aux effets directs d’un impact violent
+
+<<<SOURCE skills.csv:roublardise:Name>>>
+Roublardise
+
+<<<SOURCE skills.csv:roublardise:MetaDescription>>>
+Découvrez la compétence Roublardise, dédiée à la manipulation précise, au crochetage, au sabotage et aux actes discrets ou rusés.
+
+<<<SOURCE skills.csv:roublardise:Summary>>>
+Maîtrise la dextérité, le vol et les actes discrets.
+
+<<<SOURCE skills.csv:roublardise:HtmlContent>>>
+La compétence Roublardise permet au personnage de : - manipuler de petits objets, que ce soit pour les dérober, les dissimuler ou les déposer - activer un mécanisme - crocheter une serrure - désamorcer un piège - manipuler avec précision de petits objets - nouer ou dénouer un nœud simple ou complexe - saboter un mécanisme
+
+<<<SOURCE skills.csv:survie:Name>>>
+Survie
+
+<<<SOURCE skills.csv:survie:MetaDescription>>>
+Découvrez la compétence Survie, dédiée à l’orientation, la chasse, la protection contre les éléments et l’improvisation en pleine nature.
+
+<<<SOURCE skills.csv:survie:Summary>>>
+Maîtrise la survie, la chasse et l’adaptation en nature.
+
+<<<SOURCE skills.csv:survie:HtmlContent>>>
+La compétence Survie permet au personnage de : - interagir avec des animaux sauvages ou dressés - prédire le climat - suivre une piste - s’orienter et de se déplacer sans se perdre en pleine nature - trouver un abri et de la nourriture - éviter les dangers naturels
+
+<<<SOURCE skills.csv:tromperie:Name>>>
+Tromperie
+
+<<<SOURCE skills.csv:tromperie:MetaDescription>>>
+Découvrez la compétence Tromperie, utilisée pour mentir, manipuler, imiter autrui et créer des déguisements crédibles avec ruse et finesse.
+
+<<<SOURCE skills.csv:tromperie:Summary>>>
+Permet de mentir, manipuler et tromper avec ruse.
+
+<<<SOURCE skills.csv:tromperie:HtmlContent>>>
+La compétence Tromperie permet au personnage de : - imiter une créature d’une autre espèce ou d’un autre genre avec vraisemblance - manipuler sans contredire la vérité directement - mentir de façon crédible ou non - se faire passer pour autrui - utiliser un déguisement convaincant
