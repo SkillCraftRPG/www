@@ -53,8 +53,8 @@
     </p>
     <ul>
       <li>
-        Un nombre de points de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink>{{ " "
-        }}<NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> égal à 1d10 additionné au double de sa
+        Un nombre de points <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de
+        <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> égal à 1d10 additionné au double de sa
         <NuxtLink to="/regles/statistiques/puissance">Puissance</NuxtLink>.
       </li>
       <li>

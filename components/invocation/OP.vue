@@ -11,7 +11,7 @@
     <h3 id="paroles-envouteuses" class="h5">Paroles envoûteuses</h3>
     <p>
       Une fois par jour, le personnage peut canaliser le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 4</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/obligation">Obligation</NuxtLink> (<i>🚧Compulsion</i>) en fredonnant une mélodie énigmatique.
+      <NuxtLink to="/regles/magie/pouvoirs/compulsion">Compulsion</NuxtLink> en fredonnant une mélodie énigmatique.
     </p>
     <h3 id="pestilence" class="h5">Pestilence</h3>
     <p>

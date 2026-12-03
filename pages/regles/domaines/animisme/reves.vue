@@ -37,9 +37,9 @@
       <NuxtLink to="/regles/aventure/environnement/vision">voir</NuxtLink> et située à 36 mètres ou moins de sa position. Il dépense un nombre de points
       d’<NuxtLink to="/regles/statistiques/energie">Énergie</NuxtLink> inférieur ou égal à la moitié de son
       <NuxtLink to="/regles/personnages/progression/niveau">niveau</NuxtLink> (arrondi à la hausse), et la cible récupère un nombre égal de points de
-      <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink>. La cible se voit également conférer un nombre de points de Vitalité
-      <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> égal à la <NuxtLink to="/regles/statistiques/puissance">Puissance</NuxtLink> du
-      personnage.
+      <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink>. La cible se voit également conférer un nombre de points
+      <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de Vitalité égal à la
+      <NuxtLink to="/regles/statistiques/puissance">Puissance</NuxtLink> du personnage.
     </p>
     <!-- Foyer des ombres (Tiers 2) -->
     <div class="d-flex align-items-center gap-3">

@@ -59,7 +59,7 @@
         <strong>Ours.</strong> L’aura confère au personnage et à ses alliés l’avantage à leurs tests d’<NuxtLink to="/regles/competences/athletisme"
           >Athlétisme</NuxtLink
         >, de <NuxtLink to="/regles/competences/melee">Mêlée</NuxtLink> et de <NuxtLink to="/regles/competences/resistance">Résistance</NuxtLink>. De plus, le
-        personnage et ses alliés se voient conférer un nombre de points de Vitalité <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> égal
+        personnage et ses alliés se voient conférer un nombre de points <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de Vitalité égal
         à la Puissance du personnage.
       </li>
     </ul>

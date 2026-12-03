@@ -105,8 +105,9 @@
     <ul>
       <li>
         <i>Béhémoth.</i> Si l’<NuxtLink to="/regles/aventure/mouvement/espace-occupe">espace</NuxtLink> le permet, la taille de la bête augmente à
-        <NuxtLink to="/regles/especes/taille">Énorme</NuxtLink>. Elle se voit également conférer un nombre de
-        <NuxtLink to="/regles/combat/degats/temporaire">points de Vitalité temporaires</NuxtLink> égal au nombre de points d’Énergie dépensés.
+        <NuxtLink to="/regles/especes/taille">Énorme</NuxtLink>. Elle se voit également conférer un nombre de points
+        <NuxtLink to="/regles/combat/degats/temporaire">temporaires</NuxtLink> de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> égal au
+        nombre de points d’Énergie dépensés.
       </li>
       <li>
         <i>Grand pas.</i> La bête se voit conférer un nombre de <NuxtLink to="/regles/aventure/mouvement/vitesse">points de mouvement</NuxtLink> supplémentaires

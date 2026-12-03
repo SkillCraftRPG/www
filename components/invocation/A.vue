@@ -16,57 +16,16 @@
       capacité, l’élément de l’invocation est déterminé aléatoirement. Il doit compléter une
       <NuxtLink to="/regles/aventure/repos/sommeil">nuit de sommeil</NuxtLink> afin de réutiliser cette capacité.
     </p>
-    <table class="table table-striped text-center">
-      <thead>
-        <tr>
-          <th scope="col" class="w-25">1d10</th>
-          <th scope="col" class="w-25">Élément</th>
-          <th scope="col" class="w-25">1d10</th>
-          <th scope="col" class="w-25">Élément</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>Air</td>
-          <td>6</td>
-          <td>Cristal</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>Eau</td>
-          <td>7</td>
-          <td>Forêt</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>Feu</td>
-          <td>8</td>
-          <td>Glace</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>Terre</td>
-          <td>9</td>
-          <td>Orage</td>
-        </tr>
-        <tr>
-          <td>5</td>
-          <td>Esprit</td>
-          <td>10</td>
-          <td>Au choix</td>
-        </tr>
-      </tbody>
-    </table>
     <h3 id="apparitions-brumes" class="h5">Apparitions des brumes</h3>
     <p>
       Le personnage peut canaliser à volonté le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/images">Images</NuxtLink>.
+      <NuxtLink to="/regles/magie/pouvoirs/imagerie">Imagerie</NuxtLink>.
     </p>
     <h3 id="armure-personnelle" class="h5">Armure personnelle</h3>
     <p>
       Le personnage peut canaliser à volonté le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/armure-magique">Armure magique</NuxtLink>.
+      <NuxtLink to="/regles/magie/pouvoirs/armure-magique">Armure magique</NuxtLink> en
+      <NuxtLink to="/regles/magie/parametres/portee">se désignant comme cible</NuxtLink>.
     </p>
   </div>
 </template>

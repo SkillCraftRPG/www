@@ -3,7 +3,7 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
-      Certaines capacités confèrent à une créature des points de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> <strong>temporaires</strong>.
+      Certaines capacités confèrent à une créature des points <strong>temporaires</strong> de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink>.
     </p>
     <p>
       Ceux-ci s’ajoutent à sa Vitalité courante, mais ils n’augmentent pas sa Vitalité maximale. Ils ne peuvent donc être
@@ -11,7 +11,7 @@
     </p>
     <p>La Vitalité actuelle d’une créature peut dépasser sa Vitalité maximale grâce à des points temporaires.</p>
     <p>
-      Lorsqu’une créature est <NuxtLink to="/regles/combat/degats/letalite">blessée</NuxtLink>, ses points de Vitalité temporaires sont perdus avant ses points
+      Lorsqu’une créature est <NuxtLink to="/regles/combat/degats/letalite">blessée</NuxtLink>, ses points temporaires de Vitalité sont perdus avant ses points
       de Vitalité normaux.
     </p>
     <p>Les effets conférant ces points temporaires spécifient généralement une durée. Ils sont réinitialisés à 0 à la fin de cette période.</p>
@@ -29,7 +29,7 @@
         Elle est blessée de 3 points de dégâts : sa Vitalité actuelle chute à 9, et il lui reste 2 points temporaires.
         <ul>
           <li>
-            Si elle complète une nuit de sommeil, ses points temporaires restants retombent à 0. Sa Vitalité actuelle chute à 7, mais elle est ensuite regénérée
+            Si elle complète une nuit de sommeil, ses points temporaires restants retombent à 0. Sa Vitalité actuelle chute à 7, mais elle est ensuite régénérée
             par la nuit de sommeil.
           </li>
           <li>Si elle est encore blessée de 3 points de dégâts, sa Vitalité chute à 6, et il ne lui reste aucun point temporaire.</li>
