@@ -1,7 +1,7 @@
 <template>
-  <font-awesome-icon :icon="Icons.doctrine" />
+  <font-awesome-icon :icon="ICONS.doctrine" />
 </template>
 
 <script setup lang="ts">
-import { Icons } from "~/types/constants";
+import { ICONS } from "~/types/components";
 </script>

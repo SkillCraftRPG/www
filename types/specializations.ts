@@ -1,4 +1,5 @@
-import type { Aggregate, Feature } from "./game";
+import type { Aggregate } from "./api";
+import type { Feature } from "./game";
 import type { Talent } from "./talents";
 
 export type Doctrine = {

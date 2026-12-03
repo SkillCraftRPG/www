@@ -13,7 +13,8 @@
 <script setup lang="ts">
 import { arrayUtils, parsingUtils } from "logitar-js";
 
-import type { Actor, GameSkill, Skill } from "~/types/game";
+import type { Actor } from "~/types/api";
+import type { GameSkill, Skill } from "~/types/game";
 import type { SelectOption } from "~/types/tar/select";
 
 const { orderBy } = arrayUtils;
