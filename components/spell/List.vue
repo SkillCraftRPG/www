@@ -92,9 +92,9 @@ const isAstromancy = computed<boolean>(() => {
   switch (props.scope) {
     case SpellCategories.Abjuration:
     case SpellCategories.Astromancy:
+    case SpellCategories.Conjuration:
     case SpellCategories.Divination:
     case SpellCategories.Enchantment:
-    case SpellCategories.Invocation:
     case SpellCategories.Transmutation:
       return true;
   }

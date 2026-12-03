@@ -8,7 +8,7 @@ export default function (spell: Spell): MagicCircle | undefined {
       case SpellCategories.Abjuration:
         circles.add("Abjuration");
         break;
-      case SpellCategories.Invocation: // TODO(fpion): rename to Conjuration
+      case SpellCategories.Conjuration:
         circles.add("Conjuration");
         break;
       case SpellCategories.Divination:

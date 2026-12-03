@@ -83,7 +83,7 @@ const parent: Breadcrumb[] = [
 ];
 const title: string = "Cercle d’Invocation";
 
-const category: string = SpellCategories.Invocation;
+const category: string = SpellCategories.Conjuration;
 const { data } = await useLazyAsyncData<SearchResults<Spell>>(
   `spells:${category}`,
   () =>
