@@ -74,6 +74,17 @@
     }
   },
   "loading": "Chargement…",
+  "magic": {
+    "circle": {
+      "options": {
+        "Abjuration": "Abjuration",
+        "Conjuration": "Invocation",
+        "Divination": "Divination",
+        "Enchantment": "Envoûtement",
+        "Transmutation": "Transmutation"
+      }
+    }
+  },
   "no": "Non",
   "size": {
     "category": {

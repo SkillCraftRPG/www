@@ -5,19 +5,19 @@
     "signs": ["Amphora", "Crab", "Cradle", "Seashell", "Turtle"]
   },
   {
+    "circle": "Conjuration",
+    "elements": ["Feu", "Air"],
+    "signs": ["Archer", "Chariot", "Rooster", "Saber", "Warhorse"]
+  },
+  {
     "circle": "Divination",
     "elements": ["Esprit", "Eau"],
     "signs": ["Eagle", "Fish", "Lotus", "Moon", "Scales"]
   },
   {
-    "circle": "Envoûtement",
+    "circle": "Enchantment",
     "elements": ["Air", "Esprit"],
     "signs": ["Caduceus", "Lion", "Lyre", "Octopus", "Viper"]
-  },
-  {
-    "circle": "Invocation",
-    "elements": ["Feu", "Air"],
-    "signs": ["Archer", "Chariot", "Rooster", "Saber", "Warhorse"]
   },
   {
     "circle": "Transmutation",
