@@ -2,7 +2,7 @@
   <LinkCard :text="ethnicity.summary" :title="ethnicity.name" :to="to" />
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import type { Ethnicity, Species } from "~/types/lineages";
 
 const props = defineProps<{

@@ -80,10 +80,6 @@ const signs = computed<Sign[]>(() =>
     "sort",
   ),
 );
-
-// TODO(fpion): script lang => script setup
-
-// {nom français}
 </script>
 
 <style scoped>

@@ -14,7 +14,7 @@
   </LinkCard>
 </template>
 
-<script lang="ts" setup>
+<script setup lang="ts">
 import { arrayUtils, parsingUtils } from "logitar-js";
 
 import type { AstrologicalSign, Spell, SpellCategory } from "~/types/magic";
