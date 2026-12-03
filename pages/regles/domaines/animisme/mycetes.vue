@@ -50,7 +50,7 @@
       <li>Il double le nombre de dés de <NuxtLink to="/regles/combat/degats">dégâts</NuxtLink> infligés par les spores de <strong>Putréfaction</strong>.</li>
     </ul>
     <p>
-      Sa forme prend fin après <NuxtLink to="/regles/aventure/temps">10 minutes</NuxtLink>, s’il perd tous les points de Vitalité temporaires, ou s’il assume
+      Sa forme prend fin après <NuxtLink to="/regles/aventure/temps">10 minutes</NuxtLink>, s’il perd tous les points temporaires de Vitalité, ou s’il assume
       une autre forme sauvage.
     </p>
     <!-- Infestation fongique (Tiers 2) -->
