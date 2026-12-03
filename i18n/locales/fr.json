@@ -14,6 +14,37 @@
       }
     }
   },
+  "astrologicalSign": {
+    "options": {
+      "Amphora": "Amphore",
+      "Archer": "Archer",
+      "Caduceus": "Caducée",
+      "Capricorn": "Capricorne",
+      "Chariot": "Chariot",
+      "Clock": "Horloge",
+      "Crab": "Crabe",
+      "Cradle": "Berceau",
+      "Eagle": "Aigle",
+      "Fish": "Poisson",
+      "Hourglass": "Sablier",
+      "Ladder": "Échelle",
+      "Lion": "Lion",
+      "Lotus": "Lotus",
+      "Lyre": "Lyre",
+      "Moon": "Lune",
+      "Octopus": "Pieuvre",
+      "Rooster": "Coq",
+      "Saber": "Sabre",
+      "Scales": "Balance",
+      "Scorpion": "Scorpion",
+      "Seashell": "Coquillage",
+      "Sickle": "Serpe",
+      "Tree": "Arbre",
+      "Turtle": "Tortue",
+      "Viper": "Vipère",
+      "Warhorse": "Destrier"
+    }
+  },
   "brand": "SkillCraft",
   "customization": {
     "kind": {

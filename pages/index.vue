@@ -11,22 +11,21 @@
           <p>
             Le jeu de rôle SkillCraft est un jeu permettant à ses joueurs d’incarner des personnages et de raconter une histoire. Un des joueurs prend le rôle
             du
-            <span class="fw-bold text-primary">maître de jeu</span> : celui applique les règles et fait réagir l’univers aux actions des personnages. Les autres
-            joueurs contrôlent un personnage et dictent les paroles et gestes de celui-ci.
+            <strong>maître de jeu</strong> : celui applique les règles et fait réagir l’univers aux actions des personnages. Les autres joueurs contrôlent un
+            personnage et dictent les paroles et gestes de celui-ci.
           </p>
           <p>
-            SkillCraft se veut avant tout un jeu <span class="fw-bold text-primary">simple</span>, <span class="fw-bold text-primary">évolutif</span> et
-            <span class="fw-bold text-primary">personnalisable</span>. En effet, il laisse beaucoup de liberté aux joueurs et à l’interprétation du maître de
-            jeu et ne se concentre que sur les règles de base. Au cours de leurs aventures, les personnages subiront une évolution et deviendront de plus en
-            plus puissants. Enfin, le jeu ne se limite pas qu’aux histoires médiévales fantastiques. La séparation des règles permet autant de jouer dans un
-            univers merveilleux (par exemple, l’utopie de l’Atlantide) que dans la brutale réalité du monde d’aujourd’hui, ou même dans un univers futuriste de
-            science-fiction.
+            SkillCraft se veut avant tout un jeu <strong>simple</strong>, <strong>évolutif</strong> et <strong>personnalisable</strong>. En effet, il laisse
+            beaucoup de liberté aux joueurs et à l’interprétation du maître de jeu et ne se concentre que sur les règles de base. Au cours de leurs aventures,
+            les personnages subiront une évolution et deviendront de plus en plus puissants. Enfin, le jeu ne se limite pas qu’aux histoires médiévales
+            fantastiques. La séparation des règles permet autant de jouer dans un univers merveilleux (par exemple, l’utopie de l’Atlantide) que dans la brutale
+            réalité du monde d’aujourd’hui, ou même dans un univers futuriste de science-fiction.
           </p>
           <p>
-            Le nom du jeu se décompose en deux termes : « Skill » et « Craft ». Ceux-ci font allusion aux <span class="fw-bold text-primary">compétences</span>,
-            qui sont au cœur du système de résolution d’actions, ainsi qu’à l’<span class="fw-bold text-primary">artisanat</span> dont le joueur devra faire
-            preuve afin de monter son personnage de toutes pièces. Ainsi, de nombreux choix lui seront proposés tout au long de la progression de son personnage
-            et très peu d’éléments de progression lui seront imposés.
+            Le nom du jeu se décompose en deux termes : « Skill » et « Craft ». Ceux-ci font allusion aux <strong>compétences</strong>, qui sont au cœur du
+            système de résolution d’actions, ainsi qu’à l’<strong>artisanat</strong> dont le joueur devra faire preuve afin de monter son personnage de toutes
+            pièces. Ainsi, de nombreux choix lui seront proposés tout au long de la progression de son personnage et très peu d’éléments de progression lui
+            seront imposés.
           </p>
           <div class="row g-3 justify-content-center">
             <div class="col-12 col-md-6">
