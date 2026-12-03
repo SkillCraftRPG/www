@@ -27,7 +27,7 @@
       <div v-if="isAstromancy" class="mb-4" :class="classes">
         <SpellAstrologicalSignSelect :model-value="astrologicalSign" placeholder="Tous" @update:model-value="setQuery('sign', $event)" />
       </div>
-      <div class="mb-4" :class="classes">
+      <div class="mb-4 ms-auto" :class="classes">
         <ListMode :model-value="mode" @update:model-value="setMode" />
       </div>
     </div>

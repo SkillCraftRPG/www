@@ -23,7 +23,7 @@
           @update:model-value="setQuery('skill', $event)"
         />
       </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 mb-4 ms-auto">
         <ListMode :model-value="mode" @update:model-value="setMode" />
       </div>
     </div>

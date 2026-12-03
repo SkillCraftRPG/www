@@ -88,8 +88,6 @@ useSeo({
   title,
   description: "Découvrez le cercle d’Abjuration : des pouvoirs d’Astromancie voués à protéger, défendre et résister aux forces magiques.",
 });
-
-// TODO(fpion): fix all List interfaces with 3 columns, when displaying only two columns, grid/list mode should be right aligned (on mobile).
 </script>
 
 <style scoped>

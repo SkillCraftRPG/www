@@ -13,7 +13,7 @@
           @update:model-value="setQuery('script', $event)"
         />
       </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 mb-4">
+      <div class="col-xs-12 col-sm-6 col-md-4 mb-4 ms-auto">
         <ListMode class="mb-4" :model-value="mode" @update:model-value="setMode" />
       </div>
     </div>
