@@ -6,23 +6,28 @@
         <SearchInput :model-value="search" @update:model-value="setQuery('search', $event)" />
       </div>
       <div v-if="categories.length" class="mb-4" :class="classes">
-        <SpellCategoryMultiSelect v-if="multipleCategories" :categories="categories" :model-value="categoryKeys" @update:model-value="selectCategories" />
+        <SpellCategoryMultiSelect
+          v-if="categorySelection.isMultiple"
+          :categories="categories"
+          :model-value="categorySelection.keys"
+          @update:model-value="selectCategories"
+        />
         <SpellCategorySelect
           v-else
           :categories="categories"
           :label="isAstromancy ? 'Cercle de magie' : undefined"
-          :model-value="selectedCategories[0]?.key ?? ''"
+          :model-value="category?.key ?? ''"
           :placeholder="isAstromancy ? 'Tous' : 'Toutes'"
           @update:model-value="selectCategory"
         />
       </div>
       <div v-if="subCategories.length" class="mb-4" :class="classes">
         <SpellCategoryMultiSelect
-          v-if="isMultipleSubCategories"
+          v-if="subCategorySelection.isMultiple"
           :categories="subCategories"
           id="sub-category"
           label="Sous-catégorie"
-          :model-value="subCategoryKeys"
+          :model-value="subCategorySelection.keys"
           @update:model-value="setQuery('subcategory', $event.join(','))"
         />
         <SpellCategorySelect
@@ -86,6 +91,13 @@ import { NO_SPELL_CATEGORY, SPELL_CATEGORIES } from "~/types/magic";
 type CategorizedSpell = Spell & {
   category?: SpellCategory;
 };
+type CategorySelection = {
+  isMultiple: boolean;
+  keys: string[];
+  selected: SpellCategory[];
+  isNoneSelected: boolean;
+  single?: SpellCategory;
+};
 type SpellGroup = {
   tier: number;
   spells: CategorizedSpell[];
@@ -96,8 +108,6 @@ const { orderBy } = arrayUtils;
 
 const props = defineProps<{
   items: Spell[];
-  multipleCategories?: boolean;
-  multipleSubCategoryParentIds?: string[];
   scope?: string;
 }>();
 
@@ -115,15 +125,6 @@ const isAstromancy = computed<boolean>(() => {
 });
 
 const search = computed<string>(() => getQuery("search").trim().toLocaleLowerCase());
-function getQueryKeys(name: string, isMultiple: boolean): string[] {
-  const keys: string[] = getQuery(name)
-    .split(",")
-    .map((key) => key.trim())
-    .filter((key) => key.length > 0);
-  return isMultiple ? keys : keys.slice(0, 1);
-}
-const categoryKeys = computed<string[]>(() => getQueryKeys("category", Boolean(props.multipleCategories)));
-const subCategoryKeys = computed<string[]>(() => getQueryKeys("subcategory", isMultipleSubCategories.value));
 const astrologicalSign = computed<string>(() => getQuery("sign"));
 
 const categories = computed<SpellCategory[]>(() => {
@@ -154,22 +155,23 @@ function register(category: SpellCategory, map: Map<string, SpellCategory>): voi
 function isKeySelected(keys: string[], key: string): boolean {
   return keys.some((selectedKey) => selectedKey.toLocaleLowerCase() === key.toLocaleLowerCase());
 }
-const selectedCategories = computed<SpellCategory[]>(() => categories.value.filter((item) => isKeySelected(categoryKeys.value, item.key)));
-const isNoCategorySelected = computed<boolean>(() => Boolean(props.multipleCategories) && isKeySelected(categoryKeys.value, NO_SPELL_CATEGORY));
-const isCategoryFiltered = computed<boolean>(() => selectedCategories.value.length > 0 || isNoCategorySelected.value);
-const category = computed<SpellCategory | undefined>(() =>
-  selectedCategories.value.length === 1 && !isNoCategorySelected.value ? selectedCategories.value[0] : undefined,
-);
-const isMultipleSubCategories = computed<boolean>(() => Boolean(category.value && props.multipleSubCategoryParentIds?.includes(category.value.id)));
+function getCategorySelection(queryName: string, availableCategories: SpellCategory[], parentId: string | undefined): CategorySelection {
+  const isMultiple: boolean = parentId === SPELL_CATEGORIES.Animism;
+  const keys: string[] = getQuery(queryName)
+    .split(",")
+    .map((key) => key.trim())
+    .filter((key) => key.length > 0)
+    .slice(0, isMultiple ? undefined : 1);
+  const selected: SpellCategory[] = availableCategories.filter((item) => isKeySelected(keys, item.key));
+  const isNoneSelected: boolean = isMultiple && isKeySelected(keys, NO_SPELL_CATEGORY);
+  const single: SpellCategory | undefined = selected.length === 1 && !isNoneSelected ? selected[0] : undefined;
+  return { isMultiple, keys, selected, isNoneSelected, single };
+}
+const categorySelection = computed<CategorySelection>(() => getCategorySelection("category", categories.value, props.scope));
+const category = computed<SpellCategory | undefined>(() => categorySelection.value.single);
 const subCategories = computed<SpellCategory[]>(() => orderBy(category.value?.children ?? [], "key"));
-const selectedSubCategories = computed<SpellCategory[]>(() => subCategories.value.filter((item) => isKeySelected(subCategoryKeys.value, item.key)));
-const isNoSubCategorySelected = computed<boolean>(
-  () => isMultipleSubCategories.value && subCategories.value.length > 0 && isKeySelected(subCategoryKeys.value, NO_SPELL_CATEGORY),
-);
-const isSubCategoryFiltered = computed<boolean>(() => selectedSubCategories.value.length > 0 || isNoSubCategorySelected.value);
-const subCategory = computed<SpellCategory | undefined>(() =>
-  selectedSubCategories.value.length === 1 && !isNoSubCategorySelected.value ? selectedSubCategories.value[0] : undefined,
-);
+const subCategorySelection = computed<CategorySelection>(() => getCategorySelection("subcategory", subCategories.value, category.value?.id));
+const subCategory = computed<SpellCategory | undefined>(() => subCategorySelection.value.single);
 
 const classes = computed<string[]>(() => {
   const classes: string[] = ["col-xs-12", "col-sm-6"];
@@ -188,10 +190,7 @@ const groups = computed<SpellGroup[]>(() => {
     if (search.value && !spell.name.toLocaleLowerCase().includes(search.value) && !(spell.summary ?? "").toLocaleLowerCase().includes(search.value)) {
       return;
     }
-    if (isCategoryFiltered.value && !matchesCategories(spell, categories.value, selectedCategories.value, isNoCategorySelected.value)) {
-      return;
-    }
-    if (isSubCategoryFiltered.value && !matchesCategories(spell, subCategories.value, selectedSubCategories.value, isNoSubCategorySelected.value)) {
+    if (!matchesSelection(spell, categories.value, categorySelection.value) || !matchesSelection(spell, subCategories.value, subCategorySelection.value)) {
       return;
     }
     if (astrologicalSign.value && !spell.astrologicalSigns.includes(astrologicalSign.value as AstrologicalSign)) {
@@ -217,14 +216,17 @@ const groups = computed<SpellGroup[]>(() => {
   }
   return groups;
 });
-function matchesCategories(spell: Spell, availableCategories: SpellCategory[], selected: SpellCategory[], isNoneSelected: boolean): boolean {
+function matchesSelection(spell: Spell, availableCategories: SpellCategory[], selection: CategorySelection): boolean {
+  if (!selection.selected.length && !selection.isNoneSelected) {
+    return true;
+  }
   const spellCategories: SpellCategory[] = availableCategories.filter((item) =>
     spell.categories.some((cat) => cat.id === item.id || cat.parent?.id === item.id),
   );
   if (!spellCategories.length) {
-    return isNoneSelected;
+    return selection.isNoneSelected;
   }
-  return selected.some((item) => spellCategories.includes(item));
+  return selection.selected.some((item) => spellCategories.includes(item));
 }
 function categorize(spell: Spell, parentId: string | undefined): CategorizedSpell {
   const map: Map<string, SpellCategory> = new Map();

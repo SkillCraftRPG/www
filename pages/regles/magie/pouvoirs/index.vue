@@ -10,7 +10,7 @@
         <LinkCard class="d-flex flex-column h-100" :text="item.description" :title="item.title" :to="item.path" />
       </div>
     </div>
-    <SpellList v-if="spells.length" :items="spells" :multiple-sub-category-parent-ids="[SPELL_CATEGORIES.Animism]" />
+    <SpellList v-if="spells.length" :items="spells" />
   </main>
 </template>
 
@@ -18,7 +18,6 @@
 import type { Breadcrumb } from "~/types/tar/breadcrumb";
 import type { SearchResults } from "~/types/game";
 import type { Spell } from "~/types/magic";
-import { SPELL_CATEGORIES } from "~/types/magic";
 
 const config = useRuntimeConfig();
 const parent: Breadcrumb[] = [{ text: "Magie", to: "/regles/magie" }];

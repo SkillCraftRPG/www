@@ -46,7 +46,7 @@
         <LinkCard class="d-flex flex-column h-100" :text="domain.description" :title="`${domain.title} (${domain.category})`" :to="domain.path" />
       </div>
     </div>
-    <SpellList v-if="spells.length" :items="spells" multiple-categories :scope="category" />
+    <SpellList v-if="spells.length" :items="spells" :scope="category" />
   </main>
 </template>
 
