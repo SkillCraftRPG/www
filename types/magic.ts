@@ -113,6 +113,8 @@ export const ASTROLOGICAL_SIGNS: AstrologicalSign[] = [
 
 export const MAGIC_CIRCLES: MagicCircle[] = ["Abjuration", "Conjuration", "Divination", "Enchantment", "Transmutation"];
 
+export const NO_SPELL_CATEGORY = "aucune";
+
 export const SPELL_CATEGORIES = {
   Abjuration: "b9399240-ec40-47c9-b709-8f515f7984e6",
   Animism: "ffed3a54-a461-4135-934c-7e4859d08e72",

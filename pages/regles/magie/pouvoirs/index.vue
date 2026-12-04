@@ -10,7 +10,7 @@
         <LinkCard class="d-flex flex-column h-100" :text="item.description" :title="item.title" :to="item.path" />
       </div>
     </div>
-    <SpellList v-if="spells.length" :items="spells" />
+    <SpellList v-if="spells.length" :items="spells" multiple-sub-categories />
   </main>
 </template>
 
