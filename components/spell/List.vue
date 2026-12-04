@@ -18,7 +18,7 @@
       </div>
       <div v-if="subCategories.length" class="mb-4" :class="classes">
         <SpellCategoryMultiSelect
-          v-if="multipleSubCategories"
+          v-if="isMultipleSubCategories"
           :categories="subCategories"
           id="sub-category"
           label="Sous-catégorie"
@@ -97,7 +97,7 @@ const { orderBy } = arrayUtils;
 const props = defineProps<{
   items: Spell[];
   multipleCategories?: boolean;
-  multipleSubCategories?: boolean;
+  multipleSubCategoryParentIds?: string[];
   scope?: string;
 }>();
 
@@ -123,7 +123,7 @@ function getQueryKeys(name: string, isMultiple: boolean): string[] {
   return isMultiple ? keys : keys.slice(0, 1);
 }
 const categoryKeys = computed<string[]>(() => getQueryKeys("category", Boolean(props.multipleCategories)));
-const subCategoryKeys = computed<string[]>(() => getQueryKeys("subcategory", Boolean(props.multipleSubCategories)));
+const subCategoryKeys = computed<string[]>(() => getQueryKeys("subcategory", isMultipleSubCategories.value));
 const astrologicalSign = computed<string>(() => getQuery("sign"));
 
 const categories = computed<SpellCategory[]>(() => {
@@ -160,10 +160,11 @@ const isCategoryFiltered = computed<boolean>(() => selectedCategories.value.leng
 const category = computed<SpellCategory | undefined>(() =>
   selectedCategories.value.length === 1 && !isNoCategorySelected.value ? selectedCategories.value[0] : undefined,
 );
+const isMultipleSubCategories = computed<boolean>(() => Boolean(category.value && props.multipleSubCategoryParentIds?.includes(category.value.id)));
 const subCategories = computed<SpellCategory[]>(() => orderBy(category.value?.children ?? [], "key"));
 const selectedSubCategories = computed<SpellCategory[]>(() => subCategories.value.filter((item) => isKeySelected(subCategoryKeys.value, item.key)));
 const isNoSubCategorySelected = computed<boolean>(
-  () => Boolean(props.multipleSubCategories) && subCategories.value.length > 0 && isKeySelected(subCategoryKeys.value, NO_SPELL_CATEGORY),
+  () => isMultipleSubCategories.value && subCategories.value.length > 0 && isKeySelected(subCategoryKeys.value, NO_SPELL_CATEGORY),
 );
 const isSubCategoryFiltered = computed<boolean>(() => selectedSubCategories.value.length > 0 || isNoSubCategorySelected.value);
 const subCategory = computed<SpellCategory | undefined>(() =>
