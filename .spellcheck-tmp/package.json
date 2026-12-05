@@ -1,9 +1,0 @@
-{
-  "name": "spellcheck-tmp",
-  "private": true,
-  "version": "1.0.0",
-  "dependencies": {
-    "dictionary-fr": "^3.0.0",
-    "nspell": "^2.1.5"
-  }
-}
