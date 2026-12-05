@@ -12,8 +12,8 @@
       <thead>
         <tr>
           <th scope="col" class="w-20">Type d’abri</th>
-          <th scope="col" class="w-20">Lignées bloquées (carrés)</th>
-          <th scope="col" class="w-20">Lignées bloquées (hexagones)</th>
+          <th scope="col" class="w-20">Lignes bloquées (carrés)</th>
+          <th scope="col" class="w-20">Lignes bloquées (hexagones)</th>
           <th scope="col" class="w-40">Effets</th>
         </tr>
       </thead>

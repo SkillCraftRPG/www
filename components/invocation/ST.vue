@@ -30,7 +30,7 @@
       par un rituel d’une durée minimale d’<NuxtLink to="/regles/aventure/temps">une heure</NuxtLink> pouvant être effectué à la
       <NuxtLink to="/regles/aventure/repos/halte">halte</NuxtLink>. Si l’objet est <NuxtLink to="/regles/aventure/interaction-objets">brisé</NuxtLink>, le
       talisman est détruit. Si le personnage crée un nouveau talisman, le précédent est détruit : la babiole ou l’objet reste intact, mais il perd les
-      propriétés du précédent talisman. Lorsque le personnage ou une créature porte le talisman, ils acquièrent les capacités suivantes :
+      propriétés du précédent talisman. Lorsque le personnage ou une créature porte le talisman, il acquiert les capacités suivantes :
     </p>
     <ul>
       <li>Le porteur du talisman se voit conférer un bonus (+1d4) à ses <NuxtLink to="/regles/competences/tests/sauvegarde">jets de sauvegarde</NuxtLink>.</li>

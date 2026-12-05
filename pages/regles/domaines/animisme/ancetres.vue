@@ -126,7 +126,7 @@
       </div>
     </div>
     <p>
-      La taille du compagnon ancestrale augmente à <NuxtLink to="/regles/especes/taille">Grande</NuxtLink>, et il est désormais doté d’une
+      La taille du compagnon ancestral augmente à <NuxtLink to="/regles/especes/taille">Grande</NuxtLink>, et il est désormais doté d’une
       <NuxtLink to="/regles/aventure/mouvement/vitesse">vitesse</NuxtLink> d’<NuxtLink to="/regles/aventure/mouvement/types">escalade</NuxtLink> ou de
       <NuxtLink to="/regles/aventure/mouvement/types">nage</NuxtLink> égale à sa vitesse de marche, au choix du personnage..
     </p>

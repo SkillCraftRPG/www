@@ -5,7 +5,7 @@
     <p>Intrépides et impétueux, les aventuriers affronteront de nombreux obstacles variés au fil de leurs expéditions.</p>
     <p>Les divers rebondissements qu’ils vivront toucheront à un des piliers du jeu, soit l’exploration, l’interaction sociale et le combat.</p>
     <p>Ces aventures éprouvantes exigeront d’eux qu’ils se reposent afin de maximiser leur potentiel.</p>
-    <p>Enfin, ils pourront bénéficier de leurs expériences entres les aventures et faire fructifier leurs acquis.</p>
+    <p>Enfin, ils pourront bénéficier de leurs expériences entre les aventures et faire fructifier leurs acquis.</p>
     <div class="row">
       <div v-for="(item, index) in items" :key="index" class="col-xs-12 col-sm-6 col-md-4 mb-4">
         <LinkCard class="d-flex flex-column h-100" :text="item.description" :title="item.title" :to="item.path" />

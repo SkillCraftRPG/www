@@ -12,7 +12,7 @@
     </p>
     <ol>
       <li>
-        <strong>Taille (mètres).</strong> Le taille (ou hauteur) de votre personnage est purement descriptive, puisque tous les individus d’une même ascendance
+        <strong>Taille (mètres).</strong> La taille (ou hauteur) de votre personnage est purement descriptive, puisque tous les individus d’une même ascendance
         appartiennent à la même <NuxtLink to="/regles/especes/taille">catégorie&nbsp;de&nbsp;taille</NuxtLink>, sauf indication contraire du maître de jeu.
       </li>
       <li>

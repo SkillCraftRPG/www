@@ -7,7 +7,7 @@
       quelques mots hésitants.
     </p>
     <p>
-      Également, elle échoue automatique ses <NuxtLink to="/regles/competences/tests/sauvegarde">jets de sauvegarde</NuxtLink> d’<NuxtLink
+      Également, elle échoue automatiquement ses <NuxtLink to="/regles/competences/tests/sauvegarde">jets de sauvegarde</NuxtLink> d’<NuxtLink
         to="/regles/competences/athletisme"
         >Athlétisme</NuxtLink
       >

@@ -7,7 +7,7 @@
       astrologiques. Ces signes leur sont donc d’une grande importance. La plupart des
       <NuxtLink to="/regles/astromancie/ecole">écoles occultes</NuxtLink> adhèrent à la philosophie des 25 signes : 12 paires de signes opposés, ainsi que le
       signe universel de la <strong>{{ $t("astrologicalSign.options.Moon") }}</strong
-      >. Le calendrier astral étant divisé en 12 périodes, chaque période est dominé par un signe différent. Les signes opposés s’alternent entre les années
+      >. Le calendrier astral étant divisé en 12 périodes, chaque période est dominée par un signe différent. Les signes opposés s’alternent entre les années
       paires et impaires. Il existe également des signes astrologiques secrets ou cachés, inconnus de la majorité des écoles. Bien que la découverte de ces
       signes soit très rare, leur usage est souvent interdit, puisqu’ils donnent accès à des pouvoirs peu documentés et maîtrisés.
     </p>

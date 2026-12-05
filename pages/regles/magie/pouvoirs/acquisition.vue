@@ -30,6 +30,6 @@ const title: string = "Acquisition de pouvoir";
 
 useSeo({
   title,
-  description: "Découvrez comment dépenser vos points de talent pour acquérir de nouveaux pouvoirs selon leur famille et leur tier.",
+  description: "Découvrez comment dépenser vos points de talent pour acquérir de nouveaux pouvoirs selon leur famille et leur tiers.",
 });
 </script>

@@ -8,13 +8,13 @@
     </p>
     <p>L’ordre des tours dans chaque round se déroule en ordre décroissant des résultats du test.</p>
     <p>
-      En cas d’égalité, la créature possédant le plus haut bonus d’Initiave a préséance. En cas d’égalité des bonus, utilisez le hasard (par exemple un jet de
+      En cas d’égalité, la créature possédant le plus haut bonus d’Initiative a préséance. En cas d’égalité des bonus, utilisez le hasard (par exemple un jet de
       dés, pile ou face, roche-papier-ciseau) pour déterminer l’ordre de jeu.
     </p>
     <h2 class="h3">Ennemis</h2>
-    <p>En cas d’égalité, les créatures adversaires et personnages non-joueur prennent leur tour après celui des joueurs.</p>
+    <p>En cas d’égalité, les créatures adversaires et personnages non-joueurs prennent leur tour après celui des joueurs.</p>
     <p>
-      Le maître de jeu peut également décider de ne pas faire effectuer de test d’Initiative aux créatures ennemies et aux personnages non-joueur. Il pourrait
+      Le maître de jeu peut également décider de ne pas faire effectuer de test d’Initiative aux créatures ennemies et aux personnages non-joueurs. Il pourrait
       fonctionner comme tel :
     </p>
     <ol>
@@ -22,7 +22,7 @@
       <li>Les actions du repaire s’exécutent toujours à l’Initiative 20.</li>
       <li>La moitié des joueurs ayant obtenu les résultats les plus élevés prennent leur tour en ordre.</li>
       <li>Les serviteurs du boss prennent ensuite leur tour dans n’importe quel ordre.</li>
-      <li>La moitié des joueurs ayant obtenu les résultats les plus faible prennent leur tour en ordre.</li>
+      <li>La moitié des joueurs ayant obtenu les résultats les plus faibles prennent leur tour en ordre.</li>
       <li>Les créatures neutres, par exemple bêtes sauvages sur les lieux, prennent leur tour en dernier, dans n’importe quel ordre.</li>
     </ol>
     <h2 class="h3">Talents</h2>

@@ -4,7 +4,7 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
       On désigne par <strong>terrain difficile</strong> une surface entravant les déplacements. Cette entrave peut être constituée d’un ou de plusieurs éléments
-      parmi la liste suivant :
+      parmi la liste suivante :
     </p>
     <ul>
       <li>Pente inclinée, par exemple le flanc d’une élévation (montagne, colline).</li>

@@ -22,7 +22,7 @@
     </ul>
     <h2 class="h3">Surface liquide</h2>
     <p>
-      Lorsqu’un personnage atterrit dans une surface liquide, par example dans l’eau, si la profondeur de cette surface est d’au moins 3 mètres, les points de
+      Lorsqu’un personnage atterrit dans une surface liquide, par exemple dans l’eau, si la profondeur de cette surface est d’au moins 3 mètres, les points de
       dégâts reçus sont réduits de moitié.
     </p>
     <p>

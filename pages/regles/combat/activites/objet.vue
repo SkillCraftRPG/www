@@ -2,7 +2,7 @@
   <main class="container">
     <h1>{{ title }}</h1>
     <RulesBreadcrumb :active="title" :parent="parent" />
-    <p>Vous utilisez ou activer un objet. Cette activité peut nécessiter 2 <NuxtLink to="/regles/combat/deroulement/tour">actions</NuxtLink> ou plus.</p>
+    <p>Vous utilisez ou activez un objet. Cette activité peut nécessiter 2 <NuxtLink to="/regles/combat/deroulement/tour">actions</NuxtLink> ou plus.</p>
     <p>
       Vous pouvez également rengainer une <NuxtLink to="/regles/equipement/armes">arme</NuxtLink> ou un
       <NuxtLink to="/regles/equipement/boucliers">bouclier</NuxtLink> que vous tenez, puis dégainer une arme ou prendre votre bouclier par la même action.

@@ -20,7 +20,7 @@
       <NuxtLink to="/regles/personnages/progression/niveau">niveau</NuxtLink> immédiatement avant de recevoir les dégâts. Il devient
       <NuxtLink to="/regles/combat/conditions/incapable">incapable</NuxtLink> et <NuxtLink to="/regles/combat/degats/efficacite">vulnérable</NuxtLink> aux
       dégâts de <NuxtLink to="/regles/combat/degats/types">feu</NuxtLink>. À la fin de son prochain
-      <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink>, cette capacité prend fin et le glace fond instantanément. Il doit faire
+      <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink>, cette capacité prend fin et la glace fond instantanément. Il doit faire
       <NuxtLink to="/regles/aventure/repos/halte">halte</NuxtLink> ou compléter une
       <NuxtLink to="/regles/aventure/repos/sommeil">nuit de sommeil</NuxtLink> afin de réutiliser cette capacité.
     </p>

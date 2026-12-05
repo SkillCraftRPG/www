@@ -9,7 +9,7 @@
     </p>
     <p>
       Si l’action déclenche normalement une <NuxtLink to="/regles/combat/attaque/opportunite">attaque d’opportunité</NuxtLink>, alors préparer cette action ne
-      l’en exempt pas.
+      l’en exempte pas.
     </p>
   </main>
 </template>

@@ -15,7 +15,7 @@
     </p>
     <p>
       Lorsqu’un personnage acquiert un <NuxtLink to="/regles/talents">talent</NuxtLink> associé à une compétence, le rang de celle-ci augmente (+1). Si le rang
-      maximal était atteint avant l’acquisition, le personnage récupère un point de compétence qu’il peut dépenser afin d’augmenter le rang d’une aure
+      maximal était atteint avant l’acquisition, le personnage récupère un point de compétence qu’il peut dépenser afin d’augmenter le rang d’une autre
       compétence.
     </p>
     <p>Le rang maximal des compétences d’un personnage est défini par son <NuxtLink to="/regles/personnages/progression/tiers">tiers</NuxtLink>.</p>

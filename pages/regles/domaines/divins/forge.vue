@@ -87,7 +87,7 @@
       <NuxtLink to="/regles/equipement/armes/munitions">10 munitions</NuxtLink>, des <NuxtLink to="/regles/equipement/outils">outils</NuxtLink>, etc.
     </p>
     <p>
-      Il présente son <NuxtLink to="/regles/equipement/general">symbole divin</NuxtLink> au métal, qui prend la forme de l’objet dans un escape inoccupé situé à
+      Il présente son <NuxtLink to="/regles/equipement/general">symbole divin</NuxtLink> au métal, qui prend la forme de l’objet dans un espace inoccupé situé à
       1,5 mètres ou moins de sa position. Il peut fabriquer la réplique d’un objet existant, par exemple une clé, s’il en possède l’original.
     </p>
     <p>

@@ -89,7 +89,7 @@
     <p>
       Lorsqu’une créature invoquée par le personnage termine son <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink> dans l’aura du
       <strong>Totem</strong>, celle-ci récupère un nombre de points de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> égal à la moitié de la
-      <NuxtLink to="/regles/statistiques/puissante">Puissance</NuxtLink> du personnage.
+      <NuxtLink to="/regles/statistiques/puissance">Puissance</NuxtLink> du personnage.
     </p>
     <!-- Invocations fidèles (Tiers 3) -->
     <div class="d-flex align-items-center gap-3">
@@ -101,8 +101,8 @@
     <p>
       Lorsque les points de <NuxtLink to="/regles/statistiques/vitalite">Vitalité</NuxtLink> du personnage chutent à 0 ou qu’il tombe
       <NuxtLink to="/regles/combat/conditions/incapable">incapable</NuxtLink> contre son gré, le
-      <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 5</NuxtLink> du pouvoir
-      <NuxtLink to="/regles/magie/pouvoirs/etres-des-bois">Êtres des bois</NuxtLink> est instantanément déclenché.
+      <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 3</NuxtLink> du pouvoir
+      <NuxtLink to="/regles/magie/pouvoirs/invocation-feerique">Invocation féérique</NuxtLink> (<i>Bêtes féériques</i>) est instantanément déclenché.
     </p>
     <p>
       Quatre bêtes de niveau 2 ou moins apparaissent à 6 mètres ou moins de la position du personnage. Si elles ne reçoivent pas d’ordre de celui-ci, les bêtes

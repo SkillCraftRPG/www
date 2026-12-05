@@ -15,13 +15,14 @@
       Les <NuxtLink to="/regles/combat/activites">activités</NuxtLink> ont un coût variable en actions, illustré par un nombre de diamants « <IconAction /> ».
     </p>
     <p>Une créature peut effectuer plusieurs fois la même activité, sauf indication contraire, tant qu’elle ne dépasse pas sa limite d’actions.</p>
-    <p>À la fin de son tour, tout action inutilisée est perdue. Au début de son prochain tour, elle peut à nouveau utiliser jusqu’à 3 actions.</p>
+    <p>À la fin de son tour, toute action inutilisée est perdue. Au début de son prochain tour, elle peut à nouveau utiliser jusqu’à 3 actions.</p>
     <h2 class="h3">Actions libres</h2>
     <p>
-      Les actions libres ne coûtent aucun action, car leur temps d’exécution est instantané, ou elles peuvent être effectuées en même temps qu’une autre action.
+      Les actions libres ne coûtent aucune action, car leur temps d’exécution est instantané, ou elles peuvent être effectuées en même temps qu’une autre
+      action.
     </p>
     <p>
-      Pendant son tour, une créature peut effectuer autant d’action libres que la logique le permet. Par exemple, elle peut
+      Pendant son tour, une créature peut effectuer autant d’actions libres que la logique le permet. Par exemple, elle peut
       <NuxtLink to="/regles/combat/activites/parler">parler</NuxtLink>, mais son discours ne doit pas durer plus de
       <NuxtLink to="/regles/aventure/temps">6 secondes</NuxtLink>. En langue française, on peut exprimer approximativement 25 mots par round.
     </p>

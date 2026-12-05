@@ -4,8 +4,8 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
       L’élémentarisme est la faculté de faire appel à la puissance des éléments : l’Air, l’Eau, le Feu, la Terre et l’Esprit. Le talent
-      <NuxtLink to="/regles/competences/elementarisme">Élémentarisme</NuxtLink> permet au personnage de s’initier à la manipulation d’un élément. La
-      spécialisation <NuxtLink to="/regles/specialisations/elementariste">Élémentariste</NuxtLink> permet à un personnage de convertir de l’<NuxtLink
+      <NuxtLink to="/regles/talents/elementarisme">Élémentarisme</NuxtLink> permet au personnage de s’initier à la manipulation d’un élément. La spécialisation
+      <NuxtLink to="/regles/specialisations/elementariste">Élémentariste</NuxtLink> permet à un personnage de convertir de l’<NuxtLink
         to="/regles/statistiques/energie"
         >Énergie</NuxtLink
       >

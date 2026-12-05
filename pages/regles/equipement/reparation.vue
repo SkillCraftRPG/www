@@ -31,7 +31,7 @@
     <p>Certains équipements peuvent être brisés définitivement, à la discrétion du maître de jeu, et ne peuvent donc pas être réparés.</p>
     <p>
       La réparation d’un objet peut être longue et complexe. Elle nécessite de posséder les bons outils, d’être formé à leur utilisation, ainsi qu’un atelier de
-      travail. C’est la raison pourquoi certains aventuriers préfèrent réparer eux-même leur équipement en utilisant le
+      travail. C’est la raison pourquoi certains aventuriers préfèrent réparer eux-mêmes leur équipement en utilisant le
       <NuxtLink to="/regles/talents">talent</NuxtLink> <NuxtLink to="/regles/talents/artisanat">Artisanat</NuxtLink> de pair avec la
       <NuxtLink to="/regles/equipement/outils">trousse de réparation</NuxtLink>.
     </p>

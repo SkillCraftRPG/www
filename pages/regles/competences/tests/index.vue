@@ -4,7 +4,7 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>Lorsqu’un personnage ou une créature effectue une action qui a un potentiel de réussite et d’échec, il doit se soumettre à un test.</p>
     <p>
-      Les actions qui ne peuvent réussir échouement automatiquement, aucun test nécessaire. Inversement, les actions qui ne peuvent échouer réussissent
+      Les actions qui ne peuvent réussir échoue automatiquement, aucun test nécessaire. Inversement, les actions qui ne peuvent échouer réussissent
       automatiquement, aucun test nécessaire.
     </p>
     <p>

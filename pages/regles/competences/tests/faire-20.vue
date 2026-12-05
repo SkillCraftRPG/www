@@ -7,7 +7,7 @@
     <p><i>Faire 20</i> signifie que votre personnage prend le temps d’obtenir le meilleur résultat possible.</p>
     <ul>
       <li>
-        <strong>Vous n’êtes pas menacé.</strong> Vous n’êtes pas considéré menacé si aucune créature ennemie ne peut vous atteindre pas une
+        <strong>Vous n’êtes pas menacé.</strong> Vous n’êtes pas considéré menacé si aucune créature ennemie ne peut vous atteindre par une
         <NuxtLink to="/regles/combat/attaque">attaque</NuxtLink> quelconque (<NuxtLink to="/regles/combat/attaque/melee">mêlée</NuxtLink>,
         <NuxtLink to="/regles/combat/attaque/distance">à distance</NuxtLink> ou même <NuxtLink to="/regles/magie/effets/attaque">surnaturelle</NuxtLink>).
       </li>

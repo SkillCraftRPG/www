@@ -72,7 +72,7 @@
         <NuxtLink to="/regles/competences/tests/critique">réussite critique</NuxtLink>. Le test est terminé.
       </li>
       <li>
-        Si les deux dés tombent sur la face 1, 2, 3, 4 ou 5 du dé, vos obtenez un <NuxtLink to="/regles/competences/tests/critique">échec critique</NuxtLink>.
+        Si les deux dés tombent sur la face 1, 2, 3, 4 ou 5 du dé, vous obtenez un <NuxtLink to="/regles/competences/tests/critique">échec critique</NuxtLink>.
         Le test est terminé.
       </li>
       <li>Sinon, ajoutez la valeur de l’<NuxtLink to="/regles/attributs">attribut</NuxtLink> associé au test.</li>
@@ -96,7 +96,7 @@
     <h3 id="situation" class="h5">Bonus et pénalités situationnels</h3>
     <p>
       Un bonus situationnel est octroyé par le maître de jeu au test d’une créature lorsque la situation ou le contexte lui est favorable. Par exemple, un
-      personnage issue d’une famille riche pourrait se voir octroyer un bonus situationnel lorsqu’il tente de convaincre un noble de lui porter assistance.
+      personnage issu d’une famille riche pourrait se voir octroyer un bonus situationnel lorsqu’il tente de convaincre un noble de lui porter assistance.
     </p>
     <p>
       Au contraire, une pénalité situationnelle est infligée par le maître de jeu lorsque la situation ou le contexte est défavorable à une créature. Par
@@ -173,7 +173,7 @@
         >, soit 3 pour un rang de 7, puisque votre personnage n’est pas formé pour cette compétence.
       </li>
       <li>Le maître de jeu inflige une pénalité (-2) au test puisque la température de l’eau est glaciale.</li>
-      <li>Vos obtenez donc <i>13 avec Espérance</i>, ce qui n’est pas suffisant face au degré de difficulté de 15.</li>
+      <li>Vous obtenez donc <i>13 avec Espérance</i>, ce qui n’est pas suffisant face au degré de difficulté de 15.</li>
       <li>
         Votre personnage est emporté par le courant (échec), mais il réussit à s’agripper à la branche d’un arbre sur les berges, mettant fin à sa dérive
         (conséquence positive).

@@ -15,7 +15,7 @@
     </p>
     <p>
       Au début de son prochain tour, il réapparaît dans un <NuxtLink to="/regles/aventure/mouvement/espace-occupe">espace inoccupé</NuxtLink> de son choix qu’il
-      peut voir et situé à 3 mètres ou moins de sa position originale, ou dans un l’espace inoccupé le plus proche (déterminé aléatoirement) si aucun n’est
+      peut voir et situé à 3 mètres ou moins de sa position originale, ou dans l’espace inoccupé le plus proche (déterminé aléatoirement) si aucun n’est
       disponible.
     </p>
   </div>

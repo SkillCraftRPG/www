@@ -19,7 +19,7 @@
       <strong>non létaux</strong>, ceux-ci sont additionnés.
     </p>
     <p>
-      Par exemple, si une créature reçoit 3 points de dégâts non létaux, elle en cumule 3. Si elle reçoit ensuite 4 points de dégats non létaux, elle en cumule
+      Par exemple, si une créature reçoit 3 points de dégâts non létaux, elle en cumule 3. Si elle reçoit ensuite 4 points de dégâts non létaux, elle en cumule
       maintenant 7.
     </p>
     <p>
