@@ -84,7 +84,7 @@
       </div>
     </div>
     <p>
-      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/polymorphisme">Polymorphisme</NuxtLink>. Une fois par jour, il peut
+      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/metamorphose">Métamorphose</NuxtLink>. Une fois par jour, il peut
       <NuxtLink to="/regles/magie/pouvoirs/canalisation">canaliser</NuxtLink> ce <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink> sans
       <NuxtLink to="/regles/magie/pouvoirs/energie">dépenser de point d’Énergie</NuxtLink> afin d’assumer la forme d’une bête de niveau 1 ou moins. Il ne peut
       canaliser le pouvoir de cette manière que sur lui-même et doit compléter une <NuxtLink to="/regles/aventure/repos/sommeil">nuit de sommeil</NuxtLink> afin

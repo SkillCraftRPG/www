@@ -72,11 +72,11 @@
       position.
     </p>
     <p>
-      Pendant cette minute, si le personnage <NuxtLink to="/regles/magie/pouvoirs/canalisation">canalise</NuxtLink> le
-      <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 3</NuxtLink> du pouvoir <NuxtLink to="/regles/magie/pouvoirs/coercition">Coercition</NuxtLink> contre
-      la cible afin de lui suggérer un cours d’action, il <NuxtLink to="/regles/competences/tests/faire-20">fait 20</NuxtLink> au test d’Occultisme, la cible
-      échoue automatiquement le jet de sauvegarde, et la <NuxtLink to="/regles/magie/pouvoirs/energie">dépense en points d’Énergie</NuxtLink> est réduite de
-      moitié.
+      Pendant cette durée, il peut mettre fin à cette capacité afin de canaliser le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> du pouvoir
+      <NuxtLink to="/regles/magie/pouvoirs/seduction">Séduction</NuxtLink> (<i>Suggestion</i>). Lorsqu’il en fait ainsi, il
+      <NuxtLink to="/regles/competences/tests/faire-20">fait 20</NuxtLink> au test d’Occultisme, ne
+      <NuxtLink to="/regles/magie/pouvoirs/energie">dépense</NuxtLink> aucun point d’<NuxtLink to="/regles/statistiques/energie">Énergie</NuxtLink>, et la cible
+      échoue automatiquement le jet de sauvegarde.
     </p>
   </main>
 </template>

@@ -75,9 +75,10 @@
       </div>
     </div>
     <p>
-      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/polymorphisme">Polymorphisme</NuxtLink>. Il peut
-      <NuxtLink to="/regles/magie/pouvoirs/canalisation">canaliser</NuxtLink> le <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> de ce
-      <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink> sans dépenser de point d’<NuxtLink to="/regles/statistiques/energie">Énergie</NuxtLink>, et
+      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/metamorphose">Métamorphose</NuxtLink>. Il peut
+      <NuxtLink to="/regles/magie/pouvoirs/canalisation">canaliser</NuxtLink> le
+      <NuxtLink to="/regles/magie/pouvoirs/niveau">niveau 2</NuxtLink> (<i>Métamorphose</i>) de ce <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink> sans
+      dépenser de point d’<NuxtLink to="/regles/statistiques/energie">Énergie</NuxtLink>, et
       <NuxtLink to="/regles/competences/tests/faire-20">fait 20</NuxtLink> au <NuxtLink to="/regles/competences/tests">test</NuxtLink> d’<NuxtLink
         to="/regles/competences/occultisme"
         >Occultisme</NuxtLink

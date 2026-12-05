@@ -14,7 +14,7 @@
       </div>
     </div>
     <p>
-      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/habiletes-feeriques">Habiletés féériques</NuxtLink>. Lorsqu’il
+      Le personnage acquiert gratuitement le pouvoir <NuxtLink to="/regles/magie/pouvoirs/arts-druidiques">Arts druidiques</NuxtLink>. Lorsqu’il
       <NuxtLink to="/regles/magie/pouvoirs/canalisation">canalise</NuxtLink> ce <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink>, il peut
       <NuxtLink to="/regles/competences/tests/faire-20">faire 20</NuxtLink> au <NuxtLink to="/regles/competences/tests">test</NuxtLink> d’<NuxtLink
         to="/regles/competences/occultisme"
@@ -22,7 +22,8 @@
       >
       et ne <NuxtLink to="/regles/magie/pouvoirs/energie">dépense</NuxtLink> que la moitié des points d’<NuxtLink to="/regles/statistiques/energie"
         >Énergie</NuxtLink
-      >.
+      >
+      (minimum&nbsp;1).
     </p>
     <!-- Baume féérique (Tiers 1) -->
     <div class="d-flex align-items-center gap-3">

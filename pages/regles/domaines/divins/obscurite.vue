@@ -16,7 +16,7 @@
       </div>
     </div>
     <p>
-      Le personnage peut apprendre <NuxtLink to="/regles/talents/points">à rabais</NuxtLink> les talents
+      Le personnage peut acquérir <NuxtLink to="/regles/talents/points">à rabais</NuxtLink> les talents
       <NuxtLink to="/regles/talents/orientation">Orientation</NuxtLink> et <NuxtLink to="/regles/talents/vigilance">Vigilance</NuxtLink>. Également, il peut
       toucher une créature consentante (l’incluant) afin de lui permettre de rejouer son prochain
       <NuxtLink to="/regles/combat/deroulement/initiative">test d’Initiative</NuxtLink> et de conserver le résultat de son choix. Cette capacité prend

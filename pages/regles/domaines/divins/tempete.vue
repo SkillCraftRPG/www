@@ -15,9 +15,10 @@
       </div>
     </div>
     <p>
-      Le personnage peut apprendre <NuxtLink to="/regles/talents/points">à rabais</NuxtLink> les talents
-      <NuxtLink to="/regles/talents/elementarisme">Élémentarisme</NuxtLink> et
-      <NuxtLink to="/regles/talents/combinaison-elementaire">Combinaison élémentaire</NuxtLink>.
+      Le personnage peut acquérir <NuxtLink to="/regles/talents/points">à rabais</NuxtLink> le talent
+      <NuxtLink to="/regles/talents/elementarisme">Élémentarisme</NuxtLink> pour l’élément Air. Il acquiert également à rabais un des pouvoirs suivants au choix
+      : <NuxtLink to="/regles/magie/pouvoirs/coup-de-tonnerre">Coup de tonnerre</NuxtLink> ou
+      <NuxtLink to="/regles/magie/pouvoirs/decharge">Décharge</NuxtLink>.
     </p>
     <!-- Furie de la tempête (Tiers 1) -->
     <div class="d-flex align-items-center gap-3">
