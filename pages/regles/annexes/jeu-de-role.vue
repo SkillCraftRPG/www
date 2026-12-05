@@ -4,7 +4,7 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
       C’est par le <strong>jeu de rôle</strong> que le joueur donne vie aux actions et paroles de son personnage. Le maître de jeu aussi joue un ou plusieurs
-      rôles, lorsqu’il anime par exemple les créatures ennemies ou les personnages non-joueur qui aideront ou nuiront aux joueurs. Il existe plusieurs types de
+      rôles, lorsqu’il anime par exemple les créatures ennemies ou les personnages non-joueurs qui aideront ou nuiront aux joueurs. Il existe plusieurs types de
       jeu rôle : cette annexe aborde le schéma classique et le jeu de rôle proactif.
     </p>
     <h2 class="h3">Table des matières</h2>
@@ -114,7 +114,7 @@
     <p>
       La <strong>tâche</strong> est une étape ou un sous-objectif composant une quête. Elle est atteignable à court terme (maximum 1 séance de jeu). Au fil des
       séances de jeu, le maître de jeu et les joueurs discutent des étapes nécessaires afin d’accomplir leurs quêtes. Le maître de jeu utilisera les étapes de
-      tous les joueurs afin de préparer une séance de jeu. Elles doivent donc être discutés entre celles-ci, et donner un délai raisonnable au maître de jeu
+      tous les joueurs afin de préparer une séance de jeu. Elles doivent donc être discutées entre celles-ci, et donner un délai raisonnable au maître de jeu
       pour préparer la prochaine séance. Une tâche devrait également correspondre à un objectif SMART mais dont la portée est beaucoup plus petite.
     </p>
     <h3 id="marche-suivre" class="h5">Marche à suivre</h3>
@@ -122,7 +122,7 @@
     <ol>
       <li>Le joueur détermine le ou les rêves de son personnage.</li>
       <li>
-        Le joueur réfléchit à la personnalité et à l’historique de son personnage. Il définit un ou plusieurs quêtes pour son personnage. Le maître de jeu
+        Le joueur réfléchit à la personnalité et à l’historique de son personnage. Il définit une ou plusieurs quêtes pour son personnage. Le maître de jeu
         s’assure que les quêtes respectent les critères SMART, qu’elles sont plaisantes à accomplir, et que des conséquences sont imposables en cas d’échec de
         ces quêtes. Le joueur retravaille ses quêtes au besoin.
       </li>
@@ -205,7 +205,7 @@
             L’histoire de l’univers et des joueurs évolue généralement ensemble. L’impact des joueurs peut être plus grand sur l’univers, ce qui peut être plus
             intéressant, mais moins réaliste et moins cohérent.
           </td>
-          <td>L’histoire de l’univers et des joueurs évoluent de manière indépendante et distincte. La cohérence et le réalisme sont supérieurs.</td>
+          <td>L’histoire de l’univers et des joueurs évolue de manière indépendante et distincte. La cohérence et le réalisme sont supérieurs.</td>
         </tr>
       </tbody>
     </table>

@@ -34,15 +34,15 @@
     </ul>
     <h2 id="attitude" class="h3">Attitude</h2>
     <p>
-      Les personnages non joueurs, généralement joués par le maître de jeu, possèdent une personnalité et des enjeux qui leurs sont propres et qui sont
+      Les personnages non-joueurs, généralement joués par le maître de jeu, possèdent une personnalité et des enjeux qui leur sont propres et qui sont
       différents de ceux des personnages joueurs.
     </p>
     <p>
-      Par défaut, la majorité des personnages non joueurs adopteront une attitude <i>Indifférente</i> face aux personnages joueurs avec lesquels ils n’ont aucun
+      Par défaut, la majorité des personnages non-joueurs adopteront une attitude <i>Indifférente</i> face aux personnages joueurs avec lesquels ils n’ont aucun
       historique.
     </p>
     <p>Les actions de votre personnage peuvent faire évoluer cette attitude vers une attitude plus ou moins favorable.</p>
-    <p>Les attitudes suivantes déterminent les réactions que les personnages non joueurs peuvent adopter envers les personnages joueurs :</p>
+    <p>Les attitudes suivantes déterminent les réactions que les personnages non-joueurs peuvent adopter envers les personnages joueurs :</p>
     <table class="table table-striped text-center">
       <thead>
         <tr>
@@ -81,17 +81,17 @@
     </table>
     <h3 id="changer-attitude" class="h5">Changer l’attitude</h3>
     <p>
-      Il est possible d’influencer l’attitude d’un personnage non joueur par un <NuxtLink to="/regles/competences/tests">test</NuxtLink> de
+      Il est possible d’influencer l’attitude d’un personnage non-joueur par un <NuxtLink to="/regles/competences/tests">test</NuxtLink> de
       <NuxtLink to="/regles/competences/diplomatie">Diplomatie</NuxtLink>.
     </p>
     <p>
-      Il est également possible d’influencer l’attitude d’un personnage non joueur par le <NuxtLink to="/regles/competences/tromperie">mensonge</NuxtLink> ou
+      Il est également possible d’influencer l’attitude d’un personnage non-joueur par le <NuxtLink to="/regles/competences/tromperie">mensonge</NuxtLink> ou
       l’<NuxtLink to="/regles/competences/representation">intimidation</NuxtLink>, mais ces actions sont habituellement contre-productives puisqu’elles
       provoquent des répercussions négatives par la suite.
     </p>
     <p>
       La table suivante indique le <NuxtLink to="/regles/competences/tests/difficulte">degré de difficulté</NuxtLink> des tests de compétences effectués afin
-      d’influencer l’attitude d’un personnage non joueur.
+      d’influencer l’attitude d’un personnage non-joueur.
     </p>
     <table class="table table-striped text-center">
       <thead>

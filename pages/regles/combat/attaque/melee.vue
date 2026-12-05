@@ -3,7 +3,7 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb active="Mêlée" :parent="parent" />
     <p>
-      Les créatures sont dotées pour le plupart d’une portée de mêlée de 1,5 mètres. Les attaques de certaines créatures sont dotées d’une portée supérieure.
+      Les créatures sont dotées pour la plupart d’une portée de mêlée de 1,5 mètres. Les attaques de certaines créatures sont dotées d’une portée supérieure.
     </p>
     <p>
       Cette portée correspond à la portée des attaques effectuées avec un <NuxtLink to="/regles/combat/attaque/mains-nues">membre de son corps</NuxtLink> ou

@@ -25,8 +25,8 @@
     <p>
       Si la cible n’est pas originaire de la dimension élémentaire, ou si la capacité prend fin avant la fin de la minute, alors la cible réapparaît dans
       l’espace où elle se trouvait, ou dans l’<NuxtLink to="/regles/aventure/mouvement/espace-occupe">espace inoccupé</NuxtLink> le plus proche. Si la cible est
-      originaire de la dimension élémentaire et que la capacité prend prend fin après une minute, alors la cible est libérée de la capacité, mais elle reste
-      dans la dimension élémentaire.
+      originaire de la dimension élémentaire et que la capacité prend fin après une minute, alors la cible est libérée de la capacité, mais elle reste dans la
+      dimension élémentaire.
     </p>
   </div>
 </template>

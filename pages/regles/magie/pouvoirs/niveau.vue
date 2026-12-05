@@ -58,6 +58,6 @@ const title: string = "Niveau";
 
 useSeo({
   title,
-  description: "Découvrez comment les pouvoirs se déclinent en niveaux selon leur tier et les restrictions de canalisation associées.",
+  description: "Découvrez comment les pouvoirs se déclinent en niveaux selon leur tiers et les restrictions de canalisation associées.",
 });
 </script>

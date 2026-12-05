@@ -7,7 +7,7 @@
       <NuxtLink to="/regles/castes">caste</NuxtLink> et son <NuxtLink to="/regles/educations">éducation</NuxtLink>.
     </p>
     <p>
-      Vous pouvez ensuite dépenser cette argent comme bon vous semble. Vous pouvez utiliser les <NuxtLink to="/regles/equipement/depart">sélections</NuxtLink>
+      Vous pouvez ensuite dépenser cet argent comme bon vous semble. Vous pouvez utiliser les <NuxtLink to="/regles/equipement/depart">sélections</NuxtLink>
       d’équipement afin de simplifier cette étape.
     </p>
     <p>Vous débutez l’aventure avec tout l’<NuxtLink to="/regles/equipement/monnaie">argent</NuxtLink> que vous ne dépensez pas.</p>

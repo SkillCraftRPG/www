@@ -11,7 +11,7 @@
       <NuxtLink to="/regles/competences/tests/oppose">opposé</NuxtLink> à un test d’Athlétisme ou d’<NuxtLink to="/regles/competences/acrobaties"
         >Acrobaties</NuxtLink
       >
-      de la cible (ou choix de celle-ci). Si vous réussissez le test, la cible est <NuxtLink to="/regles/combat/conditions/agrippe">agrippée</NuxtLink>, et elle
+      de la cible (au choix de celle-ci). Si vous réussissez le test, la cible est <NuxtLink to="/regles/combat/conditions/agrippe">agrippée</NuxtLink>, et elle
       ne peut pas <NuxtLink to="/regles/combat/activites/deplacement">se&nbsp;déplacer</NuxtLink> de son plein gré.
     </p>
     <p>

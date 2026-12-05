@@ -4,7 +4,7 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
       Les divinités appartenant à ce domaine s’intéressent à la pureté et à la lumière purificatrice, à la beauté et à la perfection. Elles sont de véritables
-      icônes de la vigilance, des sentinelles célestes perçant les ombres et châtiant les trompeurs. Elles sont souvent associés à l’astre solaire, et on les
+      icônes de la vigilance, des sentinelles célestes perçant les ombres et châtiant les trompeurs. Elles sont souvent associées à l’astre solaire, et on les
       associe parfois au talent artistique, véritable véhicule de l’élévation de l’âme.
     </p>
     <p>Type de dégâts associé : <NuxtLink to="/regles/combat/degats/types">radiant</NuxtLink></p>

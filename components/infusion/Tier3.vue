@@ -7,9 +7,9 @@
       <ul>
         <li>Bonus d’un <NuxtLink to="/regles/aventure/mouvement/vitesse">point de mouvement</NuxtLink> (0,25 mètres par seconde).</li>
         <li>L’armure ne peut lui être <NuxtLink>retirée</NuxtLink> sans son consentement.</li>
-        <li>L’armure remplace les membres perdus de la cible. Ces membres artificiels fonctionnement exactement comme les membres qu’ils remplacent.</li>
+        <li>L’armure remplace les membres perdus de la cible. Ces membres artificiels fonctionnent exactement comme les membres qu’ils remplacent.</li>
         <li>
-          L’armure est munie de gantelets, qui peuvent être utilisée comme une <NuxtLink to="/regles/equipement/armes">arme</NuxtLink> magique lorsqu’ils ne
+          L’armure est munie de gantelets, qui peuvent être utilisés comme une <NuxtLink to="/regles/equipement/armes">arme</NuxtLink> magique lorsqu’ils ne
           tiennent aucun <NuxtLink to="/regles/equipement">objet</NuxtLink>. Le porteur est
           <NuxtLink to="/regles/equipement/armes/formation">formé</NuxtLink> avec ces gantelets, et ceux-ci infligent
           <NuxtLink to="/regles/combat/degats/jet">1d8</NuxtLink> points de <NuxtLink to="/regles/combat/degats">dégâts</NuxtLink> de

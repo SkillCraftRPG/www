@@ -37,7 +37,7 @@ const items: MenuItem[] = [
   {
     path: "/regles/magie/pouvoirs/niveau",
     title: "Niveau",
-    description: "Déclinaison en niveaux selon le tier et restrictions de canalisation.",
+    description: "Déclinaison en niveaux selon le tiers et restrictions de canalisation.",
   },
   {
     path: "/regles/magie/pouvoirs/canalisation",

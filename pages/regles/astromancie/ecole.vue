@@ -12,7 +12,7 @@
       nombre, qui sont toutes reliées tout en conservant une certaine indépendance, et qui partagent un fonctionnement commun.
     </p>
     <p>
-      Les tours de magie sont souvent surnommées <i>Observatoire</i> puisqu’elles sont utilisés afin d’observer les corps célestes. On y retrouve des
+      Les tours de magie sont souvent surnommées <i>Observatoire</i> puisqu’elles sont utilisées afin d’observer les corps célestes. On y retrouve des
       Éphémérides, des tables astronomiques consistant en des gravures à même la pierre. Ces gravures représentent les astres, leur position, les
       constellations, et toute information succincte et jugée pertinente par les mages.
     </p>
@@ -37,7 +37,7 @@
         ces forces.
       </li>
       <li>
-        <strong>Robe Émeraude.</strong> Les membres de cette maison sont l’armée de leur tour, ils défendent celles-ci, autant ses installations que ses
+        <strong>Robe Émeraude.</strong> Les membres de cette maison sont l’armée de leur tour, ils défendent celle-ci, autant ses installations que ses
         résidents et sa philosophie.
       </li>
       <li>

@@ -3,7 +3,7 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
-      Les illusions sont des pouvoirs manipulant la fabrique de la réalité afin d’y introduire des éléments imaginés de toute pièce. Certains de ces pouvoirs
+      Les illusions sont des pouvoirs manipulant la fabrique de la réalité afin d’y introduire des éléments imaginés de toutes pièces. Certains de ces pouvoirs
       manipulent la psyché plutôt que la réalité. Les talents <NuxtLink to="/regles/talents/illusions-mineures">Illusions mineures</NuxtLink> et
       <NuxtLink to="/regles/talents/pareidolie">Paréidolie</NuxtLink> permettent d’<NuxtLink to="/regles/magie/pouvoirs/acquisition">acquérir</NuxtLink> les
       pouvoirs ci-dessous.

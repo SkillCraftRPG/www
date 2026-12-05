@@ -101,7 +101,7 @@
     <p>À la fin de la séance de jeu, cette réserve est vidée et les points non utilisés sont perdus.</p>
     <p>
       Une exception notable à cette règle survient lorsque la séance de jeu se termine sur un <NuxtLink to="/regles/combat">combat</NuxtLink> non complété : les
-      joueurs sont alors invités à converver ces points d’Espérance jusqu’à la fin du combat, puis à se débarrasser des points générés lors de la séance
+      joueurs sont alors invités à conserver ces points d’Espérance jusqu’à la fin du combat, puis à se débarrasser des points générés lors de la séance
       précédente lorsque le combat est terminé.
     </p>
     <h2 id="depense" class="h3">Dépense</h2>

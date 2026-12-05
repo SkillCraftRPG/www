@@ -11,6 +11,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT_MD = ROOT / "AUDIT-NOMS-DUPLIQUES.md"
 OUT_JSON = ROOT / "dynamic_data" / "_audit_duplicate_names.json"
+TALENT_SEED = (
+    ROOT.parent
+    / "platform"
+    / "tools"
+    / "SkillCraft.Cms.Seeding"
+    / "Krakenar"
+    / "data"
+    / "talents"
+)
 
 CSV_TYPES = {
     "attributes.csv": ("Attribut", "Slug"),
@@ -82,11 +91,105 @@ def load_json(path: Path):
     return json.loads(text)
 
 
+def load_talent_tiers() -> dict[str, int]:
+    """Slug → tier, from CMS seed (the CSV export has no Tier column)."""
+    if not TALENT_SEED.is_dir():
+        raise SystemExit(f"Répertoire des talents CMS introuvable : {TALENT_SEED}")
+    tiers: dict[str, int] = {}
+    for path in TALENT_SEED.glob("*.json"):
+        data = load_json(path)
+        invariant = data.get("Invariant") or {}
+        locale = (data.get("Locales") or {}).get("fr") or {}
+        slug = (
+            (locale.get("FieldValues") or {}).get("Slug")
+            or invariant.get("UniqueName")
+            or ""
+        ).strip()
+        raw = (invariant.get("FieldValues") or {}).get("Tier")
+        if not slug or raw is None or str(raw).strip() == "":
+            continue
+        tiers[slug] = int(raw)
+    return tiers
+
+
+def without_base_skill_talents(uses: list[dict]) -> list[dict]:
+    """A tier-0 talent that shares a compétence’s name is that skill’s base talent.
+
+    Pair them 1:1 and drop the talent from the name-collision set. A higher-tier
+    talent, a second talent, or any other type remains a conflict.
+    """
+    skill_count = sum(1 for u in uses if u["type"] == "Compétence")
+    if skill_count == 0:
+        return uses
+    kept: list[dict] = []
+    for u in uses:
+        if skill_count and u["type"] == "Talent" and u.get("tier") == 0:
+            skill_count -= 1
+            continue
+        kept.append(u)
+    return kept
+
+
+def without_language_lineages(uses: list[dict]) -> list[dict]:
+    """A language and the species or ethnicity of the same name are not a conflict.
+
+    Lineages in the CSV are species (no parent) or ethnicities (parent set).
+    Pair them 1:1 with a langue and drop the lineage. A script, a second
+    lineage, or any other type remains a conflict.
+    """
+    language_count = sum(1 for u in uses if u["type"] == "Langue")
+    if language_count == 0:
+        return uses
+    kept: list[dict] = []
+    for u in uses:
+        if language_count and u["type"] == "Lignage":
+            language_count -= 1
+            continue
+        kept.append(u)
+    return kept
+
+
+# Homonymes voulus : même libellé, entités distinctes, pas un conflit.
+INTENTIONAL_NAMES = frozenset(
+    {
+        "Défense",
+        "Alchimie",
+        "Armes improvisées",
+        "Astromancie",
+        "Attaques multiples",
+        "Esquive",
+        "Herboristerie",
+        "Infusions magiques",
+        "Initiative",
+        "Invocations mystérieuses",
+        "Lumière",
+        "Objet",
+        "Résistance",
+    }
+)
+
+
+def without_allowed_homonyms(uses: list[dict]) -> list[dict]:
+    """Drop homonyms that are intentional, not name conflicts."""
+    uses = without_base_skill_talents(uses)
+    uses = without_language_lineages(uses)
+    # Pentacle signs and the five elements may share a word with another entity.
+    ignored = {"Signe (pentacle)", "Élément (pentacle)"}
+    return [u for u in uses if u["type"] not in ignored]
+
+
 def collect() -> list[dict]:
     uses: list[dict] = []
     seen_refs: set[str] = set()
 
-    def add(name: str, type_label: str, source: str, ident: str, ref: str) -> None:
+    def add(
+        name: str,
+        type_label: str,
+        source: str,
+        ident: str,
+        ref: str,
+        tier: int | None = None,
+    ) -> None:
         if ref in seen_refs:
             return
         seen_refs.add(ref)
@@ -97,6 +200,7 @@ def collect() -> list[dict]:
                 "source": source,
                 "id": ident,
                 "ref": ref,
+                "tier": tier,
             }
         )
 
@@ -109,6 +213,9 @@ def collect() -> list[dict]:
                 row.get("Slug") or row.get("Name") or row.get("Id") or ""
             ).strip()
 
+    talent_tiers = load_talent_tiers()
+    missing_talent_tiers: list[str] = []
+
     for filename, (type_label, id_field) in CSV_TYPES.items():
         if filename == "spell_effects.csv":
             continue  # handled below (same spell + different levels may share a name)
@@ -119,13 +226,28 @@ def collect() -> list[dict]:
                 if not name:
                     continue
                 key = (row.get(id_field) or row.get("Id") or "").strip()
+                tier: int | None = None
+                ref = f"dynamic_data/{filename}:{id_field}={key}"
+                if filename == "talents.csv":
+                    tier = talent_tiers.get(key)
+                    if tier is None:
+                        missing_talent_tiers.append(key)
+                    else:
+                        ref = f"{ref} (tiers {tier})"
                 add(
                     name,
                     type_label,
                     f"dynamic_data/{filename}",
                     key,
-                    f"dynamic_data/{filename}:{id_field}={key}",
+                    ref,
+                    tier,
                 )
+
+    if missing_talent_tiers:
+        print(
+            "talents sans tiers CMS :",
+            ", ".join(missing_talent_tiers),
+        )
 
     # Spell effects: same Name + same SpellUid + distinct Levels → 1 utilisation
     # Same Name + same SpellUid + same Level → conflit réel (plusieurs utilisations)
@@ -320,16 +442,24 @@ def main() -> None:
     for n in by_name:
         by_fold[n.casefold()].append(n)
 
-    duplicates = {n: us for n, us in by_name.items() if len(us) >= 2}
+    duplicates: dict[str, list[dict]] = {}
+    for n, us in by_name.items():
+        if n in INTENTIONAL_NAMES:
+            continue
+        kept = without_allowed_homonyms(us)
+        if len(kept) >= 2:
+            duplicates[n] = kept
     # Merge case-insensitive collisions of distinct spellings
     for fold, variants in by_fold.items():
+        variants = [v for v in variants if v not in INTENTIONAL_NAMES]
         if len(variants) < 2:
             continue
         # Only if each variant alone is unique but together collide
         combined = []
         for v in variants:
             combined.extend(by_name[v])
-        if len(combined) >= 2 and all(len(by_name[v]) == 1 for v in variants):
+        combined = without_allowed_homonyms(combined)
+        if len(combined) >= 2 and all(len(without_allowed_homonyms(by_name[v])) < 2 for v in variants):
             # Report under a joined key
             key = " / ".join(sorted(variants))
             duplicates[key] = combined
@@ -377,6 +507,35 @@ def main() -> None:
     )
     lines.append(
         "- Les routes dynamiques `[slug].vue` sont exclues (le nom vient du CSV)."
+    )
+    lines.append(
+        "- Un **talent de tiers 0** qui porte le même nom qu’une **compétence** "
+        "n’est pas un conflit : c’est le talent de base de cette compétence "
+        "(ex. « Acrobaties »). Il est omis du décompte. Le tiers est lu dans "
+        "les contenus CMS (`Krakenar/data/talents`, champ `Tier`) ; le CSV "
+        "exporté ne le contient pas. Un talent de tiers supérieur, ou le même "
+        "nom sur un autre type, reste un conflit (ex. « Charge » : "
+        "statistique et talent)."
+    )
+    lines.append(
+        "- Les **signes astrologiques** et les **cinq éléments** du pentacle "
+        "(Air, Eau, Feu, Terre, Esprit) ne sont pas des conflits, même s’ils "
+        "portent le même nom qu’une autre entité (ex. « Archer », « Feu », "
+        "« Terre »). Ils restent dans l’inventaire et sont omis du décompte "
+        "des doublons."
+    )
+    lines.append(
+        "- Une **langue** et une **espèce** ou une **ethnicité** (lignages de "
+        "`lineages.csv`) qui portent le même nom ne sont pas un conflit "
+        "(ex. « Harsème », « Skame »). Le lignage est omis du décompte. "
+        "Le même nom sur un script ou un autre type reste un conflit "
+        "(ex. « Orrinique » : langue et script)."
+    )
+    lines.append(
+        "- Certains homonymes sont **voulus** et exclus du rapport : "
+        "Défense (3), Alchimie (2), Armes improvisées, Astromancie, "
+        "Attaques multiples, Esquive, Herboristerie, Infusions magiques, "
+        "Initiative, Invocations mystérieuses, Lumière, Objet, Résistance."
     )
     lines.append(
         "- Chaque association ci-dessous est une utilisation distincte ; "
@@ -442,7 +601,7 @@ def main() -> None:
     lines.append("")
     lines.append(
         "Le même libellé est porté par au moins deux catégories d’entités "
-        "(ex. Doctrine vs Pouvoir, Compétence vs Talent)."
+        "(ex. Doctrine vs Pouvoir, Statistique vs Talent)."
     )
     lines.append("")
     write_dup_table(cross)

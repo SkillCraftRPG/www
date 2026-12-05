@@ -31,7 +31,7 @@
     </ul>
     <h2 id="betail" class="h3">Bétail</h2>
     <p>
-      Cette animaux sont principalement utilisés pas les paysans. Ils ne sont pas aptes à être utilisés comme
+      Ces animaux sont principalement utilisés par les paysans. Ils ne sont pas aptes à être utilisés comme
       <NuxtLink to="/regles/equipement/montures-vehicules">monture</NuxtLink>.
     </p>
     <ItemList :items="cattle" />

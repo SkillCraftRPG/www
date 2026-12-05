@@ -12,7 +12,7 @@
     </p>
     <h2 class="h3">Cérémonie d’Initiation</h2>
     <p>
-      Ce premier rite est le plus important et le premier rite accomplit par les Aspirants. Pendant cette cérémonie, les Aspirants doivent entres autres prêter
+      Ce premier rite est le plus important et le premier rite accompli par les Aspirants. Pendant cette cérémonie, les Aspirants doivent entre autres prêter
       les <strong>Trois-Serments</strong> suivants. Ils doivent également joindre une des <NuxtLink to="/regles/astromancie/ecole">sept maisons</NuxtLink>. À la
       fin de cette cérémonie, ils sont assignés le rang d’<i>Initié</i> et reçoivent une toge de la couleur de leur maison.
     </p>
@@ -38,7 +38,7 @@
       L’Initié a accès à un cursus plus étendu que les Adeptes et Aspirants. En plus de l’astromancie, il peut étudier par exemple l’alchimie, les arts
       oratoires, la botanique, les créatures magiques, l’histoire, la politique et les stratégies militaires. Il côtoiera des mentors membres des cinq cercles
       de magie et devra choisir un cercle auquel il devra prêter allégeance. Le rang de <NuxtLink to="/regles/specialisations/mage">Dévoué</NuxtLink> lui sera
-      assigné, il lui sera par la suite impossible de changer d’allégeance pour un autre cercle de magie, et il fera l’acquisition une capacité spécifique au
+      assigné, il lui sera par la suite impossible de changer d’allégeance pour un autre cercle de magie, et il fera l’acquisition d’une capacité spécifique au
       cercle.
     </p>
     <h2 class="h3">Cérémonie d’Élévation</h2>

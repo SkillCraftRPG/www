@@ -25,10 +25,14 @@ kroumien kadjesi aztarvan saromagne ixaravie zoudra orrixe kaldaya labgis
 amphydre arboryn ashtavrin célestin centaure
 nakkarit hobgobelin nemedien némédien infernon
 tiers tier
-`.split(/\s+/).filter(Boolean).map((w) => w.toLowerCase()),
+`
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w.toLowerCase()),
 );
 
-const englishWords = /\b(example|examples|escape|with|the|and|from|that|this|are|was|were|will|would|should|could|have|has|been|into|about|after|before|without|through|damage|damages|spell|spells|level|levels|character|characters|player|players|creature|creatures|attack|attacks|temporary|please|click|here|more|info|download|upload|default|settings|success|failure|error|errors|warning|optional|required|true|false|null|undefined|string|number|boolean|array|object|function|return|class|public|private|static|void|int|float|double|const|let|var|import|export|from|as|new|this|super|extends|implements|interface|type|enum|namespace|module|package|using|namespace|async|await|promise|callback|event|listener|handler|component|props|state|hook|hooks|react|vue|nuxt|typescript|javascript)\b/gi;
+const englishWords =
+  /\b(example|examples|escape|with|the|and|from|that|this|are|was|were|will|would|should|could|have|has|been|into|about|after|before|without|through|damage|damages|spell|spells|level|levels|character|characters|player|players|creature|creatures|attack|attacks|temporary|please|click|here|more|info|download|upload|default|settings|success|failure|error|errors|warning|optional|required|true|false|null|undefined|string|number|boolean|array|object|function|return|class|public|private|static|void|int|float|double|const|let|var|import|export|from|as|new|this|super|extends|implements|interface|type|enum|namespace|module|package|using|namespace|async|await|promise|callback|event|listener|handler|component|props|state|hook|hooks|react|vue|nuxt|typescript|javascript)\b/gi;
 
 const commonTypos = [
   [/\bdégats\b/gi, "dégâts"],

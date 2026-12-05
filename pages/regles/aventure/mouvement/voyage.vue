@@ -138,8 +138,8 @@
     </ol>
     <h2 id="activites" class="h3">Activités</h2>
     <p>
-      Un personnage se concentrer sur des tâches plus complexes en voyageant. Lorsqu’il en fait ainsi, il n’est pas attentif à son environnement, il ne peut
-      donc pas effectuer de <NuxtLink to="/regles/competences/tests/passif">test passif</NuxtLink> de
+      Un personnage se concentre sur des tâches plus complexes en voyageant. Lorsqu’il en fait ainsi, il n’est pas attentif à son environnement, il ne peut donc
+      pas effectuer de <NuxtLink to="/regles/competences/tests/passif">test passif</NuxtLink> de
       <NuxtLink to="/regles/competences/perception">Perception</NuxtLink>. Voici des exemples d’activités qu’il peut néanmoins accomplir en détournant son
       attention, à la discrétion du maître de jeu :
     </p>
@@ -151,7 +151,7 @@
         <strong>Navigation.</strong> Le personnage empêche son groupe de se perdre par un ou plusieurs
         <NuxtLink to="/regles/competences/tests">tests</NuxtLink> de <NuxtLink to="/regles/competences/survie">Survie</NuxtLink>.
       </li>
-      <li><strong>Pistage.</strong> Le personnage suite la piste d’une autre créature par un ou plusieurs tests de Survie.</li>
+      <li><strong>Pistage.</strong> Le personnage suit la piste d’une autre créature par un ou plusieurs tests de Survie.</li>
       <li>
         <strong>Recherche de nourriture.</strong> Le personnage reste attentif aux sources de nourriture et d’eau potable à proximité par un ou plusieurs tests
         de Survie.

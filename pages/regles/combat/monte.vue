@@ -40,7 +40,7 @@
         dans les <NuxtLink to="/regles/combat/activites">activités</NuxtLink> qu’elle peut effectuer.
       </li>
     </ul>
-    <p>Le <NuxtLink to="/regles/talents">talent</NuxtLink> suivant améliore votre capacité à combattre sur un monture.</p>
+    <p>Le <NuxtLink to="/regles/talents">talent</NuxtLink> suivant améliore votre capacité à combattre sur une monture.</p>
     <div class="row">
       <div v-for="talent in talents" :key="talent.id" class="col-xs-12 mb-4">
         <TalentCard class="d-flex flex-column h-100" :talent="talent" />

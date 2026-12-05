@@ -3,9 +3,9 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb active="Multiples" :parent="parent" />
     <p>Pendant son <NuxtLink to="/regles/combat/deroulement/tour">tour</NuxtLink>, une créature peut effectuer une attaque par membre de son corps.</p>
-    <p>Par exemple, un personnage doté de deux bras et de deux jambes peut effectuer un attaque avec chacun de ses bras, ainsi qu’avec une de ses jambes.</p>
+    <p>Par exemple, un personnage doté de deux bras et de deux jambes peut effectuer une attaque avec chacun de ses bras, ainsi qu’avec une de ses jambes.</p>
     <p>
-      Lorsqu’une créature effectue plusieurs attaques pendant le même tour, un pénalité cumulative (-5, -10, etc.) est infligée au
+      Lorsqu’une créature effectue plusieurs attaques pendant le même tour, une pénalité cumulative (-5, -10, etc.) est infligée au
       <NuxtLink to="/regles/competences/tests">test</NuxtLink>
       de chaque attaque à partir de la seconde.
     </p>

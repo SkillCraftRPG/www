@@ -108,7 +108,7 @@
       </li>
     </ul>
     <h2 id="resurrection" class="h3">Résurrection</h2>
-    <p>Il est possible, quoi que extrêmement difficile, de ramener une créature <NuxtLink to="/regles/combat/conditions/mort">décédée</NuxtLink> à la vie.</p>
+    <p>Il est possible, quoique extrêmement difficile, de ramener une créature <NuxtLink to="/regles/combat/conditions/mort">décédée</NuxtLink> à la vie.</p>
     <p>
       Son corps doit posséder ses fonctions vitales (ou celles-ci doivent être restaurées), et l’âme de la créature doit être suffisamment forte et accepter de
       retourner à la vie.

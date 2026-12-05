@@ -4,7 +4,7 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
       Les divinités appartenant à ce domaine s’intéressent à l’obscurité, aux pâles lueurs nocturnes ainsi qu’au clair de lune, au silence et à la quiétude
-      apportés par la nuit et nécessaires au repos et au sommeil. Elles sont souvent associés à l’astre lunaire, et se présentent comme des protectrices contre
+      apportés par la nuit et nécessaires au repos et au sommeil. Elles sont souvent associées à l’astre lunaire, et se présentent comme des protectrices contre
       les horreurs de la nuit et des ténèbres.
     </p>
     <p>Type de dégâts associé : <NuxtLink to="/regles/combat/degats/types">froid</NuxtLink></p>

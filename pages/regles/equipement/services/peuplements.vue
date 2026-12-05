@@ -4,9 +4,9 @@
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>En Ouespéro, il existe quatre types de peuplements. Ils sont détaillés ci-dessous.</p>
     <p>
-      La majorité des royaumes sont composés d’une poignée de cité, dont la capitale, de quelques centres urbains (villes), et d’une multitude de villages
+      La majorité des royaumes sont composés d’une poignée de cités, dont la capitale, de quelques centres urbains (villes), et d’une multitude de villages
       dispersés autour des centres urbains. Les villes et cités sont généralement reliées par des routes pavées, dégagées et sécurisées à une certaine mesure.
-      Les villages sont reliés aux villes par des sentiers de terre battus souvent accidentés et dangereux.
+      Les villages sont reliés aux villes par des sentiers de terre battue souvent accidentés et dangereux.
     </p>
     <p>
       Il existe des routes commerciales entre les centres urbains de royaumes voisins, ces routes sont également entretenues afin de faciliter le transport de

@@ -3,8 +3,8 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
-      Les esprits appartenant à ce domaine sont apparentés aux fées et à leur dimension obscure, mystérieuse et magie. Les animistes s’identifiant à ce domaine
-      peuvent canaliser l’énergie de cette dimension, ce qui leur confère des pouvoirs similaires à ceux des fées.
+      Les esprits appartenant à ce domaine sont apparentés aux fées et à leur dimension obscure, mystérieuse et magique. Les animistes s’identifiant à ce
+      domaine peuvent canaliser l’énergie de cette dimension, ce qui leur confère des pouvoirs similaires à ceux des fées.
     </p>
     <!-- Aptitudes féériques (Tiers 0) -->
     <div class="d-flex align-items-center gap-3">
@@ -84,8 +84,8 @@
       </div>
     </div>
     <p>
-      Lorsque le personnage complète une <NuxtLink to="/regles/aventure/repos/halte">halte</NuxtLink>, il peut utiliser une des capacités suivantes équivalent à
-      un <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink> en <NuxtLink to="/regles/competences/tests/faire-20">faisant 20</NuxtLink> au
+      Lorsque le personnage complète une <NuxtLink to="/regles/aventure/repos/halte">halte</NuxtLink>, il peut utiliser une des capacités suivantes équivalente
+      à un <NuxtLink to="/regles/magie/pouvoirs">pouvoir</NuxtLink> en <NuxtLink to="/regles/competences/tests/faire-20">faisant 20</NuxtLink> au
       <NuxtLink to="/regles/competences/tests">test</NuxtLink> d’<NuxtLink to="/regles/competences/occultisme">Occultisme</NuxtLink>, sans
       <NuxtLink to="/regles/magie/pouvoirs/energie">dépense</NuxtLink> de point d’<NuxtLink to="/regles/statistiques/energie">Énergie</NuxtLink>, et sans
       nécessiter de composante <NuxtLink to="/regles/magie/parametres/composantes">Focus</NuxtLink> ni

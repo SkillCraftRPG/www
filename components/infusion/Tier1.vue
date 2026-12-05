@@ -36,7 +36,7 @@
     <!-- Réveil -->
     <InfusionInfo armor="Armure ou robe" id="reveil" name="Réveil">
       <p>
-        Le <NuxtLink to="/regles/equipement/general/vetements">vêtement</NuxtLink> est dotée de 4 charges, et récupère 1d4 charges à l’aube. Lorsque son porteur
+        Le <NuxtLink to="/regles/equipement/general/vetements">vêtement</NuxtLink> est doté de 4 charges, et récupère 1d4 charges à l’aube. Lorsque son porteur
         échoue un <NuxtLink to="/regles/competences/tests/sauvegarde">jet de sauvegarde</NuxtLink> de
         <NuxtLink to="/regles/competences/discipline">Discipline</NuxtLink> afin de maintenir sa
         <NuxtLink to="/regles/magie/parametres/duree">concentration</NuxtLink>, alors il peut utiliser une charge en
