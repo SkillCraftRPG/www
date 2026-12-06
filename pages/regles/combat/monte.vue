@@ -13,11 +13,11 @@
     <p>
       Lorsqu’une des situations suivantes se produit, vous pouvez <NuxtLink to="/regles/combat/activites/demonter">démonter</NuxtLink> votre monture en
       <NuxtLink to="/regles/combat/deroulement/tour">réaction</NuxtLink>. Si vous n’effectuez pas cette réaction, vous êtes
-      <NuxtLink to="/regles/combat/conditions/renverse">renversés</NuxtLink> au sol à 1,5 mètres de votre monture.
+      <NuxtLink to="/regles/combat/conditions/renverse">renversé</NuxtLink> au sol à 1,5 mètres de votre monture.
     </p>
     <ul>
       <li>Votre monture est renversée.</li>
-      <li>Vous êtes renversés.</li>
+      <li>Vous êtes renversé.</li>
       <li>Un effet déplace votre monture contre son gré.</li>
     </ul>
     <p>

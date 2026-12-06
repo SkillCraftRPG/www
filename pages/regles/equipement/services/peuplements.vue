@@ -66,7 +66,7 @@ const settlements = ref<Settlement[]>([
   {
     name: "Village",
     description:
-      "Il compte entre 1 et 1 000 habitants, avec une médiane se situant entre 50 et 300. Un village est une communauté agraire se rattachant à un centre rbain plus gros. Il contient les services de base pour satisfaire les besoins des paysans locaux.",
+      "Il compte entre 1 et 1 000 habitants, avec une médiane se situant entre 50 et 300. Un village est une communauté agraire se rattachant à un centre urbain plus gros. Il contient les services de base pour satisfaire les besoins des paysans locaux.",
   },
   {
     name: "Ville",

@@ -4,14 +4,14 @@
     "slug": "antidote",
     "name": "Antidote",
     "category": "Basic",
-    "description": "Ce remède qui retire un effet d’[empoisonnement](/regles/combat/conditions/empoisonne) lorsque consommé. Il est produit par la combustion de la bonne quantité de plusieurs matériaux : tourbe, charbon et poix (résine produite par la distillation du bois de pin ou de bouleau), ainsi qu’une des herbes suivantes (aneth, figuier, livèche ou vigne commune)."
+    "description": "Ce remède retire un effet d’[empoisonnement](/regles/combat/conditions/empoisonne) lorsque consommé. Il est produit par la combustion de la bonne quantité de plusieurs matériaux : tourbe, charbon et poix (résine produite par la distillation du bois de pin ou de bouleau), ainsi qu’une des herbes suivantes (aneth, figuier, livèche ou vigne commune)."
   },
   {
     "id": "3df50f4c-88c5-479f-8812-9e8c03964123",
     "slug": "deliant-musculaire",
     "name": "Déliant musculaire",
     "category": "Basic",
-    "description": "Cette injection musculaire retire instantanément un effet de [paralysie](/regles/combat/conditions/paralyse). Il est produit en mélangeant du ginseng et de l’orpin rose (racine d’or ou racine hyperboréenne)."
+    "description": "Cette injection musculaire retire instantanément un effet de [paralysie](/regles/combat/conditions/paralyse). Elle est produite en mélangeant du ginseng et de l’orpin rose (racine d’or ou racine hyperboréenne)."
   },
   {
     "id": "1271ed93-9638-410d-a861-4a41c0c32f80",
@@ -46,7 +46,7 @@
     "slug": "pommade-miracle",
     "name": "Pommade miracle",
     "category": "Advanced",
-    "description": "Cette pommade permet d’annuler une réduction à un [attribut](/regles/attributs). Elle est appliquée sur la peau et prend effet dix minutes plus tard. Elle est composée de réglisse, d’une plante rare (ashwagandha, sureau ou tagète), ainsi que d’un fluide d’un animal ou d’une créature déterminant l’attribut affecté. Cet ingrédient peut être inspiré par le [niveau 2](/regles/magie/pouvoirs/niveau) du pouvoir [Augmentation naturelle](/regles/magie/pouvoirs/augmentation-naturelle), à la discrétion du maître de jeu."
+    "description": "Cette pommade permet d’annuler une réduction à un [attribut](/regles/attributs). Elle est appliquée sur la peau et prend effet dix minutes plus tard. Elle est composée de réglisse, d’une plante rare (ashwagandha, sureau ou tagète), ainsi que d’un fluide d’un animal ou d’une créature déterminant l’attribut affecté. Cet ingrédient peut être inspiré par le [niveau 2](/regles/magie/pouvoirs/niveau) du pouvoir [Adaptation naturelle](/regles/magie/pouvoirs/adaptation-naturelle), à la discrétion du maître de jeu."
   },
   {
     "id": "318fabff-13f8-472d-98a6-ab1d75182c0e",

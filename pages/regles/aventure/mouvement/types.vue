@@ -121,7 +121,7 @@
         <NuxtLink to="/regles/competences/tests">test</NuxtLink> d’<NuxtLink to="/regles/competences/athletisme">Athlétisme</NuxtLink>.
       </li>
       <li>
-        Si elle atterit sur du <NuxtLink to="/regles/aventure/mouvement/terrain-difficile">terrain difficile</NuxtLink>, elle doit également réussir un test
+        Si elle atterrit sur du <NuxtLink to="/regles/aventure/mouvement/terrain-difficile">terrain difficile</NuxtLink>, elle doit également réussir un test
         d’<NuxtLink to="/regles/competences/acrobaties">Acrobaties</NuxtLink> afin de ne pas tomber
         <NuxtLink to="/regles/combat/conditions/renverse">renversée</NuxtLink> au sol.
       </li>

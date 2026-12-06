@@ -3,7 +3,7 @@
     <h1>{{ title }}</h1>
     <RulesBreadcrumb :active="title" :parent="parent" />
     <p>
-      Lorsque votre <NuxtLink to="/regles/combat/monte">monture</NuxtLink> est <NuxtLink to="/regles/">renversée</NuxtLink>, que vous êtes renversés alors que
+      Lorsque votre <NuxtLink to="/regles/combat/monte">monture</NuxtLink> est <NuxtLink to="/regles/">renversée</NuxtLink>, que vous êtes renversé alors que
       vous la montez, ou que votre monture est déplacée contre son gré, vous la démontez et retombez sur vos jambes.
     </p>
     <p>
