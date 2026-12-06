@@ -29,7 +29,7 @@
         Vous cumulez 3 avantages ainsi que 2 désavantages. Retirez les désavantages aux avantages : vous n’appliquez donc qu’un seul avantage à un seul dé.
       </li>
       <li>
-        Vous cumulez un avantage et 4 désavantages. Retirez l’avantage aux désavantages : vous êtes affligés de 2 désavantages, puisque le résultat (
+        Vous cumulez un avantage et 4 désavantages. Retirez l’avantage aux désavantages : vous êtes affligé de 2 désavantages, puisque le résultat (
         <code>4 - 1 = 3</code>
         ) est supérieur à la limite&nbsp;de&nbsp;2. Appliquez chaque désavantage à un dé différent.
       </li>

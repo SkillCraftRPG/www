@@ -37,23 +37,23 @@
     <p>Lorsque vous tombez à l’<NuxtLink to="/regles/combat/conditions/agonisant">agonie</NuxtLink>, choisissez une des trois options suivantes.</p>
     <h3 id="flamboiement-glorieux" class="h5"><font-awesome-icon icon="fas fa-trophy" /> Flamboiement glorieux</h3>
     <p>
-      Vous accueillez la <NuxtLink to="/regles/combat/conditions/mort">mort</NuxtLink> à bras ouverts, satisfaits des exploits que vous avez accomplis, ou
-      ravagés par les remords.
+      Vous accueillez la <NuxtLink to="/regles/combat/conditions/mort">mort</NuxtLink> à bras ouverts, satisfait des exploits que vous avez accomplis, ou ravagé
+      par les remords.
     </p>
     <p>
       Vous effectuez une <NuxtLink to="/regles/combat/activites">activité</NuxtLink> finale, avec l’accord de votre maître de jeu, et obtenez une
       <NuxtLink to="/regles/competences/tests/critique">réussite critique</NuxtLink>.
     </p>
-    <p>Votre âme traverse ensuite le voile de la mort, et vous ne pouvez être ramenés à la vie de quelconque manière.</p>
+    <p>Votre âme traverse ensuite le voile de la mort, et vous ne pouvez être ramené à la vie d’aucune manière.</p>
     <h3 id="tromper-mort" class="h5"><font-awesome-icon icon="fas fa-person-running" /> Tromper la mort</h3>
     <p>
       Vous refusez la <NuxtLink to="/regles/combat/conditions/mort">mort</NuxtLink>, car vous avez encore trop d’attaches avec le monde des mortels, d’actes à
       accomplir ou de dettes à repayer.
     </p>
-    <p>Vous tombez hors du combat, toujours agonisants mais stables, à l’abri des menaces, et vous serez tirés d’affaire, sauf situation exceptionnelle.</p>
+    <p>Vous tombez hors du combat, toujours agonisant mais stable, à l’abri des menaces, et vous serez tiré d’affaire, sauf situation exceptionnelle.</p>
     <p>
-      Le maître de jeu raconte comment vous survivez. Si par malheur vous êtes <NuxtLink to="/regles/combat/degats">blessés</NuxtLink>, alors vous redevenez
-      instables et devez à nouveau choisir une des trois options.
+      Le maître de jeu raconte comment vous survivez. Si par malheur vous êtes <NuxtLink to="/regles/combat/degats">blessé</NuxtLink>, alors vous redevenez
+      instable et devez à nouveau choisir une des trois options.
     </p>
     <p>
       Vous reprenez conscience lorsque vos points de Vitalité remontent à une valeur supérieure à 0, soit lorsque vous recevez
@@ -68,11 +68,11 @@
       Indécis face à la <NuxtLink to="/regles/combat/conditions/mort">mort</NuxtLink>, vous décidez de tout risquer en laissant le destin choisir pour vous.
     </p>
     <p>
-      Vous restez agonisants pendant un nombre de <NuxtLink to="/regles/combat/deroulement">rounds</NuxtLink> égal à 1 +
+      Vous restez agonisant pendant un nombre de <NuxtLink to="/regles/combat/deroulement">rounds</NuxtLink> égal à 1 +
       <NuxtLink to="/regles/attributs/vigueur">Vigueur</NuxtLink>, divisé par 2 (minimum 1 round).
     </p>
     <p>
-      Pendant votre agonie, vous pouvez être <NuxtLink to="/regles/combat/activites/stabiliser">stabilisés</NuxtLink>, mais vous pouvez également recevoir le
+      Pendant votre agonie, vous pouvez être <NuxtLink to="/regles/combat/activites/stabiliser">stabilisé</NuxtLink>, mais vous pouvez également recevoir le
       <NuxtLink to="/regles/combat/activites/coup-grace">coup de grâce</NuxtLink>.
     </p>
     <p>
@@ -89,11 +89,11 @@
         <strong>Réussite.</strong> Votre dé d’Espérance est supérieur à votre dé de Damnation.
         <ul>
           <li>
-            Vous tombez hors du combat, toujours agonisants mais stables, à l’abri des menaces, et vous serez tirés d’affaire, sauf situation exceptionnelle.
+            Vous tombez hors du combat, toujours agonisant mais stable, à l’abri des menaces, et vous serez tiré d’affaire, sauf situation exceptionnelle.
           </li>
           <li>
-            Le maître de jeu raconte comment vous survivez. Si par malheur vous êtes <NuxtLink to="/regles/combat/degats">blessés</NuxtLink>, alors vous
-            redevenez instables et devez à nouveau choisir une des trois options.
+            Le maître de jeu raconte comment vous survivez. Si par malheur vous êtes <NuxtLink to="/regles/combat/degats">blessé</NuxtLink>, alors vous
+            redevenez instable et devez à nouveau choisir une des trois options.
           </li>
           <li>
             Vous reprenez conscience lorsque vos points de Vitalité remontent à une valeur supérieure à 0, soit lorsque vous recevez
@@ -101,7 +101,7 @@
           </li>
         </ul>
       </li>
-      <li><strong>Échec.</strong> Votre dé d’Espérance est inférieur à votre dé de Damnation. Vous mourez, mais pouvez être ressuscités.</li>
+      <li><strong>Échec.</strong> Votre dé d’Espérance est inférieur à votre dé de Damnation. Vous mourez, mais pouvez être ressuscité.</li>
       <li>
         <strong>Échec critique.</strong> Vous mourez définitivement, et votre âme traverse le voile de la mort. Celle-ci est trop faible pour être ramenée d’une
         quelconque manière.

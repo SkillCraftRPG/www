@@ -135,7 +135,7 @@
     </p>
     <h2 id="exemples" class="h3">Exemples</h2>
     <h3 id="reussite-esperance" class="h5">Réussite avec Espérance</h3>
-    <p>Vous tentez de trouver de l’eau potable, alors que vous êtes perdus en milieu sauvage.</p>
+    <p>Vous tentez de trouver de l’eau potable, alors que vous êtes perdu en milieu sauvage.</p>
     <ul>
       <li>Vous obtenez 7 sur votre dé d’Espérance et 5 sur votre dé de Damnation.</li>
       <li>

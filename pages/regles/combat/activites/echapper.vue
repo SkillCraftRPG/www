@@ -14,8 +14,8 @@
       d’<NuxtLink to="/regles/competences/athletisme">Athlétisme</NuxtLink> ou d’<NuxtLink to="/regles/competences/acrobaties">Acrobaties</NuxtLink>.
     </p>
     <p>
-      Si vous réussissez le test, vous vous libérez de cette situation. Si vous êtes affligés de plusieurs situations, vous devez vous libérer de chacune
-      d’entre elles séparément.
+      Si vous réussissez le test, vous vous libérez de cette situation. Si vous êtes affligé de plusieurs situations, vous devez vous libérer de chacune d’entre
+      elles séparément.
     </p>
   </main>
 </template>

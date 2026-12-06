@@ -28,7 +28,7 @@
       <NuxtLink to="/regles/competences/tests/difficulte">degré de difficulté</NuxtLink>.
     </p>
     <p>
-      En plus d’échouer automatiquement, vous êtes affligés de 2 conséquences négatives. Votre maître de jeu peut également s’allouer 2
+      En plus d’échouer automatiquement, vous êtes affligé de 2 conséquences négatives. Votre maître de jeu peut également s’allouer 2
       <NuxtLink to="/regles/competences/esperance-damnation">points de Damnation</NuxtLink>, ou vous infliger une conséquence négative et s’allouer un point de
       Damnation. Cette décision lui appartient.
     </p>
@@ -36,7 +36,7 @@
     <p>
       Lorsque vous effectuez une <NuxtLink to="/regles/combat/attaque">attaque</NuxtLink>, certains talents ou certaines capacités peuvent augmenter vos chances
       d’obtenir une réussite critique ou réduire vos chances d’obtenir un échec critique. Certaines capacités ou conditions peuvent également réduire ces
-      chances, voire les nullifier.
+      chances, voire les réduire à néant.
     </p>
     <p>
       L’obtention d’une réussite critique ne signifie pas que vous infligez des

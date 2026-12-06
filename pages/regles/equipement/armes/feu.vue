@@ -33,9 +33,9 @@
         <a href="#martiales">Armes martiales</a>
       </li>
     </ul>
-    <h2 id="poudre-noir" class="h3">Poudre noire</h2>
+    <h2 id="poudre-noire" class="h3">Poudre noire</h2>
     <p>
-      La poudre noire sert à opérer à les armes à feu et l’artillerie. Lorsqu’un personnage
+      La poudre noire sert à opérer les armes à feu et l’artillerie. Lorsqu’un personnage
       <NuxtLink to="/regles/combat/activites/chargement">charge</NuxtLink> son arme à feu, il verse d’abord environ un tiers d’once de poudre noire dans le
       canon de l’arme, puis il y place la <NuxtLink to="/regles/equipement/armes/munitions">munition</NuxtLink>.
     </p>

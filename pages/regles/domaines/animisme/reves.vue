@@ -96,9 +96,10 @@
       <li><i>Espionnage.</i> <NuxtLink to="/regles/magie/pouvoirs/clairvoyance">Clairvoyance</NuxtLink> au niveau 5.</li>
       <li><i>Rêve.</i> <NuxtLink to="/regles/magie/pouvoirs/songe">Songe</NuxtLink> au niveau 5, le personnage est obligatoirement le messager.</li>
       <li>
-        <i>Voyage.</i> <NuxtLink to="/regles/magie/pouvoirs/porte-dimensionnelle">Porte dimensionnelle</NuxtLink> au niveau 5. Plutôt que d’ouvrir un portail
-        vers un cercle de téléportation, cette capacité ouvre un portail vers un emplacement dans la dimension actuelle où le personnage a déjà complété une
-        nuit de sommeil. Le personnage doit avoir complété une nuit de sommeil dans la dimension où il se trouve actuellement afin d’utiliser cette capacité.
+        <i>Voyage.</i> <NuxtLink to="/regles/magie/pouvoirs/porte-dimensionnelle">Porte dimensionnelle</NuxtLink> au niveau 5 (<i>Cercle de téléportation</i>).
+        Plutôt que d’ouvrir un portail vers un cercle de téléportation, cette capacité ouvre un portail vers un emplacement dans la dimension actuelle où le
+        personnage a déjà complété une nuit de sommeil. Le personnage doit avoir complété une nuit de sommeil dans la dimension où il se trouve actuellement
+        afin d’utiliser cette capacité.
       </li>
     </ul>
   </main>

@@ -84,7 +84,7 @@
           <td>Toilettage</td>
           <td>{{ $n(0.05, "price") }}</td>
           <td>
-            Un pansage de base pour une monture : nettoyage des sabots, étrillage et peignage de la crinière. Le prix peut être largement supérieure pour une
+            Un pansage de base pour une monture : nettoyage des sabots, étrillage et peignage de la crinière. Le prix peut être largement supérieur pour une
             monture exotique tel un éléphant. Il peut varier en fonction du prix de service d’écuries. Un palefrenier peut également refuser de s’occuper d’une
             monture exotique.
           </td>
